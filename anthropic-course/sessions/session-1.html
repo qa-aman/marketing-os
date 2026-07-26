@@ -132,6 +132,14 @@
   @media (max-width:860px){.split,.cols{grid-template-columns:1fr;gap:24px}.thumbs{grid-template-columns:repeat(3,1fr)}}
   @media print{body{overflow:visible;background:#fff}#bar,#counter,#hint,#notes{display:none}
     .slide{position:relative;display:flex!important;height:100vh;page-break-after:always;inset:auto}}
+
+  /* three tools comparison cards */
+  .tri .card{padding:18px 20px}
+  .tri .tag{font-size:16px;margin-bottom:1px}
+  .tri .sub2{font:600 12px/1.3 var(--sans);color:var(--muted);margin:0 0 12px}
+  .tri .row{margin:9px 0}
+  .tri .rl{font:700 9.5px/1 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:3px}
+  .tri .rv{font-size:13px;line-height:1.32;color:var(--ink);font-weight:600}
 </style>
 </head>
 <body>
@@ -235,13 +243,38 @@
   </section>
 
   <!-- 5b THREE TOOLS -->
-  <section class="slide" data-notes="Clear up the confusion early. Three Claude tools. Chat is the cloud chat they know. Cowork is what we use all workshop: local, does the work. Claude Code is the terminal version for developers, out of scope here. If anyone has seen videos of people building agent teams in a terminal, that is Claude Code, not us.">
+  <section class="slide" data-notes="Clear up the confusion early. Three Claude tools, same brand. Chat is the cloud chat they know. Cowork is what we use all workshop: it works with your files and takes actions. Claude Code is the developer version in a terminal, out of scope here. The technical words in the Code card (terminal, git, MCP) are meant to look technical, that is the point, it is not for us.">
     <div class="kicker">Three tools, one name</div>
     <h2>Know which Claude you are in.</h2>
-    <div class="cols" style="grid-template-columns:1fr 1fr 1fr;margin-top:22px">
-      <div class="card chat"><div class="tag">Claude Chat</div><p>In your browser. Great for thinking out loud. Hands you text to copy.</p></div>
-      <div class="card cw"><div class="tag">Claude Cowork</div><p>The desktop app. Reads your folder, does the work, saves the file. <b>This is us, all workshop.</b></p></div>
-      <div class="card chat"><div class="tag">Claude Code</div><p>A version for developers, in a terminal. Powerful, but not for this workshop.</p></div>
+    <div class="cols tri" style="grid-template-columns:1fr 1fr 1fr;margin-top:20px">
+
+      <div class="card chat">
+        <div class="tag">Claude Chat</div>
+        <div class="sub2">Chat</div>
+        <div class="row"><div class="rl">What it does</div><div class="rv">Answers questions, writes text, researches</div></div>
+        <div class="row"><div class="rl">Memory</div><div class="rv">Projects</div></div>
+        <div class="row"><div class="rl">Actions</div><div class="rv">Web search</div></div>
+        <div class="row"><div class="rl">Best for</div><div class="rv">Quick answers, brainstorming, writing drafts</div></div>
+      </div>
+
+      <div class="card cw">
+        <div class="tag">Claude Cowork</div>
+        <div class="sub2">Work agent - this is us, all workshop</div>
+        <div class="row"><div class="rl">What it does</div><div class="rv">Reads your files, creates docs, controls the browser, takes actions</div></div>
+        <div class="row"><div class="rl">Memory</div><div class="rv">Skills</div></div>
+        <div class="row"><div class="rl">Actions</div><div class="rv">Browser use, connectors</div></div>
+        <div class="row"><div class="rl">Best for</div><div class="rv">Daily tasks, business work, office productivity</div></div>
+      </div>
+
+      <div class="card chat">
+        <div class="tag">Claude Code</div>
+        <div class="sub2">Coding agent - not for this workshop</div>
+        <div class="row"><div class="rl">What it does</div><div class="rv">Reads a codebase, writes code, runs commands, ships to production</div></div>
+        <div class="row"><div class="rl">Memory</div><div class="rv">CLAUDE.md, Skills</div></div>
+        <div class="row"><div class="rl">Actions</div><div class="rv">Terminal, git, MCP</div></div>
+        <div class="row"><div class="rl">Best for</div><div class="rv">Building apps, shipping features, maintaining codebases</div></div>
+      </div>
+
     </div>
   </section>
 
