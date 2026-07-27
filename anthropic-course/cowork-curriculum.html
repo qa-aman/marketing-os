@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Claude Cowork - full curriculum menu</title>
+<style>
+  :root{ --bg:#0D0D0D; --panel:#1a1a1d; --panel-2:#232327; --border:#2e2e33; --text:#ececec;
+    --muted:#9a9aa0; --accent:#63c69a; --accent-soft:#63c69a1f; --code-bg:#141416; --blue:#7cb0ff; --amber:#f0b866; }
+  *{box-sizing:border-box;}
+  html,body{margin:0;padding:0;background:var(--bg);color:var(--text);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.6;font-size:15px;}
+  html{scroll-behavior:smooth;}
+  .wrap{display:grid;grid-template-columns:290px 1fr;min-height:100vh;align-items:start;}
+  aside{position:sticky;top:0;height:100vh;overflow-y:auto;padding:28px 20px;border-right:1px solid var(--border);background:var(--panel);}
+  aside .toc-h{font-size:11px;text-transform:uppercase;letter-spacing:.12em;color:var(--muted);margin:0 0 14px;}
+  aside ol{list-style:none;padding:0;margin:0;counter-reset:toc;}
+  aside li{counter-increment:toc;margin:0;}
+  aside li a{display:block;padding:9px 10px;border-radius:6px;color:var(--text);font-size:13.5px;line-height:1.35;border-bottom:none;}
+  aside li a::before{content:counter(toc) ".";color:var(--muted);margin-right:8px;font-variant-numeric:tabular-nums;}
+  aside li a:hover{background:var(--panel-2);}
+  aside li a.active{background:var(--accent-soft);color:var(--accent);}
+  .container{max-width:900px;margin:0;padding:48px 40px 96px;}
+  header{border-bottom:2px solid var(--accent);padding-bottom:24px;margin-bottom:28px;}
+  .eyebrow{color:var(--accent);font-size:13px;letter-spacing:1.5px;text-transform:uppercase;font-weight:600;margin-bottom:8px;}
+  h1{font-size:34px;margin:0 0 12px;line-height:1.2;}
+  h2{font-size:22px;margin:46px 0 6px;padding-top:26px;border-top:1px solid var(--border);scroll-margin-top:12px;}
+  .track-sub{color:var(--muted);font-size:14px;margin:0 0 12px;}
+  p{margin:12px 0;} .muted{color:var(--muted);}
+  a{color:var(--accent);text-decoration:none;border-bottom:1px dotted var(--accent);}
+  a:hover{border-bottom-style:solid;}
+  code{font-family:"SF Mono",Menlo,monospace;font-size:12.5px;background:var(--code-bg);border:1px solid var(--border);padding:1px 6px;border-radius:4px;color:#f4d6a8;}
+  .lead{font-size:18px;color:var(--muted);}
+  .callout{background:var(--accent-soft);border-left:3px solid var(--accent);padding:14px 18px;margin:18px 0;border-radius:4px;}
+  .callout strong{color:var(--accent);}
+  .callout.warn{background:#f0b8661f;border-left-color:var(--amber);}
+  .callout.warn strong{color:var(--amber);}
+  .sess{display:grid;grid-template-columns:42px 1fr;gap:14px;background:var(--panel);border:1px solid var(--border);
+    border-radius:10px;padding:16px 20px;margin:12px 0;}
+  .snum{width:34px;height:34px;border-radius:8px;background:var(--panel-2);border:1px solid var(--border);
+    display:flex;align-items:center;justify-content:center;font-weight:800;font-size:15px;color:var(--accent);}
+  .sess h3{margin:0 0 6px;font-size:16.5px;}
+  .sess .cover{margin:4px 0;font-size:14px;}
+  .sess .out{margin:4px 0 0;font-size:14px;color:var(--text);}
+  .sess .out b{color:var(--accent);}
+  .sess .src{display:inline-block;margin-top:10px;font-size:11px;color:var(--muted);background:var(--panel-2);
+    border:1px solid var(--border);border-radius:4px;padding:2px 8px;letter-spacing:.3px;}
+  .adv .snum{color:var(--amber);}
+  table{width:100%;border-collapse:collapse;margin:14px 0;font-size:14px;}
+  th,td{border:1px solid var(--border);padding:9px 12px;text-align:left;vertical-align:top;}
+  th{background:var(--panel-2);color:var(--accent);font-weight:600;}
+  .footer{margin-top:52px;padding-top:22px;border-top:1px solid var(--border);color:var(--muted);font-size:13.5px;}
+  .menu-toggle{display:none;}
+  @media(max-width:880px){.wrap{grid-template-columns:1fr;}
+    aside{position:static;height:auto;max-height:0;overflow:hidden;padding:0 20px;border-right:none;border-bottom:1px solid var(--border);}
+    aside.open{max-height:75vh;overflow:auto;padding:20px;}
+    .menu-toggle{display:block;position:sticky;top:0;z-index:20;background:var(--panel);border:none;border-bottom:1px solid var(--border);color:var(--text);font:inherit;font-weight:600;text-align:left;padding:14px 20px;width:100%;}
+    .container{margin:0 auto;padding:32px 24px 80px;}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<button class="menu-toggle" onclick="document.querySelector('aside').classList.toggle('open')">Tracks &#9662;</button>
+
+<aside>
+  <div class="toc-h">Tracks</div>
+  <ol>
+    <li><a href="#foundations">Foundations</a></li>
+    <li><a href="#content">The content engine</a></li>
+    <li><a href="#skills">Skills and plugins</a></li>
+    <li><a href="#connect">Connect your stack</a></li>
+    <li><a href="#automation">Automation and scale</a></li>
+    <li><a href="#multitool">Multi-tool workflows</a></li>
+    <li><a href="#finish">Polish, safety, your brand</a></li>
+    <li><a href="#advanced">Advanced (optional)</a></li>
+    <li><a href="#sequence">How to sequence it</a></li>
+  </ol>
+</aside>
+
+<div class="container">
+
+<header>
+  <div class="eyebrow">Claude Cowork for the marketing team</div>
+  <h1>Full curriculum menu</h1>
+  <p class="lead">Everything we could teach, broken into small, focused sessions and grouped into tracks. Pick how deep you want to go. Not locked to six sessions.</p>
+</header>
+
+<div class="callout">
+<strong>Scope.</strong> Every session below is no-code and runs in the Claude Cowork desktop app, with a few browser tools (Perplexity, Gemini, Notion) where they help. The only thing kept separate is the more technical <strong>Claude Code</strong> path, in the Advanced track at the end, for later and only if a smaller group wants it.
+</div>
+
+<div class="callout">
+<strong>How to read this.</strong> Each session is a focused unit you can run in 60 to 90 minutes: a short teach, a live demo on the sample brand, then a hands-on lab. The small <code>src</code> tag is the video in the source playlist each session draws from, for your planning only. The team never sees those tags.
+</div>
+
+<!-- ===================== -->
+<h2 id="foundations">Track 1 - Foundations</h2>
+<p class="track-sub">Get comfortable with the tool and make it remember your brand. Do these first, in order.</p>
+
+<div class="sess"><div class="snum">1</div><div>
+  <h3>Meet Cowork</h3>
+  <p class="cover"><b>Cover:</b> how Cowork differs from the chat, the task loop, working on a folder, permissions, and the model picker.</p>
+  <p class="out"><b>They'll be able to:</b> hand Cowork a real task and find the finished file it saved.</p>
+  <span class="src">src: 1, 6</span>
+</div></div>
+
+<div class="sess"><div class="snum">2</div><div>
+  <h3>Set up your workspace</h3>
+  <p class="cover"><b>Cover:</b> the context / templates / projects folder structure, global instructions set once, and letting Cowork interview you to write your brand files.</p>
+  <p class="out"><b>They'll be able to:</b> give Cowork a brand it remembers, so they never re-explain it.</p>
+  <span class="src">src: 1, 4</span>
+</div></div>
+
+<div class="sess"><div class="snum">3</div><div>
+  <h3>Projects</h3>
+  <p class="cover"><b>Cover:</b> reusable workspaces with their own instructions and memory, and the project instructions field.</p>
+  <p class="out"><b>They'll be able to:</b> set up a project per recurring job that already knows the rules.</p>
+  <span class="src">src: 1, 6</span>
+</div></div>
+
+<!-- ===================== -->
+<h2 id="content">Track 2 - The content engine</h2>
+<p class="track-sub">Turn brand context into finished marketing work. The tracks that produce visible wins fastest.</p>
+
+<div class="sess"><div class="snum">4</div><div>
+  <h3>Your first deliverables</h3>
+  <p class="cover"><b>Cover:</b> an on-brand strategy deck and a set of social captions, generated straight from the brand context and photos.</p>
+  <p class="out"><b>They'll be able to:</b> produce a polished, on-brand asset in minutes, not an afternoon.</p>
+  <span class="src">src: 1</span>
+</div></div>
+
+<div class="sess"><div class="snum">5</div><div>
+  <h3>Repurpose one piece into many</h3>
+  <p class="cover"><b>Cover:</b> take one blog post and produce Instagram captions, a newsletter section, and LinkedIn posts in a single run.</p>
+  <p class="out"><b>They'll be able to:</b> get seven or more on-brand assets from one source, no manual reformatting.</p>
+  <span class="src">src: 4, 6</span>
+</div></div>
+
+<div class="sess"><div class="snum">6</div><div>
+  <h3>Carousels and creative at scale</h3>
+  <p class="cover"><b>Cover:</b> a reusable design system plus a content planner spreadsheet, so Cowork produces a full carousel per row.</p>
+  <p class="out"><b>They'll be able to:</b> batch-produce on-brand carousels from a planner, not one at a time.</p>
+  <span class="src">src: 4</span>
+</div></div>
+
+<div class="sess"><div class="snum">7</div><div>
+  <h3>Ad briefs to campaign creative</h3>
+  <p class="cover"><b>Cover:</b> structured creative briefs per campaign (hook, audience, message), then ad variations built from each brief.</p>
+  <p class="out"><b>They'll be able to:</b> turn a list of campaigns into briefs and draft creative in one session.</p>
+  <span class="src">src: 4</span>
+</div></div>
+
+<div class="sess"><div class="snum">8</div><div>
+  <h3>SEO blog drafts</h3>
+  <p class="cover"><b>Cover:</b> full blog posts structured for search and AI answers (title, meta, headings, key takeaways) from a target keyword.</p>
+  <p class="out"><b>They'll be able to:</b> draft a search-ready post from a keyword, ready for a human edit.</p>
+  <span class="src">src: 4</span>
+</div></div>
+
+<!-- ===================== -->
+<h2 id="skills">Track 3 - Skills and plugins</h2>
+<p class="track-sub">Stop repeating yourself. Package the work once and reuse it, and get ready-made tools.</p>
+
+<div class="sess"><div class="snum">9</div><div>
+  <h3>Build a skill</h3>
+  <p class="cover"><b>Cover:</b> turn a repeated workflow into a one-line skill, the rule for when something is worth it, and two ways to build one without a blank page.</p>
+  <p class="out"><b>They'll be able to:</b> package a workflow they run weekly and rerun it at the same quality.</p>
+  <span class="src">src: 8, 6</span>
+</div></div>
+
+<div class="sess"><div class="snum">10</div><div>
+  <h3>Plugins and sharing skills</h3>
+  <p class="cover"><b>Cover:</b> installing the official Anthropic marketing plugin for ready-made skills, and packaging a skill to hand to a colleague.</p>
+  <p class="out"><b>They'll be able to:</b> get working skills on day one and share their own with the team.</p>
+  <span class="src">src: 1, 8</span>
+</div></div>
+
+<!-- ===================== -->
+<h2 id="connect">Track 4 - Connect your stack</h2>
+<p class="track-sub">Let Cowork read live data from the tools they already use. A few clicks, no code.</p>
+
+<div class="sess"><div class="snum">11</div><div>
+  <h3>Connectors and safety</h3>
+  <p class="cover"><b>Cover:</b> what a connector is, and the order of trust: native, then official, then community, granting the minimum access.</p>
+  <p class="out"><b>They'll be able to:</b> connect a tool safely and know what to grant.</p>
+  <span class="src">src: 10</span>
+</div></div>
+
+<div class="sess"><div class="snum">12</div><div>
+  <h3>Google Workspace</h3>
+  <p class="cover"><b>Cover:</b> Gmail, Drive, and Calendar connected, then pulling a real email or document into a Verdal deliverable.</p>
+  <p class="out"><b>They'll be able to:</b> pull something real from their inbox or drive straight into their work.</p>
+  <span class="src">src: 1, 12</span>
+</div></div>
+
+<div class="sess"><div class="snum">13</div><div>
+  <h3>Notion</h3>
+  <p class="cover"><b>Cover:</b> pushing finished content to a Notion calendar, building a dashboard from a tracker, and using Notion as a team knowledge base.</p>
+  <p class="out"><b>They'll be able to:</b> send content into Notion and build a live dashboard from it.</p>
+  <span class="src">src: 9</span>
+</div></div>
+
+<div class="sess"><div class="snum">14</div><div>
+  <h3>Live web: Chrome and Apify</h3>
+  <p class="cover"><b>Cover:</b> Claude in Chrome to read live pages and check AI-search visibility, and Apify to scrape competitor posts into a spreadsheet and dashboard.</p>
+  <p class="out"><b>They'll be able to:</b> research the live web and pull competitor data into a sheet, automatically.</p>
+  <span class="src">src: 1, 6</span>
+</div></div>
+
+<!-- ===================== -->
+<h2 id="automation">Track 5 - Automation and scale</h2>
+<p class="track-sub">From one-off files to living dashboards and work that runs itself.</p>
+
+<div class="sess"><div class="snum">15</div><div>
+  <h3>Live artifacts</h3>
+  <p class="cover"><b>Cover:</b> interactive dashboards built once from your data and connectors, pinned to the sidebar and refreshed on demand.</p>
+  <p class="out"><b>They'll be able to:</b> build a live dashboard they pin and refresh, no rerun.</p>
+  <span class="src">src: 1</span>
+</div></div>
+
+<div class="sess"><div class="snum">16</div><div>
+  <h3>Scheduled tasks and batch jobs</h3>
+  <p class="cover"><b>Cover:</b> a weekly content engine that runs on a schedule, and big parallel batch runs where Cowork tracks its own checklist.</p>
+  <p class="out"><b>They'll be able to:</b> schedule recurring work and run large batches reliably.</p>
+  <span class="src">src: 1, 4, 6</span>
+</div></div>
+
+<!-- ===================== -->
+<h2 id="multitool">Track 6 - Multi-tool workflows</h2>
+<p class="track-sub">Pair Claude with other browser tools. Still no code, just using two tools well.</p>
+
+<div class="sess"><div class="snum">17</div><div>
+  <h3>Research with Perplexity, build with Claude</h3>
+  <p class="cover"><b>Cover:</b> gather current, sourced research in Perplexity, then bring it into Claude to build the report, dashboard, or persona guide.</p>
+  <p class="out"><b>They'll be able to:</b> turn fresh web research into a finished asset.</p>
+  <span class="src">src: 13</span>
+</div></div>
+
+<div class="sess"><div class="snum">18</div><div>
+  <h3>Two models together</h3>
+  <p class="cover"><b>Cover:</b> Gemini for scale and long documents, Claude for strategy and story, and the critique loop where one drafts and the other sharpens it.</p>
+  <p class="out"><b>They'll be able to:</b> pair two models and let one improve the other's work.</p>
+  <span class="src">src: 11</span>
+</div></div>
+
+<!-- ===================== -->
+<h2 id="finish">Track 7 - Polish, safety, your brand</h2>
+<p class="track-sub">Make it client-ready, keep it safe, and move from the sample brand to their own.</p>
+
+<div class="sess"><div class="snum">19</div><div>
+  <h3>Polished decks with Gamma</h3>
+  <p class="cover"><b>Cover:</b> connect Gamma inside Claude and turn Cowork's work into an editable, on-brand presentation.</p>
+  <p class="out"><b>They'll be able to:</b> produce a client-ready deck they can restyle in a click.</p>
+  <span class="src">src: 1</span>
+</div></div>
+
+<div class="sess"><div class="snum">20</div><div>
+  <h3>Work safely</h3>
+  <p class="cover"><b>Cover:</b> permission modes, human-in-the-loop for anything that sends or publishes, and reviewing output before it ships.</p>
+  <p class="out"><b>They'll be able to:</b> run agents that confirm before acting, and review with confidence.</p>
+  <span class="src">src: 1, 12</span>
+</div></div>
+
+<div class="sess"><div class="snum">21</div><div>
+  <h3>Onboard your own brand</h3>
+  <p class="cover"><b>Cover:</b> the capstone. Each person sets up their real brand folder and context in the room, with an instructor on hand.</p>
+  <p class="out"><b>They'll be able to:</b> leave able to use Cowork on their own work, not just the sample brand.</p>
+  <span class="src">src: 4</span>
+</div></div>
+
+<!-- ===================== -->
+<h2 id="advanced">Advanced track - optional, more technical</h2>
+<p class="track-sub">This is Claude Code, a developer tool run in a terminal. Not for the general team. Offer it only to a small group that wants to go further, after the core.</p>
+
+<div class="sess adv"><div class="snum">A</div><div>
+  <h3>A skills stack in Claude Code</h3>
+  <p class="cover"><b>Cover:</b> brand / function / specialty skill types, the Claude Design tool, and a campaign-manager agent built in the terminal.</p>
+  <p class="out"><b>For:</b> a power user who wants to build and version a full skills library.</p>
+  <span class="src">src: 2, 5</span>
+</div></div>
+
+<div class="sess adv"><div class="snum">B</div><div>
+  <h3>An AI marketing agent team</h3>
+  <p class="cover"><b>Cover:</b> multiple subagents with defined roles, routing rules in a CLAUDE.md file, and MCP tools wired in.</p>
+  <p class="out"><b>For:</b> someone comfortable in a terminal who wants agents that hand off to each other.</p>
+  <span class="src">src: 3, 7</span>
+</div></div>
+
+<div class="sess adv"><div class="snum">C</div><div>
+  <h3>MCP the technical way</h3>
+  <p class="cover"><b>Cover:</b> local MCP servers, config files, and no-code custom connectors with a tool like n8n.</p>
+  <p class="out"><b>For:</b> connecting a tool that has no ready-made connector.</p>
+  <span class="src">src: 10</span>
+</div></div>
+
+<!-- ===================== -->
+<h2 id="sequence">How to sequence it</h2>
+<p>You do not have to run all 21. Three sensible ways to package it:</p>
+
+<table>
+<thead><tr><th>Package</th><th>Sessions</th><th>Best when</th></tr></thead>
+<tbody>
+<tr><td><strong>Taster</strong></td><td>1, 4, 9 (three sessions)</td><td>You want to prove the value fast and earn buy-in before committing the team's time.</td></tr>
+<tr><td><strong>Core</strong></td><td>1, 2, 3, then one of 4-8, then 9-10, 11-12, 15-16, 20-21 (about 8 sessions)</td><td>A complete, confident run: set up, make content, build a skill, connect a tool, automate, and go safely on your own brand. This is close to the six-session build you already have.</td></tr>
+<tr><td><strong>Full series</strong></td><td>All 21, in track order</td><td>You want the team genuinely fluent, one focused topic per short session over a few weeks.</td></tr>
+</tbody>
+</table>
+
+<div class="callout warn">
+<strong>Whatever the length, keep two rules.</strong> Every session ends with them having done something real with their own hands, and Session 1 opens with a live "watch this" demo before any theory. Length can flex; those two do not.
+</div>
+
+<div class="footer">
+  <p>Built from the source playlist by Grace (13 videos). The <code>src</code> tags map each session to the videos it draws from, for planning only. Learner-facing materials never reference the videos. Sample brand throughout: Verdal, so nobody practises on live client work.</p>
+</div>
+
+</div>
+</div>
+
+<script>
+  var links = Array.prototype.slice.call(document.querySelectorAll('aside a'));
+  var secs = links.map(function(a){return document.querySelector(a.getAttribute('href'));});
+  var obs = new IntersectionObserver(function(es){
+    es.forEach(function(e){ if(e.isIntersecting){ var i=secs.indexOf(e.target);
+      links.forEach(function(l){l.classList.remove('active');}); if(i>-1) links[i].classList.add('active'); } });
+  }, { rootMargin:'-15% 0px -75% 0px' });
+  secs.forEach(function(s){ if(s) obs.observe(s); });
+</script>
+</body>
+</html>
