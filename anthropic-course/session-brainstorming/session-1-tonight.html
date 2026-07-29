@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Session 1 tonight - focus and run-of-show</title>
+<style>
+  :root{ --bg:#0D0D0D; --panel:#1a1a1d; --panel-2:#232327; --border:#2e2e33; --text:#ececec;
+    --muted:#9a9aa0; --accent:#63c69a; --accent-soft:#63c69a1f; --code-bg:#141416; --amber:#f0b866; --red:#f0736b; }
+  *{box-sizing:border-box;}
+  html,body{margin:0;padding:0;background:var(--bg);color:var(--text);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.6;font-size:15.5px;}
+  .container{max-width:860px;margin:0 auto;padding:46px 32px 96px;}
+  header{border-bottom:2px solid var(--accent);padding-bottom:22px;margin-bottom:26px;}
+  .eyebrow{color:var(--accent);font-size:13px;letter-spacing:1.5px;text-transform:uppercase;font-weight:600;margin-bottom:8px;}
+  h1{font-size:32px;margin:0 0 10px;line-height:1.2;}
+  h2{font-size:22px;margin:44px 0 12px;padding-top:26px;border-top:1px solid var(--border);}
+  h3{font-size:16px;margin:20px 0 8px;color:var(--accent);}
+  p{margin:11px 0;} .muted{color:var(--muted);}
+  .lead{font-size:18px;color:var(--muted);}
+  a{color:var(--accent);text-decoration:none;border-bottom:1px dotted var(--accent);}
+  code{font-family:"SF Mono",Menlo,monospace;font-size:12.5px;background:var(--code-bg);border:1px solid var(--border);padding:1px 6px;border-radius:4px;color:#f4d6a8;}
+  pre{background:var(--code-bg);border:1px solid var(--border);border-left:3px solid var(--accent);border-radius:6px;padding:14px 18px;overflow-x:auto;font-size:13px;line-height:1.5;white-space:pre-wrap;}
+  .callout{background:var(--accent-soft);border-left:3px solid var(--accent);padding:14px 18px;margin:18px 0;border-radius:4px;}
+  .callout strong{color:var(--accent);}
+  .callout.warn{background:#f0b8661f;border-left-color:var(--amber);}
+  .callout.warn strong{color:var(--amber);}
+  .callout.stop{background:#f0736b1f;border-left-color:var(--red);}
+  .callout.stop strong{color:#ff9a92;}
+  ul,ol{padding-left:22px;} li{margin:6px 0;}
+  .run{display:grid;grid-template-columns:70px 1fr;gap:0;border:1px solid var(--border);border-radius:10px;overflow:hidden;margin:16px 0;}
+  .run .t{background:var(--panel-2);padding:12px 12px;font-weight:700;color:var(--accent);font-size:13.5px;border-bottom:1px solid var(--border);border-right:1px solid var(--border);}
+  .run .d{background:var(--panel);padding:12px 16px;border-bottom:1px solid var(--border);font-size:14.5px;}
+  .run .t:last-of-type,.run .d:last-child{border-bottom:none;}
+  .pill{display:inline-block;font-size:11px;font-weight:700;padding:2px 9px;border-radius:20px;margin-left:6px;}
+  .pill.keep{background:#4ade8022;color:#6ee7a8;border:1px solid #4ade80;}
+  .pill.soften{background:#f0b86622;color:var(--amber);border:1px solid var(--amber);}
+  .footer{margin-top:50px;padding-top:22px;border-top:1px solid var(--border);color:var(--muted);font-size:13.5px;}
+  b,strong{color:var(--text);}
+  .callout strong,.callout.warn strong,.callout.stop strong{color:inherit;}
+</style>
+</head>
+<body>
+<div class="container">
+
+<header>
+  <div class="eyebrow">Brainstorm - not the deck, the plan for the room</div>
+  <h1>Session 1 tonight, 6:30 PM</h1>
+  <p class="lead">80 people, one of you, first session, no champions yet, and setup probably not done for everyone. Here is what to actually do with the room tonight.</p>
+</header>
+
+<div class="callout">
+<strong>Tonight in one line.</strong> Do not try to teach them Cowork tonight. Make 80 people <strong>want</strong> it, prove it is not scary, get them to install it, and watch the room so you can plan the rest. Desire and activation, not coverage.
+</div>
+
+<h2>The reality tonight (plan for this, not the ideal)</h2>
+<ul>
+  <li><strong>80 people, one facilitator, no champions yet.</strong> You cannot give hands-on help at 80 to 1. A free-form lab will turn into 80 raised hands.</li>
+  <li><strong>Most people are probably not installed.</strong> First session of a big group, Cowork on a work laptop, IT approvals. Assume a chunk cannot do hands-on tonight.</li>
+  <li><strong>Cadence is not decided.</strong> Alternate day or weekly is open. Do not promise a schedule tonight.</li>
+  <li><strong>Tonight is also your read of the room.</strong> You are deciding cadence and champions based on what you see tonight.</li>
+</ul>
+
+<h2>Where to focus (the three things that matter tonight)</h2>
+<ol>
+  <li><strong>The cold open.</strong> Before any theory, run one live demo that makes the room go "wait, I want that." This is 80% of tonight's value.</li>
+  <li><strong>One idea, made unforgettable.</strong> Chat hands you text to copy. Cowork does the work and saves the file. If they leave with only this, tonight worked.</li>
+  <li><strong>Get them set up.</strong> End with everyone knowing how to install it and pointed at the folder, so the next session can be hands-on.</li>
+</ol>
+
+<div class="callout stop">
+<strong>What NOT to try tonight.</strong> Do not run a deep, free-form hands-on lab with 80 unsupported people, and do not race through all the Session 1 slides to "cover" them. Both will lose the room. Depth comes later, once setup and champions are in place.
+</div>
+
+<h2>Your deck and guide: are they fine?</h2>
+<p>Yes. <code>sessions/session-1.html</code> and <code>session-1-guide.html</code> are solid and well built. Nothing to change in them. Tonight is about <strong>which parts you lean on</strong>, given the room.</p>
+<ul>
+  <li><strong>Lean on:</strong> the cold-open strategy-deck demo, the Chat-vs-Cowork idea, the three-tools slide, and the "it only touches your folder, you can stop it" reassurance. <span class="pill keep">use fully</span></li>
+  <li><strong>Soften tonight:</strong> the 45-minute free-form lab. With no champions, run it as a <strong>guided lockstep</strong> instead (everyone pastes the same prompt while you drive on screen), or push real hands-on to next session. <span class="pill soften">adapt</span></li>
+  <li><strong>Soften tonight:</strong> anything that says "Session 1 of 6" or "next week." Cadence is not set, so say "the first of a short series, we will confirm the rhythm with you after tonight." <span class="pill soften">reword live</span></li>
+</ul>
+
+<h2>Run-of-show for tonight (about 75 minutes, 80 people, no champions)</h2>
+<div class="run">
+  <div class="t">0-5</div><div class="d"><strong>Welcome + the pain hook.</strong> "How many of you have asked ChatGPT or Claude to write something, then spent twenty minutes copying it into a doc and fixing the formatting?" Hands go up. "That copying is what we are deleting."</div>
+  <div class="t">5-13</div><div class="d"><strong>Cold open demo.</strong> Verdal folder already open. Paste one prompt live and build a 12-slide on-brand strategy deck. Narrate lightly. Open the finished file. Say the line: "I never pasted our brand. It read the folder, did the work, saved the file."</div>
+  <div class="t">13-20</div><div class="d"><strong>The one idea.</strong> One slide: Chat gives you text, Cowork gives you the finished file. Then the three-tools slide, quickly, so they know Cowork is the one we use and Claude Code is not for us.</div>
+  <div class="t">20-27</div><div class="d"><strong>Two fears, answered.</strong> Show the permission dialog: it only touches the folder you point it at, and asks first. Show the to-do list: you can watch and stop it. Keep this tight.</div>
+  <div class="t">27-45</div><div class="d"><strong>Two or three more real wins (demo-forward).</strong> Repurpose a post into captions, a quick competitor read, a caption set. Widen the "I want this" feeling across different marketing jobs. If most of the room is installed and on laptops, switch this to a single lockstep task: everyone pastes the same prompt and watches their own folder.</div>
+  <div class="t">45-58</div><div class="d"><strong>Get them set up.</strong> Walk through install and loading the folder live. Share the setup guide and the folder. Goal: everyone leaves knowing how to get Cowork running this week.</div>
+  <div class="t">58-70</div><div class="d"><strong>Debrief and read the room.</strong> "What surprised you? What would you use this for on Monday?" Let a few answer. This is your data for cadence and champions.</div>
+  <div class="t">70-75</div><div class="d"><strong>Close, no schedule promised.</strong> "This is the first of a short series. We will confirm the rhythm with you based on tonight. Get installed this week, try one thing, and bring a real task next time."</div>
+</div>
+
+<h2>What to watch for tonight (this decides cadence and champions)</h2>
+<ul>
+  <li><strong>Energy.</strong> Who leans in, who asks questions, who is already trying it on their laptop. These people are your champions.</li>
+  <li><strong>Setup reality.</strong> Roughly how many are installed, how many are blocked by IT or a locked laptop. This decides whether the next session can be hands-on.</li>
+  <li><strong>Pace.</strong> Did the room follow the one idea easily, or did the demo need to slow down? Tells you weekly vs alternate-day.</li>
+  <li><strong>Questions.</strong> The questions they ask tell you what track to prioritise next (content, connectors, automation).</li>
+</ul>
+
+<h2>What we are deliberately not finalising yet</h2>
+<ul>
+  <li><strong>Cadence.</strong> Weekly or alternate-day stays open until you have seen the room and talked to Aditya and Yaksha. Do not commit tonight.</li>
+  <li><strong>Number of sessions.</strong> Keep it "a short series" out loud. The full menu is decided later.</li>
+</ul>
+
+<h2>Champions (to raise with Aditya and Yaksha)</h2>
+<p>This is the single highest-leverage move for a group of 80. You cannot support 80 people alone.</p>
+<ul>
+  <li>Ask Yaksha to help pick <strong>8 to 10 keen marketers</strong> as Cowork champions, one per pod of about ten.</li>
+  <li>Run the champions through the material a little ahead, so in every session they support their pod while you teach. That turns 80 to 1 into 8 to 1.</li>
+  <li>Champions also give you the on-the-ground read between sessions, and they outlast the workshop as internal advocates.</li>
+  <li>You already flagged wanting to work closely with a small group. This is that group.</li>
+</ul>
+
+<h2>After tonight</h2>
+<ol>
+  <li>Debrief with Aditya and Yaksha on what the room showed.</li>
+  <li>Confirm cadence, and lock the champions.</li>
+  <li>Send the setup guide and folder to everyone, so the next session opens hands-on.</li>
+  <li>Then run the series, with pods and champions, real work from session two.</li>
+</ol>
+
+<div class="footer">
+  <p>This is a brainstorm for how to run the room tonight, not a change to the deck. The Session 1 deck and guide stay as they are. Sample brand throughout: Verdal.</p>
+</div>
+
+</div>
+</body>
+</html>
