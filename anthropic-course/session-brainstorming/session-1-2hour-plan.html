@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Session 1 - the 2 hour plan</title>
+<style>
+  :root{ --bg:#0D0D0D; --panel:#1a1a1d; --panel-2:#232327; --border:#2e2e33; --text:#ececec;
+    --muted:#9a9aa0; --accent:#63c69a; --accent-soft:#63c69a1f; --code-bg:#141416; --amber:#f0b866; --red:#f0736b; --blue:#7cb0ff; }
+  *{box-sizing:border-box;}
+  html,body{margin:0;padding:0;background:var(--bg);color:var(--text);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.62;font-size:15.5px;}
+  html{scroll-behavior:smooth;}
+  .wrap{display:grid;grid-template-columns:250px 1fr;min-height:100vh;align-items:start;}
+  aside{position:sticky;top:0;height:100vh;overflow-y:auto;padding:26px 18px;border-right:1px solid var(--border);background:var(--panel);}
+  aside .toc-h{font-size:11px;text-transform:uppercase;letter-spacing:.12em;color:var(--muted);margin:0 0 12px;}
+  aside ol{list-style:none;padding:0;margin:0;}
+  aside li a{display:block;padding:8px 10px;border-radius:6px;color:var(--text);font-size:13px;line-height:1.3;border-bottom:none;}
+  aside li a:hover{background:var(--panel-2);}
+  aside li a.active{background:var(--accent-soft);color:var(--accent);}
+  aside .tm{color:var(--muted);font-variant-numeric:tabular-nums;margin-right:7px;font-size:12px;}
+  .container{max-width:880px;margin:0;padding:44px 38px 96px;}
+  header{border-bottom:2px solid var(--accent);padding-bottom:22px;margin-bottom:24px;}
+  .eyebrow{color:var(--accent);font-size:13px;letter-spacing:1.5px;text-transform:uppercase;font-weight:600;margin-bottom:8px;}
+  h1{font-size:32px;margin:0 0 10px;line-height:1.2;}
+  h2{font-size:21px;margin:40px 0 10px;padding-top:24px;border-top:1px solid var(--border);scroll-margin-top:10px;}
+  h3{font-size:15.5px;margin:18px 0 6px;color:var(--accent);}
+  h4{font-size:12px;margin:16px 0 5px;color:var(--muted);text-transform:uppercase;letter-spacing:.9px;}
+  p{margin:10px 0;} .muted{color:var(--muted);}
+  .lead{font-size:18px;color:var(--muted);}
+  a{color:var(--accent);text-decoration:none;border-bottom:1px dotted var(--accent);}
+  code{font-family:"SF Mono",Menlo,monospace;font-size:12.5px;background:var(--code-bg);border:1px solid var(--border);padding:1px 6px;border-radius:4px;color:#f4d6a8;}
+  pre{background:var(--code-bg);border:1px solid var(--border);border-left:3px solid var(--accent);border-radius:6px;padding:13px 16px;overflow-x:auto;font-size:12.8px;line-height:1.5;white-space:pre-wrap;margin:10px 0;}
+  .say{background:#7cb0ff14;border-left:3px solid var(--blue);padding:12px 16px;margin:12px 0;border-radius:4px;font-size:15px;}
+  .say b{color:var(--blue);display:block;font-size:11px;letter-spacing:.9px;text-transform:uppercase;margin-bottom:5px;}
+  .say em{font-style:normal;color:var(--text);}
+  .callout{background:var(--accent-soft);border-left:3px solid var(--accent);padding:13px 17px;margin:16px 0;border-radius:4px;}
+  .callout strong{color:var(--accent);}
+  .callout.warn{background:#f0b8661f;border-left-color:var(--amber);}
+  .callout.warn strong{color:var(--amber);}
+  .callout.stop{background:#f0736b1f;border-left-color:var(--red);}
+  .callout.stop strong{color:#ff9a92;}
+  ul,ol{padding-left:21px;} li{margin:5px 0;}
+  .blk{background:var(--panel);border:1px solid var(--border);border-radius:10px;padding:18px 22px;margin:16px 0;scroll-margin-top:10px;}
+  .blk .hd{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;border-bottom:1px solid var(--border);padding-bottom:9px;margin-bottom:10px;}
+  .blk .clock{font:800 15px/1 var(--sans);color:var(--accent);background:var(--panel-2);border:1px solid var(--border);
+    padding:6px 10px;border-radius:6px;font-variant-numeric:tabular-nums;white-space:nowrap;}
+  .blk h3{margin:0;font-size:18px;color:var(--text);flex:1;min-width:180px;}
+  .blk .mins{font-size:12px;color:var(--muted);}
+  .goal{font-size:14px;color:var(--muted);margin:0 0 10px;}
+  .goal b{color:var(--accent);}
+  .footer{margin-top:48px;padding-top:22px;border-top:1px solid var(--border);color:var(--muted);font-size:13.5px;}
+  .menu-toggle{display:none;}
+  @media(max-width:880px){.wrap{grid-template-columns:1fr;}
+    aside{position:static;height:auto;max-height:0;overflow:hidden;padding:0 20px;border-right:none;border-bottom:1px solid var(--border);}
+    aside.open{max-height:70vh;overflow:auto;padding:20px;}
+    .menu-toggle{display:block;position:sticky;top:0;z-index:20;background:var(--panel);border:none;border-bottom:1px solid var(--border);color:var(--text);font:inherit;font-weight:600;text-align:left;padding:14px 20px;width:100%;}
+    .container{margin:0 auto;padding:30px 22px 80px;}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<button class="menu-toggle" onclick="document.querySelector('aside').classList.toggle('open')">Run sheet &#9662;</button>
+
+<aside>
+  <div class="toc-h">Run sheet</div>
+  <ol>
+    <li><a href="#prep"><span class="tm">-30</span>Before they arrive</a></li>
+    <li><a href="#cold"><span class="tm">0:00</span>Cold open</a></li>
+    <li><a href="#idea"><span class="tm">0:10</span>The one idea</a></li>
+    <li><a href="#fears"><span class="tm">0:20</span>Two fears</a></li>
+    <li><a href="#demos"><span class="tm">0:30</span>Demo block</a></li>
+    <li><a href="#yours"><span class="tm">0:48</span>Their turn to ask</a></li>
+    <li><a href="#break"><span class="tm">1:00</span>Break</a></li>
+    <li><a href="#setup"><span class="tm">1:10</span>Setup together</a></li>
+    <li><a href="#lockstep"><span class="tm">1:25</span>Lockstep task</a></li>
+    <li><a href="#showcase"><span class="tm">1:42</span>Showcase</a></li>
+    <li><a href="#close"><span class="tm">1:50</span>Homework and close</a></li>
+    <li><a href="#fallbacks">Fallbacks</a></li>
+    <li><a href="#cut">If running late</a></li>
+  </ol>
+</aside>
+
+<div class="container">
+
+<header>
+  <div class="eyebrow">Session 1 &middot; 6:30 to 8:30 PM &middot; 80 people</div>
+  <h1>The 2 hour plan</h1>
+  <p class="lead">A minute-by-minute run sheet, with the cold open designed in detail, the exact lines to say, and fallbacks for everything that can go wrong.</p>
+</header>
+
+<div class="callout">
+<strong>Tonight's job in one line.</strong> Not to teach Cowork. To make 80 people want it, prove it is not scary, get them installed, and give them one real thing to try this week. Desire and activation.
+</div>
+
+<!-- ================= PREP ================= -->
+<h2 id="prep">Before they arrive (30 minutes)</h2>
+<p>Do all of this before anyone walks in. Nothing here should happen live.</p>
+<ul>
+  <li><strong>Verdal folder already loaded in Cowork, Allow already clicked.</strong> Do not burn cold-open time on a permission dialog.</li>
+  <li><strong>Pre-build one strategy deck and leave it in <code>projects/</code>.</strong> This is your fallback if the live one fails. Know its filename.</li>
+  <li><strong>Run each demo prompt once</strong> so you know how long each takes tonight, on this wifi.</li>
+  <li><strong>Bump the font size in Cowork and in Finder.</strong> Row 20 has to read it. This is the most common failure at 80 people.</li>
+  <li><strong>Notifications off.</strong> Slack, email, calendar popups. Do not disturb on.</li>
+  <li><strong>Two windows ready:</strong> Cowork, and a Finder window open on <code>verdal-marketing/projects/</code> so you can show files appearing.</li>
+  <li><strong>Laptop plugged in.</strong> Projector tested. Prompts in a text file you can copy from.</li>
+</ul>
+
+<!-- ================= COLD OPEN ================= -->
+<h2 id="cold">The cold open, in detail</h2>
+
+<div class="blk">
+<div class="hd"><span class="clock">0:00</span><h3>Cold open</h3><span class="mins">10 min</span></div>
+<p class="goal"><b>Goal:</b> before you explain anything, they see a job they hate get done in front of them.</p>
+
+<h4>The rule</h4>
+<p>No agenda slide. No "hi, today we will learn." No introducing yourself for two minutes. The first thing that happens is a demo. You can introduce yourself at 0:10, once they care.</p>
+
+<h4>Step 1 - the pain question (60 seconds)</h4>
+<p>Do not start with the tool. Start with their Tuesday.</p>
+<div class="say"><b>Say</b><em>"Quick show of hands. Who here has asked ChatGPT or Claude to write something, then spent the next twenty minutes copying it into a doc, fixing the formatting, and re-pasting the bits that broke?"</em></div>
+<p>Wait for the hands. Let them look around at each other. Then:</p>
+<div class="say"><b>Say</b><em>"Right. That copying is the part we are deleting. I am not going to explain how yet. Just watch this, do not take notes."</em></div>
+
+<h4>Step 2 - what to show (pick this one)</h4>
+<p><strong>Show the strategy deck build.</strong> Of everything in the kit, this is the strongest cold open for an agency room, because:</p>
+<ul>
+  <li>It is a job everyone recognises as costing half a day.</li>
+  <li>The output is <strong>visual</strong>, so they judge quality instantly, no explanation needed.</li>
+  <li>It pulls in real brand photos, so it feels custom rather than generic.</li>
+  <li>It produces a real <code>.pptx</code> file, not text in a chat window.</li>
+</ul>
+<p>Paste this and hit enter:</p>
+<pre>Load my verdal-marketing folder. Read the brand context in
+context/, then build a 12-slide on-brand strategy deck using
+templates/strategy-deck-outline.md and the images in
+brand-photos/. Save it to projects/.</pre>
+
+<h4>Step 3 - narrate the wait, do not fill it with theory (3 to 4 min)</h4>
+<p>This is the part most people get wrong. The wait is not dead time, it is the most interesting thing on screen. Point at the to-do list as it builds.</p>
+<div class="say"><b>Say, while it runs</b><em>"See that list it just wrote for itself? It planned the job before starting. It is reading our brand files now. Now it is writing the outline. It ticks each one off as it goes, and I can stop it at any point if it heads the wrong way. This is not a chat box guessing, it is working through a plan."</em></div>
+<p>That is the whole task-loop lesson delivered while you wait, without a single slide.</p>
+
+<h4>Step 4 - the reveal (2 min)</h4>
+<p>Do not read the output in the chat panel. <strong>Switch to Finder,</strong> show the file appear in <code>projects/</code>, and open it. The file existing on disk is the point.</p>
+<p>Flick through the slides. Let them see brand colours and real photos. Then deliver the line the whole session hangs on:</p>
+<div class="say"><b>Say (the key line)</b><em>"I never pasted a single brand detail. I never told it our colours, our voice, or who we sell to. It read the folder, did the work, and saved the file. That is the difference between the chat you have been using and this."</em></div>
+<p>Pause. Let it land. Then, and only then, introduce yourself and what the series is.</p>
+
+<div class="callout warn">
+<strong>If it fails.</strong> Do not debug in front of 80 people. Say "it is being slow tonight, here is one I ran earlier," open the pre-built deck from <code>projects/</code>, and carry on. Nobody remembers the hiccup, everybody remembers you fumbling for five minutes.
+</div>
+</div>
+
+<!-- ================= THE ONE IDEA ================= -->
+<div class="blk" id="idea">
+<div class="hd"><span class="clock">0:10</span><h3>The one idea, and who is in the room</h3><span class="mins">10 min</span></div>
+<p class="goal"><b>Goal:</b> name the thing they just saw, and take the room's temperature.</p>
+<ul>
+  <li>Now introduce yourself and the series in under 60 seconds. Keep it short, they came for the tool.</li>
+  <li>One slide: <strong>Chat hands you text to copy. Cowork does the work and saves the file.</strong> That is the entire concept for tonight.</li>
+  <li>The three-tools slide, quickly: Chat, Cowork, and Claude Code. One line on Code: "a developer version, in a terminal, not for us."</li>
+  <li><strong>Two quick polls, hands up.</strong> "Who uses Claude or ChatGPT weekly?" and "Who has the Claude desktop app installed already?" The second answer decides how you run 1:25.</li>
+</ul>
+<div class="say"><b>Say</b><em>"Everything tonight is on a sample plant care brand called Verdal, so nobody is experimenting on a live client. From next session, you will do the same moves on your own accounts."</em></div>
+</div>
+
+<!-- ================= FEARS ================= -->
+<div class="blk" id="fears">
+<div class="hd"><span class="clock">0:20</span><h3>The two fears, answered fast</h3><span class="mins">10 min</span></div>
+<p class="goal"><b>Goal:</b> clear the two objections that stop people trying it. Keep this tight, do not over-teach.</p>
+<ul>
+  <li><strong>"Can it see everything on my computer?"</strong> Show the permission dialog. It reads one folder, the one you point it at, and it asks the first time.</li>
+  <li><strong>"What if it goes wrong?"</strong> Point back at the to-do list. You watch it work and stop it any time. It saves drafts into <code>projects/</code>, it does not publish anything.</li>
+</ul>
+<div class="say"><b>Say</b><em>"It works on one folder that you choose. It cannot wander. And you can watch every step and stop it. Nothing goes out to a client without you sending it."</em></div>
+</div>
+
+<!-- ================= DEMOS ================= -->
+<div class="blk" id="demos">
+<div class="hd"><span class="clock">0:30</span><h3>Demo block: three more jobs</h3><span class="mins">18 min</span></div>
+<p class="goal"><b>Goal:</b> different people see themselves. A copywriter, a strategist, and an analyst each get one "that is my Tuesday" moment.</p>
+
+<h4>Demo A - proof it really read your files (30 seconds)</h4>
+<pre>Read context/brand-voice.md and tell me in three bullets how
+Verdal sounds, plus three words we never use.</pre>
+<p>Instant, and it kills the suspicion that it is inventing things. Open <code>brand-voice.md</code> beside it so they see the match.</p>
+
+<h4>Demo B - repurposing, the morning-eater (2 min)</h4>
+<pre>Read context/brand-voice.md and context/ideal-customer-profile.md,
+then read projects/verdal-newsletter.md. Turn it into three
+Instagram captions, one short LinkedIn post, and three subject
+lines. Save them to projects/repurpose.md.</pre>
+<div class="say"><b>Say</b><em>"This is a job that eats a morning. That was ninety seconds, and it is on brand because the brand lives in the folder, not in my prompt."</em></div>
+
+<h4>Demo C - it handles numbers too (2 min)</h4>
+<pre>Read data/competitor-posts.csv. Tell me what our competitors
+posted most, which format got the best engagement, and give me
+two content ideas for Verdal based on the gaps. Save it to
+projects/competitor-read.md.</pre>
+<p>This is the one that wins the strategists and the analysts, who may be sitting there thinking it is only a writing tool.</p>
+
+<h4>Demo D - steering it in plain English (1 min)</h4>
+<pre>The captions are too formal. Rewrite them warmer and more direct,
+matching context/brand-voice.md. Keep the same structure and
+overwrite the file.</pre>
+<div class="say"><b>Say</b><em>"You do not start again when it is not right. You tell it what is wrong, the way you would tell a colleague."</em></div>
+</div>
+
+<!-- ================= THEIR TURN ================= -->
+<div class="blk" id="yours">
+<div class="hd"><span class="clock">0:48</span><h3>Their turn to ask: unscripted demo</h3><span class="mins">12 min</span></div>
+<p class="goal"><b>Goal:</b> prove it is not a rehearsed magic trick, and find out what this room actually cares about.</p>
+<div class="say"><b>Say</b><em>"Someone give me a real job you did this week that you did not enjoy. Something on a client. Let us try it live, right now."</em></div>
+<ul>
+  <li>Take two or three suggestions. Pick the one you are most confident Cowork can do on the Verdal files, and run it live.</li>
+  <li>If a suggestion needs a connector or their data, say so honestly: "that needs a tool connected, which is session four. Park it, we will do it."</li>
+  <li><strong>Write every suggestion on a whiteboard or a doc.</strong> This is your curriculum input and your list for what to demo next session.</li>
+</ul>
+<div class="callout warn">
+<strong>Guardrail.</strong> Only accept a job you can do on the Verdal folder with no connectors. If nothing workable comes up in two suggestions, run one you prepared and move on. Do not get stuck improvising in front of 80 people.
+</div>
+</div>
+
+<!-- ================= BREAK ================= -->
+<div class="blk" id="break">
+<div class="hd"><span class="clock">1:00</span><h3>Break</h3><span class="mins">10 min</span></div>
+<p class="goal"><b>Goal:</b> they are an hour in, on an evening. Give them the break, do not skip it.</p>
+<p>Before the break, give them a job so the second half starts warm:</p>
+<div class="say"><b>Say</b><em>"In the break, if you have not got the Claude desktop app, start downloading it. When we come back we are getting everyone set up."</em></div>
+</div>
+
+<!-- ================= SETUP ================= -->
+<div class="blk" id="setup">
+<div class="hd"><span class="clock">1:10</span><h3>Setup, together, on screen</h3><span class="mins">15 min</span></div>
+<p class="goal"><b>Goal:</b> everyone leaves knowing exactly how to get running. This is what makes session two hands-on.</p>
+<ul>
+  <li>Do it live, slowly, on screen: install, sign in, find Cowork in the sidebar.</li>
+  <li>Copy the <code>verdal-marketing</code> folder to the desktop. Load it in Cowork. Click Allow.</li>
+  <li>Show the folder structure: <code>context/</code> is the brand, <code>projects/</code> is where work lands.</li>
+  <li>Share the setup guide and the folder in the chat or group right now, while everyone is looking.</li>
+</ul>
+<div class="callout">
+<strong>Handle the blocked ones out loud.</strong> Some will not be able to install because of IT. Say: "if your laptop will not let you install it, put your name in the chat and we will sort approvals before next session." Collect that list. It is the thing that would otherwise silently kill session two.
+</div>
+</div>
+
+<!-- ================= LOCKSTEP ================= -->
+<div class="blk" id="lockstep">
+<div class="hd"><span class="clock">1:25</span><h3>Everyone runs one task, in lockstep</h3><span class="mins">17 min</span></div>
+<p class="goal"><b>Goal:</b> the moment it stops being a demo and becomes theirs. One task only.</p>
+<p>Not a free-form lab. Everyone does the same thing at the same time while you do it on screen. With 80 people and no champions, lockstep is the only format that holds.</p>
+<pre>Read the brand context in context/ and write three on-brand
+Instagram captions about repotting a plant. Save them to
+projects/repotting-captions.md</pre>
+<ul>
+  <li>Paste it in the group chat so nobody is typing from a screen.</li>
+  <li>Do it on screen at the same pace. Say each click out loud.</li>
+  <li>Then: <strong>"Open your projects folder. That file is yours. It did not exist five minutes ago."</strong> That moment matters more than another demo.</li>
+  <li>Anyone not installed: pair them with a neighbour who is. Nobody sits alone watching.</li>
+</ul>
+</div>
+
+<!-- ================= SHOWCASE ================= -->
+<div class="blk" id="showcase">
+<div class="hd"><span class="clock">1:42</span><h3>Showcase</h3><span class="mins">8 min</span></div>
+<p class="goal"><b>Goal:</b> peer proof. Two or three people's output on the big screen beats anything you say.</p>
+<ul>
+  <li>Ask two or three volunteers to share their captions.</li>
+  <li>Point out where the brand voice came through.</li>
+  <li>Note who is enthusiastic and quick. <strong>These are your champions.</strong> Talk to them at the end.</li>
+</ul>
+</div>
+
+<!-- ================= CLOSE ================= -->
+<div class="blk" id="close">
+<div class="hd"><span class="clock">1:50</span><h3>Homework, questions, close</h3><span class="mins">10 min</span></div>
+<p class="goal"><b>Goal:</b> one clear thing to do this week, and no promise you cannot keep.</p>
+
+<h4>The homework, in one line</h4>
+<div class="say"><b>Say</b><em>"Everything tonight was on a sample brand. This week, do one thing for a client you are actually working on. Take one task you would normally do by hand, do it your usual way, then do the same task in Cowork, and keep both. We will look at them together next session."</em></div>
+<p>Keep the ask to <strong>one task, one comparison</strong>. "Redo your workflow" gets ignored.</p>
+
+<h4>Close without committing to a schedule</h4>
+<div class="say"><b>Say</b><em>"This is the first of a short series. We will confirm the rhythm with you based on how tonight went. Get installed this week, try that one task, and bring it next time."</em></div>
+
+<h4>Last two minutes</h4>
+<ul>
+  <li>Point them to the setup guide and the folder again.</li>
+  <li>Say where to ask questions between sessions.</li>
+  <li>Catch the three or four keen people on the way out. That is your champion conversation with Yaksha started.</li>
+</ul>
+</div>
+
+<!-- ================= FALLBACKS ================= -->
+<h2 id="fallbacks">Fallbacks, for when it goes sideways</h2>
+<ul>
+  <li><strong>A demo hangs or errors.</strong> "It is slow tonight, here is one I ran earlier." Open the pre-built file. Move on within 15 seconds.</li>
+  <li><strong>Wifi dies.</strong> Switch to the pre-built outputs in <code>projects/</code> and walk through them as artefacts. The story still works.</li>
+  <li><strong>Almost nobody is installed.</strong> Drop the lockstep task. Extend the demo block and the setup walkthrough instead, and make the lockstep task the homework.</li>
+  <li><strong>The room is flat.</strong> Jump straight to "give me a job you hate" and demo their suggestion. Their own example wakes a room faster than anything scripted.</li>
+  <li><strong>Questions spiral.</strong> "Great question, parking it for the Q and A." Keep a visible parking lot list, and actually return to it at 1:50.</li>
+  <li><strong>Someone asks about Claude Code or agents.</strong> "That is the developer version, powerful but not what we need. There is an advanced track later if you want it."</li>
+</ul>
+
+<!-- ================= CUT LIST ================= -->
+<h2 id="cut">If you are running late, cut in this order</h2>
+<ol>
+  <li><strong>Demo D</strong> (the correction move) - nice, not essential.</li>
+  <li><strong>Demo C</strong> (competitor CSV) - keep it if analysts are in the room.</li>
+  <li><strong>Showcase</strong> down to one person instead of three.</li>
+  <li><strong>The unscripted request block</strong> down to a single suggestion.</li>
+</ol>
+<div class="callout stop">
+<strong>Never cut these three.</strong> The cold open, the setup walkthrough, and the homework brief. Those are tonight's actual outcomes. Everything else is supporting material.
+</div>
+
+<div class="footer">
+  <p>Sample brand throughout: Verdal, so nobody experiments on a live client tonight. Real client work starts as this week's homework and gets reviewed at the top of session two.</p>
+</div>
+
+</div>
+</div>
+
+<script>
+  var links = Array.prototype.slice.call(document.querySelectorAll('aside a'));
+  var secs = links.map(function(a){return document.querySelector(a.getAttribute('href'));});
+  var obs = new IntersectionObserver(function(es){
+    es.forEach(function(e){ if(e.isIntersecting){ var i=secs.indexOf(e.target);
+      links.forEach(function(l){l.classList.remove('active');}); if(i>-1) links[i].classList.add('active'); } });
+  }, { rootMargin:'-10% 0px -80% 0px' });
+  secs.forEach(function(s){ if(s) obs.observe(s); });
+</script>
+</body>
+</html>
