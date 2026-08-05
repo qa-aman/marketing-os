@@ -294,9 +294,11 @@ show me what will change and wait for my confirmation.</pre>
 </ol>
 
 <!-- ============ CORRECTION ============ -->
-<h2 id="correction">One correction to our existing material</h2>
+<h2 id="correction">One correction, already applied</h2>
 <div class="callout stop">
-<strong>Scheduled tasks and whether the app must stay open.</strong> Our recipe library and Session 5 notes currently say Cowork scheduled tasks only run while Claude Desktop is open, and that a run is skipped if the laptop is closed. Anthropic's current documentation says the opposite: <em>"Scheduled tasks run in the cloud, so they don't need your computer to be awake."</em> The official docs win. Worth fixing in those two places before the automation session, and worth knowing so you do not teach the old behaviour.
+<strong>Scheduled tasks do not need the app open.</strong> The recipe library used to say Cowork scheduled tasks only run while Claude Desktop is open, and that a run is skipped if the laptop is closed. That came from an older third-party source and is wrong. Anthropic's documentation states: <em>"Scheduled tasks run in the cloud, so they don't need your computer to be awake."</em>
+<br><br>
+This has been <strong>fixed</strong> in <code>verdal-marketing/guides/recipe-library.html</code> and the kit has been repackaged. The Session 5 deck and guide were checked and never carried the claim. Flagged here so you do not teach the old behaviour from memory.
 </div>
 
 <!-- ============ TEACHING ============ -->
