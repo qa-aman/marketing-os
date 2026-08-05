@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Claude Cowork - every concept in one place</title>
+<style>
+  :root{ --bg:#0D0D0D; --panel:#1a1a1d; --panel-2:#232327; --border:#2e2e33; --text:#ececec;
+    --muted:#9a9aa0; --accent:#63c69a; --accent-soft:#63c69a1f; --code-bg:#141416;
+    --amber:#f0b866; --red:#f0736b; --blue:#7cb0ff; }
+  *{box-sizing:border-box;}
+  html,body{margin:0;padding:0;background:var(--bg);color:var(--text);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.62;font-size:15.5px;}
+  html{scroll-behavior:smooth;}
+  .wrap{display:grid;grid-template-columns:262px 1fr;min-height:100vh;align-items:start;}
+  aside{position:sticky;top:0;height:100vh;overflow-y:auto;padding:26px 18px;border-right:1px solid var(--border);background:var(--panel);}
+  aside .toc-h{font-size:11px;text-transform:uppercase;letter-spacing:.12em;color:var(--muted);margin:0 0 12px;}
+  aside .toc-h:not(:first-child){margin-top:18px;padding-top:14px;border-top:1px solid var(--border);}
+  aside ul{list-style:none;padding:0;margin:0;}
+  aside li a{display:block;padding:7px 10px;border-radius:6px;color:var(--text);font-size:13px;line-height:1.3;border-bottom:none;}
+  aside li a:hover{background:var(--panel-2);}
+  aside li a.active{background:var(--accent-soft);color:var(--accent);}
+  .container{max-width:900px;margin:0;padding:44px 38px 96px;}
+  header{border-bottom:2px solid var(--accent);padding-bottom:22px;margin-bottom:24px;}
+  .eyebrow{color:var(--accent);font-size:13px;letter-spacing:1.5px;text-transform:uppercase;font-weight:600;margin-bottom:8px;}
+  h1{font-size:33px;margin:0 0 10px;line-height:1.2;}
+  h2{font-size:22px;margin:44px 0 10px;padding-top:26px;border-top:1px solid var(--border);scroll-margin-top:10px;}
+  h3{font-size:17px;margin:24px 0 6px;color:var(--accent);scroll-margin-top:10px;}
+  h4{font-size:12px;margin:16px 0 5px;color:var(--muted);text-transform:uppercase;letter-spacing:.9px;}
+  p{margin:10px 0;} .muted{color:var(--muted);}
+  .lead{font-size:18px;color:var(--muted);}
+  a{color:var(--accent);text-decoration:none;border-bottom:1px dotted var(--accent);}
+  code{font-family:"SF Mono",Menlo,monospace;font-size:12.5px;background:var(--code-bg);border:1px solid var(--border);padding:1px 6px;border-radius:4px;color:#f4d6a8;}
+  pre{background:var(--code-bg);border:1px solid var(--border);border-left:3px solid var(--accent);border-radius:6px;padding:13px 16px;overflow-x:auto;font-size:12.8px;line-height:1.5;white-space:pre-wrap;margin:10px 0;}
+  .callout{background:var(--accent-soft);border-left:3px solid var(--accent);padding:13px 17px;margin:16px 0;border-radius:4px;}
+  .callout strong{color:var(--accent);}
+  .callout.warn{background:#f0b8661f;border-left-color:var(--amber);}
+  .callout.warn strong{color:var(--amber);}
+  .callout.stop{background:#f0736b1f;border-left-color:var(--red);}
+  .callout.stop strong{color:#ff9a92;}
+  .quote{border-left:3px solid var(--blue);background:#7cb0ff12;padding:10px 15px;margin:10px 0;border-radius:4px;font-size:14.5px;color:var(--text);}
+  .quote b{color:var(--blue);display:block;font-size:10.5px;letter-spacing:.9px;text-transform:uppercase;margin-bottom:4px;}
+  ul,ol{padding-left:21px;} li{margin:5px 0;}
+  table{width:100%;border-collapse:collapse;margin:14px 0;font-size:14px;}
+  th,td{border:1px solid var(--border);padding:9px 12px;text-align:left;vertical-align:top;}
+  th{background:var(--panel-2);color:var(--accent);font-weight:600;}
+  .cap{background:var(--panel);border:1px solid var(--border);border-radius:10px;padding:18px 22px;margin:16px 0;scroll-margin-top:10px;}
+  .cap .hd{display:flex;align-items:baseline;gap:12px;border-bottom:1px solid var(--border);padding-bottom:9px;margin-bottom:10px;flex-wrap:wrap;}
+  .cap .n{font:800 14px/1 var(--sans);color:#000;background:var(--accent);padding:6px 11px;border-radius:6px;}
+  .cap h3{margin:0;color:var(--text);font-size:19px;flex:1;min-width:160px;}
+  .tag{display:inline-block;font-size:10.5px;font-weight:700;padding:2px 8px;border-radius:20px;letter-spacing:.4px;white-space:nowrap;}
+  .tag.off{background:#4ade8022;color:#6ee7a8;border:1px solid #4ade80;}
+  .tag.prac{background:#7cb0ff22;color:var(--blue);border:1px solid var(--blue);}
+  .footer{margin-top:48px;padding-top:22px;border-top:1px solid var(--border);color:var(--muted);font-size:13.5px;}
+  .menu-toggle{display:none;}
+  @media(max-width:880px){.wrap{grid-template-columns:1fr;}
+    aside{position:static;height:auto;max-height:0;overflow:hidden;padding:0 20px;border-right:none;border-bottom:1px solid var(--border);}
+    aside.open{max-height:72vh;overflow:auto;padding:20px;}
+    .menu-toggle{display:block;position:sticky;top:0;z-index:20;background:var(--panel);border:none;border-bottom:1px solid var(--border);color:var(--text);font:inherit;font-weight:600;text-align:left;padding:14px 20px;width:100%;}
+    .container{margin:0 auto;padding:30px 22px 80px;}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<button class="menu-toggle" onclick="document.querySelector('aside').classList.toggle('open')">Contents &#9662;</button>
+
+<aside>
+  <div class="toc-h">Foundation</div>
+  <ul>
+    <li><a href="#what">What Cowork is</a></li>
+    <li><a href="#vs">Chat vs Cowork</a></li>
+    <li><a href="#prompting">How to prompt it</a></li>
+  </ul>
+  <div class="toc-h">The 7 capabilities</div>
+  <ul>
+    <li><a href="#c1">1. Local file access</a></li>
+    <li><a href="#c2">2. Persistent memory</a></li>
+    <li><a href="#c3">3. Connectors</a></li>
+    <li><a href="#c4">4. Skills</a></li>
+    <li><a href="#c5">5. Projects</a></li>
+    <li><a href="#c6">6. Browser use</a></li>
+    <li><a href="#c7">7. Scheduled tasks</a></li>
+  </ul>
+  <div class="toc-h">Also in Cowork</div>
+  <ul>
+    <li><a href="#more">Plugins, artifacts, more</a></li>
+    <li><a href="#perms">Permission modes</a></li>
+  </ul>
+  <div class="toc-h">Practical</div>
+  <ul>
+    <li><a href="#setup">Setup and settings</a></li>
+    <li><a href="#gotchas">Gotchas and limits</a></li>
+    <li><a href="#correction">A correction to our material</a></li>
+    <li><a href="#teaching">Teaching order</a></li>
+  </ul>
+</aside>
+
+<div class="container">
+
+<header>
+  <div class="eyebrow">Reference &middot; for the facilitator</div>
+  <h1>Claude Cowork: every concept in one place</h1>
+  <p class="lead">The full picture of what Cowork is and what it can do, built from Anthropic's official documentation plus practitioner technique from the videos.</p>
+</header>
+
+<div class="callout">
+<strong>How to read the tags.</strong>
+<span class="tag off">official</span> means it is quoted or confirmed from Anthropic's own documentation.
+<span class="tag prac">practice</span> means it is technique from the videos or hands-on use, useful but not in the official docs. When the two disagree, the official docs win.
+</div>
+
+<!-- ============ FOUNDATION ============ -->
+<h2 id="what">What Cowork actually is</h2>
+<div class="quote"><b>Official</b>"Claude Cowork uses the same agentic architecture that powers Claude Code, with no terminal required." It lets you "describe an outcome, step away, and come back to finished work."</div>
+<p>That one sentence explains the whole product. It is the engine developers use, wrapped in an interface a marketer can drive. You are not chatting with it, you are handing it a job.</p>
+<p>The other official line worth knowing: it "breaks complex work into smaller tasks and coordinates parallel workstreams to complete them," and can "work on complex tasks for extended periods without conversation timeouts or context limits."</p>
+
+<h2 id="vs">Chat vs Cowork: the three real differences</h2>
+<span class="tag prac">practice</span>
+<table>
+<thead><tr><th></th><th>Claude Chat</th><th>Claude Cowork</th></tr></thead>
+<tbody>
+<tr><td><strong>Files</strong></td><td>Uploads to the cloud. Limited to 20 files per conversation, 30 MB per file.</td><td>Reads local files directly, so those limits do not apply. Handles far more files, and bigger ones.</td></tr>
+<tr><td><strong>Output</strong></td><td>Gives you a response in a chat window that you copy, format, or download yourself.</td><td>Does the work and delivers ready-to-use files straight into your folder.</td></tr>
+<tr><td><strong>Context</strong></td><td>Smaller window, so it compacts sooner and can lose detail.</td><td>Much larger window, so you get more done before compacting.</td></tr>
+</tbody>
+</table>
+<p class="muted">Compacting is when Claude summarises earlier conversation to free up space. It keeps you going, but detail can get lost.</p>
+
+<h2 id="prompting">How to prompt it: outcome-first, not task-first</h2>
+<span class="tag prac">practice</span>
+<p>This is the single most useful idea for a new user, and it is the thing people get wrong for weeks. Chat and Cowork want different kinds of instruction.</p>
+<h4>Task-first (how you prompt Chat)</h4>
+<pre>Review my raw thumbnail photos and recommend a naming
+convention and folder structure I should use.</pre>
+<p>You get a recommendation in text, then you go and do the work.</p>
+<h4>Outcome-first (how you prompt Cowork)</h4>
+<pre>I have 15 raw thumbnail photos in this folder. I need them
+organised into subfolders by topic, with descriptive file
+names.</pre>
+<p>You define the end state, the constraints, and the quality bar. Then you let it run and come back to finished work.</p>
+<div class="callout"><strong>The teaching line.</strong> With Chat you describe the steps. With Cowork you describe the finished result. Say what "done" looks like, and let it work out the steps.</div>
+
+<!-- ============ CAPABILITIES ============ -->
+<h2>The seven core capabilities</h2>
+
+<div class="cap" id="c1">
+  <div class="hd"><span class="n">1</span><h3>Local file access</h3><span class="tag off">official</span></div>
+  <div class="quote"><b>Official</b>"Claude can read from and write to your local files without manual uploads or downloads."</div>
+  <p>Everything else is built on this. It creates, edits, and organises real files on your computer. Official docs also confirm it produces "polished deliverables like Excel spreadsheets with working formulas, PowerPoint presentations, and formatted documents."</p>
+  <h4>Real examples</h4>
+  <ul>
+    <li>100+ receipt photos, mixed PDF and JPEG, turned into one expense spreadsheet with a totals row and unclear rows flagged for checking.</li>
+    <li>A 400 MB PDF split into separate files, one per chapter, with descriptive names.</li>
+    <li>A slide deck of flat images rebuilt as an editable PowerPoint with real text boxes.</li>
+  </ul>
+  <p class="muted">Note how each of these is impossible or painful in Chat, either because of file limits or because you would have to download and save everything yourself.</p>
+</div>
+
+<div class="cap" id="c2">
+  <div class="hd"><span class="n">2</span><h3>Persistent memory</h3><span class="tag off">official</span> <span class="tag prac">practice</span></div>
+  <p>There are two different memory mechanisms, and mixing them up causes confusion.</p>
+  <h4>Project memory <span class="tag off">official</span></h4>
+  <div class="quote"><b>Official</b>"Claude can remember context from tasks you've run in a project and apply it to future tasks in the same project. Memory is scoped to the project, so what Claude learns in one project doesn't carry over to others."</div>
+  <p>And the limitation that catches people out: "What Claude remembers about you in chat doesn't carry into Cowork sessions yet. Within Cowork, memory is supported in projects only."</p>
+  <h4>Memory files in your folder <span class="tag prac">practice</span></h4>
+  <p>Separately, you can ask Cowork to write what it learns into real files in your folder, typically <code>CLAUDE.md</code> and <code>memory.md</code>. Because they are just files on disk, there is no practical size limit, and you can read and edit them yourself.</p>
+  <pre>I've made some changes to your summary. Compare your version
+with mine, and save those preferences into CLAUDE.md and
+memory.md so you remember them next time.</pre>
+  <p>The more it writes there, the more it works the way you want. This is how someone gets an inbox triage or a report format to match their own style over a few weeks of corrections.</p>
+  <div class="callout"><strong>Why this matters for the team.</strong> This is the difference between a tool you re-explain yourself to every day and one that gets better the longer you use it.</div>
+</div>
+
+<div class="cap" id="c3">
+  <div class="hd"><span class="n">3</span><h3>Connectors</h3><span class="tag off">official</span></div>
+  <p>By default Cowork only sees your folder. Connectors let it reach into tools you already use, read from them, and work inside them.</p>
+  <p>Official docs: you control "which connectors Claude can use via the + menu in the chat box or the Customize &gt; Connectors page."</p>
+  <h4>Worth connecting first</h4>
+  <p>Gmail, Google Calendar, Google Drive, and Notion cover most marketing work.</p>
+  <h4>Two examples worth showing</h4>
+  <ul>
+    <li><strong>Learn your voice:</strong> "Go through my emails from the past month, extract my tone of voice, and save it as writing style principles you can follow going forward."</li>
+    <li><strong>Two connectors at once:</strong> pull a meeting transcript from Drive, pull the meeting notes from Notion, compare them, and surface commitments that never made it into the notes.</li>
+  </ul>
+  <p class="muted">If a tool has no ready-made connector, a custom one can be added via MCP. That is a more technical path and not needed for marketing work.</p>
+</div>
+
+<div class="cap" id="c4">
+  <div class="hd"><span class="n">4</span><h3>Skills</h3><span class="tag off">official</span> <span class="tag prac">practice</span></div>
+  <p>A skill is a workflow you teach once and rerun on demand, at the same quality. One step or ten steps, same idea.</p>
+  <h4>The right way to build one</h4>
+  <p>Do not start from a blank skill. Run the actual workflow first, iterate until the output is right, then say:</p>
+  <pre>Now go back through our conversation and create a skill that
+captures this entire workflow.</pre>
+  <p>Reverse-engineering a skill from work you already got right beats trying to specify it up front. Make sure the <strong>skill creator</strong> skill is enabled first, under Customize &gt; Skills.</p>
+  <h4>Three things people learn the hard way <span class="tag prac">practice</span></h4>
+  <ol>
+    <li><strong>Updating a skill:</strong> tell Cowork what to change, approve it, then copy the new version over the old one. It does not silently replace it.</li>
+    <li><strong>Skills do not travel.</strong> They do not transfer to a new computer. Back them up to Drive.</li>
+    <li><strong>Avoid "create a skill with Claude" from scratch.</strong> Doing the real workflow first and reverse-engineering it gives a much better skill.</li>
+  </ol>
+</div>
+
+<div class="cap" id="c5">
+  <div class="hd"><span class="n">5</span><h3>Projects</h3><span class="tag off">official</span></div>
+  <div class="quote"><b>Official</b>"Group related tasks into separate workspaces with their own files, context, instructions, and memory." And: "Cowork projects work similarly [to chat projects], but they live locally on your desktop and are built around the tasks you run through Cowork."</div>
+  <p>A Cowork project is essentially a Chat project plus everything above: local files, memory, connectors, skills.</p>
+  <h4>Creating one</h4>
+  <p>Projects in the left nav, then "+", then one of three options: start from scratch, import from a Claude chat project, or <strong>use an existing folder</strong> (the one you want if the folder already exists).</p>
+  <h4>The one genuine advantage over chat projects <span class="tag prac">practice</span></h4>
+  <p>Cowork projects can <strong>write to their own instruction files directly</strong>. In a chat project, when Claude learns a new rule you have to manually add the knowledge file and delete the old one. In Cowork you just say:</p>
+  <pre>Codify this under the project instructions: when explaining a
+concept, always start with an example first.</pre>
+  <p>and it writes it in for you.</p>
+  <p class="muted">Note: projects are Cowork only. Official docs say "Projects are only available in Cowork, not in Claude Code."</p>
+</div>
+
+<div class="cap" id="c6">
+  <div class="hd"><span class="n">6</span><h3>Browser use</h3><span class="tag off">official</span> <span class="tag prac">practice</span></div>
+  <div class="quote"><b>Official</b>"Claude can open Chrome and work on websites, clicking, typing, navigating, and filling forms."</div>
+  <p>Useful when the thing you need is not a file anywhere: checking how a brand shows up in search, reading a competitor's live pricing page, or filling a repetitive form.</p>
+  <div class="callout warn"><strong>Set expectations honestly.</strong> In practice the browser extension is the weakest part of Cowork today. It is slow, because most steps need a screenshot sent back before it decides what to do next. It sometimes stops halfway through a task. And it burns usage quickly because it deliberately overthinks each step. Demo it, but do not build a lab around it.</div>
+  <p class="muted">Related limitation: in Chat you can force web search on or off, even mid-conversation. In Cowork you cannot force it, and it may fall back on the browser extension.</p>
+</div>
+
+<div class="cap" id="c7">
+  <div class="hd"><span class="n">7</span><h3>Scheduled tasks</h3><span class="tag off">official</span></div>
+  <div class="quote"><b>Official</b>"Set up tasks that Claude runs automatically or on demand." Type <code>/schedule</code> to access this. "Scheduled tasks run in the cloud, so they don't need your computer to be awake."</div>
+  <p>This is where the other six capabilities compound. A daily inbox triage that actually works is really four capabilities stacked:</p>
+  <ol>
+    <li><strong>File access</strong> holds the triage rules in a markdown file.</li>
+    <li><strong>Connectors</strong> let it read the inbox and draft replies.</li>
+    <li><strong>Memory</strong> holds weeks of your corrections, so the drafts sound like you.</li>
+    <li><strong>Scheduling</strong> runs the whole thing at 6am without you.</li>
+  </ol>
+  <div class="callout"><strong>The honest caveat.</strong> This does not work well on day one. Expect a week or two of correcting it before the output is genuinely good. Say that out loud when you teach it, otherwise people try it once, get a mediocre result, and conclude it does not work.</div>
+</div>
+
+<!-- ============ MORE ============ -->
+<h2 id="more">Also in Cowork, from the official docs</h2>
+<span class="tag off">official</span>
+<ul>
+  <li><strong>Plugins:</strong> "Plugins customize how Claude works for your role, team, and company in Cowork. Each one bundles skills, connectors, and sub-agents into a single package."</li>
+  <li><strong>Live artifacts:</strong> interactive pages and dashboards. Desktop only.</li>
+  <li><strong>Parallel workstreams:</strong> it "coordinates parallel workstreams" for bigger jobs, rather than working strictly one step at a time.</li>
+  <li><strong>Edit with Claude:</strong> "Highlight the text you want changed, click 'Edit with Claude,' and type your request."</li>
+  <li><strong>Excel and PowerPoint handoff:</strong> output "can be further edited with Claude for Excel and Powerpoint."</li>
+  <li><strong>Cloud sessions (beta):</strong> "Cowork runs your tasks in the cloud... your sessions and files are saved to your Claude account."</li>
+  <li><strong>Guided setup:</strong> type <code>/setup-cowork</code> in a first session to install role-matched plugins and connect tools.</li>
+</ul>
+
+<h2 id="perms">Permission modes</h2>
+<span class="tag off">official</span>
+<p>Three modes control how much it checks with you. Worth showing the team, because it is the answer to "what if it does something I did not want."</p>
+<table>
+<thead><tr><th>Mode</th><th>What it does</th><th>Use when</th></tr></thead>
+<tbody>
+<tr><td><strong>Manual</strong></td><td>"Claude pauses and asks for approval for actions."</td><td>You are learning, or the task touches anything that matters.</td></tr>
+<tr><td><strong>Auto</strong></td><td>"Claude keeps working without stopping to ask about every step," with built-in safety reviews.</td><td>A task you have run before and trust.</td></tr>
+<tr><td><strong>Skip</strong></td><td>"Claude doesn't pause to ask and nothing checks its actions automatically."</td><td>Rarely. Not for a team learning the tool.</td></tr>
+</tbody>
+</table>
+<p>Official docs also confirm Claude requires "explicit permission before permanently deleting any files."</p>
+
+<!-- ============ SETUP ============ -->
+<h2 id="setup">Setup that makes it behave</h2>
+
+<h3>1. Global instructions</h3>
+<p>Settings &gt; Cowork &gt; Global instructions. These apply to every session. Official docs: "Use this to specify your preferred tone, output format, or background on your role." Keep it short, one or two lines.</p>
+
+<h3>2. Guardrail instructions for beginners <span class="tag prac">practice</span></h3>
+<p>For a team new to the tool, add a safety line to global instructions. It is the training wheels that let people relax:</p>
+<pre>Before deleting, overwriting, or renaming any existing file,
+show me what will change and wait for my confirmation.</pre>
+<p>Remove it later as people get comfortable.</p>
+
+<h3>3. Capabilities to switch on</h3>
+<p>Settings &gt; Capabilities. Enable the memory features, and enable code execution and file creation so skills and artifacts work. Set tool access to load tools when needed.</p>
+
+<h3>4. One folder to work in</h3>
+<p>Create a single folder and point Cowork at it. Everything the team does stays contained there, and nothing else on their machine is touched.</p>
+
+<!-- ============ GOTCHAS ============ -->
+<h2 id="gotchas">Gotchas and real limits</h2>
+<ol>
+  <li><strong>Files must be inside the folder. <span class="tag prac">practice</span></strong> If you drag a file in from Downloads, Cowork can see it but cannot read it. Everything has to live in the folder you granted access to. This is the number one beginner confusion.</li>
+  <li><strong>Chat memory does not carry into Cowork. <span class="tag off">official</span></strong> They are separate. What Claude knows about you in chat is not there in Cowork.</li>
+  <li><strong>Memory needs a project. <span class="tag off">official</span></strong> Outside a project there is no memory between tasks.</li>
+  <li><strong>Skills do not transfer between computers. <span class="tag prac">practice</span></strong> Back them up.</li>
+  <li><strong>You cannot force a web search. <span class="tag prac">practice</span></strong> Unlike Chat, where you can toggle it mid-conversation.</li>
+  <li><strong>The browser extension is unreliable today. <span class="tag prac">practice</span></strong> Slow, sometimes stops midway, and heavy on usage.</li>
+  <li><strong>Sessions cannot be shared. <span class="tag off">official</span></strong> Live artifacts and plugins with local MCP servers are desktop only.</li>
+</ol>
+
+<!-- ============ CORRECTION ============ -->
+<h2 id="correction">One correction to our existing material</h2>
+<div class="callout stop">
+<strong>Scheduled tasks and whether the app must stay open.</strong> Our recipe library and Session 5 notes currently say Cowork scheduled tasks only run while Claude Desktop is open, and that a run is skipped if the laptop is closed. Anthropic's current documentation says the opposite: <em>"Scheduled tasks run in the cloud, so they don't need your computer to be awake."</em> The official docs win. Worth fixing in those two places before the automation session, and worth knowing so you do not teach the old behaviour.
+</div>
+
+<!-- ============ TEACHING ============ -->
+<h2 id="teaching">The order to teach these in</h2>
+<p>The capabilities build on each other, so this order is not arbitrary. Each one only makes sense once the previous one is real to them.</p>
+<table>
+<thead><tr><th>Order</th><th>Concept</th><th>Why here</th></tr></thead>
+<tbody>
+<tr><td>1</td><td>Chat vs Cowork, and file access</td><td>The whole mental model. Nothing else lands before this does.</td></tr>
+<tr><td>2</td><td>Outcome-first prompting</td><td>They will prompt it like a chatbot and be underwhelmed until you correct this.</td></tr>
+<tr><td>3</td><td>Instructions and projects</td><td>Introduce once they are tired of repeating themselves. The pain has to come first.</td></tr>
+<tr><td>4</td><td>Memory</td><td>Makes sense only after they have a project to hold it.</td></tr>
+<tr><td>5</td><td>Skills</td><td>Needs a workflow they have already run manually, to reverse-engineer from.</td></tr>
+<tr><td>6</td><td>Connectors</td><td>Extends beyond the folder once the folder itself is second nature.</td></tr>
+<tr><td>7</td><td>Scheduled tasks and automation</td><td>The payoff, and it only works when the six below it are in place.</td></tr>
+</tbody>
+</table>
+<div class="callout"><strong>The thread to keep pulling.</strong> Everything traces back to capability one. Local file access is what makes memory possible, which is what makes skills worth building, which is what makes automation actually good. When someone asks why Cowork is different from the chatbot they already use, that is the answer.</div>
+
+<div class="footer">
+  <p>Sources: Anthropic Help Centre, <a href="https://support.claude.com/en/articles/13345190-get-started-with-claude-cowork">Get started with Claude Cowork</a> and <a href="https://support.claude.com/en/articles/14116274-organize-your-tasks-with-projects-in-claude-cowork">Organize your tasks with projects in Claude Cowork</a>, plus practitioner technique from the two reference videos. Items tagged <span class="tag prac">practice</span> are not in the official docs and may change as the product does.</p>
+</div>
+
+</div>
+</div>
+
+<script>
+  var links = Array.prototype.slice.call(document.querySelectorAll('aside a'));
+  var secs = links.map(function(a){return document.querySelector(a.getAttribute('href'));});
+  var obs = new IntersectionObserver(function(es){
+    es.forEach(function(e){ if(e.isIntersecting){ var i=secs.indexOf(e.target);
+      links.forEach(function(l){l.classList.remove('active');}); if(i>-1) links[i].classList.add('active'); } });
+  }, { rootMargin:'-10% 0px -80% 0px' });
+  secs.forEach(function(s){ if(s) obs.observe(s); });
+</script>
+</body>
+</html>
