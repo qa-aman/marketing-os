@@ -44,3 +44,7 @@ anthropic-course/*.zip
 
 # local-only: contains Google Form edit/responses links
 anthropic-course/pulse-form-links.md
+
+# local test outputs generated while rehearsing the demos - not part of the shipped kit
+anthropic-course/verdal-marketing/projects/*.pptx
+anthropic-course/verdal-marketing/projects/repotting-captions.md
