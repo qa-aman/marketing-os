@@ -11,9 +11,9 @@ Palette: botanical green `#2F6B4F`, cream `#F7F4EC`, terracotta `#C56B47`, ink `
 **On screen:**
 - Bigger outputs and automation
 - Session 5 of 6 - Cowork for the team
-- Build things that keep working: dashboards that refresh, jobs that run themselves.
+- Build things that keep working: dashboards that rebuild, jobs that run themselves.
 
-**Notes:** Welcome them back. Session 5 of 6. Today they stop making one-off things and start building outputs that keep working - dashboards that refresh themselves and jobs that run without anyone pressing a button.
+**Notes:** Welcome them back. Session 5 of 6. Today they stop making one-off things and start building outputs that keep working - dashboards that rebuild themselves and jobs that run without anyone pressing a button.
 
 ---
 
@@ -23,16 +23,16 @@ Palette: botanical green `#2F6B4F`, cream `#F7F4EC`, terracotta `#C56B47`, ink `
 - Kicker: So far and today's promise
 - So far you make one thing at a time. Today you build outputs that stay alive.
 - Sub: One prompt, one file, done. Today: one prompt, and Cowork keeps it current.
-- Right panel "Build once, keeps working" showing: a pinned Verdal AI-search dashboard and a weekly competitor digest scheduled every Sunday.
+- Right panel "Build once, keeps working" showing: a Verdal AI-search dashboard and a weekly competitor digest scheduled every Sunday.
 
-**Notes:** Anchor them in where they have come from. Sessions 1 through 4 covered single tasks: one brief, one draft, one report. Today the output stays alive. The promise: by the end they will have a pinned dashboard and a scheduled job running for Verdal.
+**Notes:** Anchor them in where they have come from. Sessions 1 through 4 covered single tasks: one brief, one draft, one report. Today the output stays alive. The promise: by the end they will have a dashboard and a scheduled job running for Verdal.
 
 ---
 
 ## Slide 3 - Agenda
 
 **On screen (3 items):**
-1. Live artifacts - dashboards that refresh their data
+1. Artifacts - dashboards Cowork builds and rebuilds
 2. Scheduled tasks - recurring jobs that run on their own
 3. Parallel and research workflows - Cowork works on several things at once
 
@@ -42,28 +42,28 @@ Right panel: matching short list of the three things they will build in the lab.
 
 ---
 
-## Slide 4 - Live artifacts
+## Slide 4 - Artifacts
 
 **On screen:**
-- Kicker: Live artifacts
-- A live artifact is a dashboard that refreshes.
-- Sub: Build it once. Pin it. Click refresh for new data - no re-prompting needed.
-- Right panel "Verdal AI-search visibility dashboard": bar chart of three keyword opportunities (indoor plant care guide 78, repot monstera 61, plant watering schedule 54), last refreshed timestamp.
+- Kicker: Artifacts
+- An artifact is a dashboard Cowork builds for you.
+- Sub: Build it once. For new data, re-run the task that built it, or schedule that task so it rebuilds itself.
+- Right panel "Verdal AI-search visibility dashboard": bar chart of three keyword opportunities (indoor plant care guide 78, repot monstera 61, plant watering schedule 54), last updated timestamp.
 
-**Notes:** Live artifacts are the biggest shift in how they think about Cowork output. A static file is done when it is written. A live artifact is a small app: you pin it, you click refresh, and it fetches fresh data. Walk them through the Verdal example on the right.
+**Notes:** Artifacts are the biggest shift in how they think about Cowork output. A static file is done when it is written. Since 19-08-2026 Cowork makes standard artifacts: an interactive page you open and use. An artifact is not a live feed. To get new data, re-run the task that built it, or schedule that task so it rebuilds on its own. Older live artifacts still open but cannot be edited in place. Walk them through the Verdal example on the right.
 
 ---
 
-## Slide 5 - How to build a live artifact
+## Slide 5 - How to build an artifact
 
 **On screen (3 steps):**
-1. Turn on Artifacts and Code Execution in Cowork settings
-2. Use the words "live artifact" in your prompt
-3. Pin it to your sidebar - click refresh anytime for new data
+1. Describe the dashboard you want and what it should show
+2. Point it at the files or connectors that hold the data
+3. To update it, re-run the task, or schedule the task so it rebuilds itself
 
-Right panel "Tip - the words that matter": shows the contrast between saying "live artifact" (works) vs "dashboard" without the phrase (produces a static file). Settings path: Cowork preferences - Features - Artifacts + Code Execution - On.
+Right panel "Tip - how it stays current": shows a prompt that builds the dashboard, then "Schedule it to rebuild every Sunday" for fresh data. Note: older live artifacts still open but cannot be edited in place.
 
-**Notes:** Three steps. Stress step 2: the words live artifact matter. If they do not say it, Cowork will write a static markdown file and they will wonder why nothing refreshes.
+**Notes:** Three steps. Stress step 3: an artifact is only as current as the last time its task ran. If they want new data, they re-run the task or schedule it. To update a dashboard, they do not edit it by hand.
 
 ---
 
@@ -73,9 +73,9 @@ Right panel "Tip - the words that matter": shows the contrast between saying "li
 - Kicker: Scheduled tasks
 - Some jobs should run on their own.
 - Sub: Set it once. Cowork runs it every week and saves the file to your folder.
-- Right panel "New scheduled task" with four fields: Name (Verdal weekly competitor digest), Folder (verdal-marketing/projects/), Frequency (Every Sunday at 9am), Status (Active).
+- Right panel "New scheduled task" with fields: Name (Verdal weekly competitor digest), Folder (verdal-marketing/projects/, optional), Frequency (Every Sunday at 9am), Approval mode (Manual). The task also has a prompt and an optional model.
 
-**Notes:** Some work should just happen. A weekly competitor digest, a monthly content brief - these are repeatable and predictable. Set the task once, Cowork runs it on the schedule you pick. Show the mock form on the right and talk through each field.
+**Notes:** Some work should just happen. A weekly competitor digest, a monthly content brief - these are repeatable and predictable. Set the task once, Cowork runs it on the schedule you pick. Show the mock form on the right and talk through each field: task name, prompt, approval mode, frequency (hourly, daily, weekly, weekdays or manual), an optional model, and an optional folder. To create one, open the Scheduled page in the sidebar, choose New task, then Create with Claude or Set up manually. You can also type /schedule. Tasks are paused or resumed; there is no status field. Tasks run remotely even with the laptop asleep, unless a local folder is selected with "Require this computer". Then they run only while the computer is awake and Claude Desktop is open.
 
 ---
 
@@ -108,11 +108,11 @@ Right panel "Tip - the words that matter": shows the contrast between saying "li
 
 **On screen:**
 - Kicker: The control center
-- Scheduled tasks plus live artifacts equals a marketing control center that updates itself.
+- Scheduled tasks plus artifacts equals a marketing control center that updates itself.
 - Sub: You set it up once. From then on, you just open it.
-- Right panel "How it connects": Sunday 9am scheduled task runs -> data written to projects/weekly-digest.md -> you open the pinned dashboard Monday morning -> live artifact reads the new file and shows fresh data.
+- Right panel "How it connects": Sunday 9am scheduled task runs -> data written to projects/weekly-digest.md and the dashboard rebuilt -> you open the dashboard Monday morning -> it shows fresh data.
 
-**Notes:** This is the payoff idea for the session. Scheduled tasks fill the data. Live artifacts surface it. You pin the dashboard once and it is always current - you just open it on Monday morning. Let this land before moving to the demo.
+**Notes:** This is the payoff idea for the session. The scheduled task fills the data and rebuilds the dashboard. You just open it on Monday morning. Let this land before moving to the demo.
 
 ---
 
@@ -121,11 +121,11 @@ Right panel "Tip - the words that matter": shows the contrast between saying "li
 **On screen:**
 - Kicker: Live demo - watch this
 - Build a Verdal dashboard, then schedule a weekly digest.
-- Code block prompt: "Load verdal-marketing/. Build a LIVE ARTIFACT showing this week's keyword opportunities and competitor activity for Verdal. Then schedule a weekly competitor digest every Sunday at 9am, saved to projects/weekly-digest.md."
-- Pill: It refreshes itself
-- Right panel "What comes back": live artifact created and pinned, dashboard shows keyword bars and competitor summary, scheduled task set every Sunday 9am, projects/weekly-digest.md will appear each week.
+- Code block prompt: "Load verdal-marketing/. Build an artifact dashboard showing this week's keyword opportunities and competitor activity for Verdal. Then schedule a weekly competitor digest every Sunday at 9am, saved to projects/weekly-digest.md, that rebuilds the dashboard."
+- Pill: It rebuilds itself
+- Right panel "What comes back": artifact dashboard created, dashboard shows keyword bars and competitor summary, scheduled task set every Sunday 9am, projects/weekly-digest.md will appear each week.
 
-**Notes:** Switch to Cowork. Paste the prompt, narrate what Cowork does: it builds the live artifact first, shows you the pinned dashboard, then sets up the scheduled task. Open the dashboard and click refresh to show it is live. Key line: one prompt, and Cowork runs this every week from here on.
+**Notes:** Switch to Cowork. Paste the prompt, narrate what Cowork does: it builds the artifact first, shows you the dashboard, then sets up the scheduled task. Re-run the task to show the dashboard update. Key line: one prompt, and Cowork runs this every week from here on.
 
 ---
 
@@ -133,23 +133,23 @@ Right panel "Tip - the words that matter": shows the contrast between saying "li
 
 **On screen:**
 - Kicker: Your turn - 45 minutes
-- Pin an artifact, set a schedule.
-- Steps: 1 Build a simple Verdal live artifact - keyword tracker or content calendar. 2 Pin it and click refresh to see it update. 3 Create one scheduled task that runs weekly.
-- Right code block starter prompt: Load verdal-marketing/context/. Build a LIVE ARTIFACT that tracks Verdal's top 5 keyword opportunities this week and flags any new content from The Sill or Bloomscape. Pin it. Then schedule this same research task to run every Monday at 8am, saving a summary to projects/weekly-brief.md.
+- Build an artifact, set a schedule.
+- Steps: 1 Build a simple Verdal artifact - keyword tracker or content calendar. 2 Re-run the task to see it update. 3 Create one scheduled task that runs weekly.
+- Right code block starter prompt: Load verdal-marketing/context/. Build an artifact that tracks Verdal's top 5 keyword opportunities this week and flags any new content from The Sill or Bloomscape. Then schedule this same research task to run every Monday at 8am, saving a summary to projects/weekly-brief.md.
 - Footer: On a shared login? Follow along while the volunteer drives, then set this up at your desk as homework.
 
-**Notes:** Attendees work for 45 minutes. Circulate. Two blockers to watch: Artifacts and Code Execution not turned on in settings, and using the word dashboard instead of live artifact.
+**Notes:** Attendees work for 45 minutes. Circulate. Two blockers to watch: expecting the artifact to update on its own instead of re-running or scheduling the task, and not finding the Scheduled page in the sidebar.
 
 ---
 
 ## Slide 12 - Debrief
 
 **On screen (3 questions):**
-- What will you put on a live dashboard for your own brand?
+- What will you put on a dashboard for your own brand?
 - What weekly job would save you the most time if it ran itself?
-- What surprised you about the refresh?
+- What surprised you when the dashboard updated?
 
-**Notes:** Let a few people answer each question. The goal is to surface what clicked and what did not. The refresh question often leads to the best discussion: people realize they have been re-running prompts manually every week for things Cowork could own.
+**Notes:** Let a few people answer each question. The goal is to surface what clicked and what did not. The update question often leads to the best discussion: people realize they have been re-running prompts manually every week for things Cowork could own.
 
 ---
 

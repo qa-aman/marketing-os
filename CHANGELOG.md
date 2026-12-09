@@ -1,5 +1,19 @@
 # Changelog
 
+## v0.2.1 (09-12-2026)
+
+### Workshop module 1 - Cowork facts corrected to match current Claude docs
+
+- Lesson 0: Chat and Cowork are one Claude experience (16-09-2026), Cowork needs a paid plan, desktop on Mac, Windows or Linux (beta), global instructions path updated.
+- Lesson 3: Projects path now Projects > "+" with Start from scratch, Import from project, Use an existing folder; project memory shared with account memory unless turned off.
+- Lesson 4: added per-tool permissions (Always allow, Needs approval, Always ask, Blocked).
+- Lesson 5: live artifacts were replaced by standard artifacts on 19-08-2026; removed the "live artifact" trigger phrase and auto-refresh claims, added a legacy note, new settings toggle, Customize > Connectors path.
+- Lesson 6: skills at Customize > Skills, plugins at Customize > Plugins (Discover, Add); no named official plugin skill list.
+- Lesson 7: built-in browser is the default on desktop, Claude in Chrome is optional, browser choice in Settings > Cowork.
+- Lesson 8: Scheduled sidebar item, New task flow, documented frequencies, "Require this computer" behavior; removed the self-updating pinned artifact claim.
+- Lesson 2: prompt now says "in the last 12 months" instead of "in 2024".
+- Skills cowork-4 and cowork-5: lesson 5 renamed Artifacts, removed "refresh themselves" wording.
+
 ## v0.2.0 (02-05-2026)
 
 ### Skills - book frameworks added to all 21 skills

@@ -21,13 +21,13 @@ Fetch and return transcripts from YouTube videos using the bundled Python script
 Run the script with the video URL or ID:
 
 ```bash
-uv run .claude/skills/youtube-transcript/scripts/get_transcript.py "VIDEO_URL_OR_ID"
+uv run "${CLAUDE_SKILL_DIR}/scripts/get_transcript.py" "VIDEO_URL_OR_ID"
 ```
 
 For timestamped output:
 
 ```bash
-uv run .claude/skills/youtube-transcript/scripts/get_transcript.py "VIDEO_URL_OR_ID" --timestamps
+uv run "${CLAUDE_SKILL_DIR}/scripts/get_transcript.py" "VIDEO_URL_OR_ID" --timestamps
 ```
 
 ### Step 2: Handle the output

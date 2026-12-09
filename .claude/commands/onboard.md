@@ -122,7 +122,8 @@ Two ways to start:
 OPTION A (faster): Drop your existing docs into the uploads/ folder.
   - Any format works: PDF, PPTX, DOCX, MD, TXT, CSV
   - Good sources: brand guidelines, pitch deck, website copy, past articles, ICP research, competitor analysis
-  - Then run: python scripts/ingest.py
+  - Then run from the project folder: python scripts/ingest.py
+    (installed as a plugin: python "${CLAUDE_PLUGIN_ROOT}/scripts/ingest.py")
   - Tell me when the script finishes and I will check what was extracted.
 
 OPTION B (no existing docs): Type "start" and I will interview you section by section.
@@ -213,7 +214,7 @@ Work through gaps in this order: company -> role -> brand/voice -> services -> i
 ### Step 3: Writing to knowledge/ files
 
 When writing files:
-1. Use `knowledge.example/saas/` as the structural template for each file type.
+1. Use `knowledge.example/saas/` as the structural template for each file type (installed as a plugin, it is at `${CLAUDE_PLUGIN_ROOT}/knowledge.example/saas/`).
 2. Replace all Threadline/fictional content with the cloner's actual content.
 3. Use DD-MM-YYYY date format anywhere a date appears.
 4. Add at the top: `# Last updated via /onboard - DD-MM-YYYY`
@@ -323,7 +324,7 @@ knowledge/
 
 - No fictional content from knowledge.example/ has leaked. Check for "Threadline", "Maya", "Ramp", "threadline.com" - replace with cloner's content or `[NOT PROVIDED]`.
 - Date format is DD-MM-YYYY everywhere.
-- File structure matches the corresponding example in `knowledge.example/saas/`.
+- File structure matches the corresponding example in `knowledge.example/saas/` (plugin install: `${CLAUDE_PLUGIN_ROOT}/knowledge.example/saas/`).
 - voice.md contains real examples from uploaded content or cloner input, not invented examples.
 
 ---

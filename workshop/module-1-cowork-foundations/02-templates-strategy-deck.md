@@ -12,7 +12,7 @@ Most marketers spend hours rebuilding the same deck structure every quarter, cop
 
 ## Step by step
 
-1. Open Claude Cowork on your desktop.
+1. Open the Claude desktop app and pick Cowork in the message box.
 2. Load your `verdal-marketing/` folder the same way you did in Lesson 1.
 3. Load a second folder at the same time: a folder of Verdal brand photos (product shots, lifestyle imagery, plant close-ups). Cowork supports loading multiple folders at once - click the folder icon again and select the photos folder. Both folders are now in scope.
 4. Because your `context/` files and global instructions are already in place from Lesson 1, Cowork reads `brand-context.md`, `brand-voice.md`, and `ideal-customer-profile.md` automatically before it does anything else.
@@ -24,7 +24,7 @@ Most marketers spend hours rebuilding the same deck structure every quarter, cop
 ## The prompt
 
 ```
-Read templates/strategy-deck-outline.md and all files in context/. Then research current marketing trends for DTC plant care and wellness brands in 2024 - focus on subscription growth, retention tactics, and low-cost acquisition channels.
+Read templates/strategy-deck-outline.md and all files in context/. Then research current marketing trends for DTC plant care and wellness brands in the last 12 months - focus on subscription growth, retention tactics, and low-cost acquisition channels.
 
 Using those trends and Verdal's priorities (grow Care Box subscriptions, lower acquisition cost), generate a 12-slide strategy deck that follows the template exactly. Replace every image placeholder with a relevant photo from the brand photos folder I have loaded. Write all slide copy in Verdal's voice: warm, expert, plain. No corporate language.
 

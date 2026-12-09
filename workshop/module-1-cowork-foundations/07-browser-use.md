@@ -12,18 +12,15 @@ Some research only exists inside a live browsing session. There is no file to up
 
 ## Connect this first
 
-This lesson needs Cowork to control a real browser:
+This lesson needs Cowork to control a browser. On the desktop app, Cowork uses a built-in browser by default, so you can start without installing anything. Claude in Chrome is optional: if you prefer to use your own Chrome, choose which browser Cowork uses in Settings > Cowork. Browser tasks need the desktop app open.
 
-- Enable **Claude in Chrome** under Customize > Connectors
-- Install the **official Claude extension** from the Chrome Web Store and pin it
-
-Steps and tips are in [connectors-setup.md](../connectors-setup.md#module-1-tools). Set it up, confirm the extension is installed and signed in, then continue.
+Steps and tips for the optional Chrome setup are in [connectors-setup.md](../connectors-setup.md#module-1-tools).
 
 ## Step by step
 
-1. **Enable the Chrome connector.** In Claude desktop, go to Customize > Connectors. Find "Claude in Chrome" and toggle it on. This is the permission that lets Cowork control a browser session on your machine.
+1. **Choose your browser.** In Claude desktop, go to Settings > Cowork and check which browser Cowork will use. The built-in browser is the default and needs no extra setup.
 
-2. **Install the official Chrome extension.** Open the Chrome Web Store and search for "Claude." Install the extension published by Anthropic. Do not install third-party alternatives - only the official Anthropic extension works with Cowork's browser tool.
+2. **Optional: use Claude in Chrome.** If you want Cowork to work in your own Chrome, set up Claude in Chrome and select it in the same setting. Skip this step to stay on the built-in browser.
 
 3. **Build your prompt list.** In your `verdal-marketing/context/` folder, create a plain text file called `ai-search-prompts.txt`. Write one target query per line - the searches a potential customer might run where you want Verdal to appear. Aim for 10 to 20 prompts to start. Examples:
 
@@ -32,12 +29,12 @@ Steps and tips are in [connectors-setup.md](../connectors-setup.md#module-1-tool
    how to care for a monstera indoors
    premium houseplant delivery Portland
    plant care tips for beginners
-   best plant subscription box 2024
+   best plant subscription box
    ```
 
 4. **Run the prompt.** Paste the prompt from the section below into Cowork and send it.
 
-5. **Grant browser permission.** Cowork will ask for permission to open and control a Chrome window. Click Allow. A browser session will open on your screen - you can minimize it and work on other things.
+5. **Grant browser permission.** Cowork will ask for permission to open and control a browser. Click Allow. A browser session will open - you can work on other things while it runs, but keep the desktop app open.
 
 6. **Let it run in the background.** The task takes roughly 15 to 20 minutes. Cowork works through each prompt on each platform sequentially. You do not need to watch it. When it finishes, it will notify you and write the Excel file to your projects folder.
 
@@ -80,9 +77,9 @@ Use the brand name Verdal. Run everything in the background and notify me when t
 
 ## Common mistakes
 
-- **Installing the wrong Chrome extension.** Third-party Claude extensions will not work with Cowork's browser tool. Only the extension published by Anthropic on the Chrome Web Store connects correctly.
+- **Closing the desktop app mid-run.** Browser tasks need the Claude desktop app open. If you quit it, the task stops.
 - **A vague or inconsistent prompt list.** If your prompts change between runs, the week-over-week comparison is meaningless. Lock the list in a file and treat it as a standing asset. Only add or retire prompts intentionally, and note the date when you do.
-- **Skipping the browser permission step.** If you dismiss or deny the permission request, Cowork cannot open a Chrome session and the task will stall. Click Allow when prompted.
+- **Skipping the browser permission step.** If you dismiss or deny the permission request, Cowork cannot open a browser session and the task will stall. Click Allow when prompted.
 - **Expecting instant results.** This task runs across three platforms for every prompt in your list. Budget 15 to 20 minutes. Start it before a meeting, not when you need results in five minutes.
 - **Not opening the raw-data tab first.** The insights tab synthesizes the data, but spot-checking a few raw rows tells you whether the capture quality is good before you trust the summary.
 

@@ -62,7 +62,7 @@ General tips:
 - Install only the official extension and sign in with the same Claude account.
 
 **skill-creator skill and the official marketing plugin** (Lesson 6).
-- Customize > Claude Skills > add skill-creator.
+- Customize > Skills. To make a skill, run the workflow, then ask Claude to "Package what we just did into a skill".
 - Skills docs: https://code.claude.com/docs/en/skills
 - Plugins (browse and install): https://code.claude.com/docs/en/plugins
 

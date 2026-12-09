@@ -26,7 +26,7 @@ Palette: botanical green `#2F6B4F`, cream `#F7F4EC`, terracotta `#C56B47`, ink `
 **On screen (3 items):**
 1. Connectors - Google Workspace and Microsoft 365
 2. Other connectors - scraping, analytics, deck builders
-3. Claude in Chrome - browsing real websites
+3. Browser use - browsing real websites
 
 Right panel: Customize > Connectors list showing Google Workspace, Microsoft 365, web scraping, analytics, deck builders, and more in the library.
 
@@ -65,28 +65,30 @@ Right panel: Customize > Connectors list showing Google Workspace, Microsoft 365
 
 **Notes:** Beyond Google and Microsoft there is a connector library with more categories. The library grows over time, so show attendees where to browse it.
 
-## Slide 8 - Claude in Chrome
+## Slide 8 - Browser use
 **On screen:**
 - Cowork can browse real websites.
 - It clicks, reads, and captures what it finds.
+- On desktop it uses a built-in browser by default. Claude in Chrome is optional: choose it in Settings > Cowork.
 - Right panel task example: "Check if Verdal shows up when people search for AI for plant food. Screenshot the top three results and save them to projects/search-audit.md."
 
-**Notes:** Claude in Chrome is different from connectors: it gives Cowork a browser. Main use case is research that requires visiting a live page - checking search results, reading a competitor's site, or grabbing live pricing.
+**Notes:** Browser use is different from connectors: it gives Cowork a browser. On desktop Claude uses a built-in browser by default; Claude in Chrome is optional, and you choose it in Settings > Cowork. Main use case is research that requires visiting a live page - checking search results, reading a competitor's site, or grabbing live pricing.
 
 ## Slide 9 - Safety note
 **On screen:**
 - Grant the minimum access a tool asks for. Read-only is usually enough.
 - You can revoke any connector at any time in Customize > Connectors.
+- Each connector tool has a permission level: Always allow, Needs approval, Always ask, or Blocked. Read-only tools are the safe ones to allow; keep anything that writes or sends on Needs approval, Always ask, or Blocked.
 - Right: dialog mock "Allow Claude to read your Gmail messages and threads? Cowork will not send emails on your behalf." Buttons: Allow / Not now. Note: choose read-only where the option appears.
 
-**Notes:** Do not skip this slide. Non-technical attendees worry about over-granting. The rule is simple: minimum access, read-only where possible, revoke any time.
+**Notes:** Do not skip this slide. Non-technical attendees worry about over-granting. The rule is simple: minimum access, read-only where possible, the right permission level per tool, revoke any time.
 
 ## Slide 10 - Live demo
 **On screen:**
 - Pull a real email into a Verdal deliverable.
 - Prompt: "Read my Gmail, find the latest plant-care trends email a teammate sent, pull the key points, and add a short 'this month' section to projects/verdal-newsletter.md."
 - Pill: "Live data, straight into your files"
-- Right panel: file tree showing verdal-newsletter.md updated now. Note: Cowork also did a quick Chrome browse to verify one trend claim.
+- Right panel: file tree showing verdal-newsletter.md updated now. Note: Cowork also did a quick browser check to verify one trend claim.
 
 **Notes:** Switch to Cowork. Connect Gmail live if not already done. Paste the prompt. Narrate: watch it read the Gmail thread, pull the key points, then open the newsletter file and write the new section. Key line: the prompt touched a live inbox and a local file in the same task.
 

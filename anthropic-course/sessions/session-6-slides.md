@@ -28,7 +28,7 @@ Palette: botanical green `#2F6B4F`, cream `#F7F4EC`, terracotta `#C56B47`, ink `
 2. Validate and share a skill with the team
 3. Course recap, quiz, and where to go next
 
-Right panel: the Verdal folder tree including templates/weekly-content-brief.skill.
+Right panel: the Verdal folder tree including templates/weekly-content-brief/ (the skill folder).
 
 **Notes:** Three segments today. The lab includes a short quiz and a prompt-planning exercise. Lightest session on new content, heaviest on consolidation.
 
@@ -44,9 +44,9 @@ Right panel: the Verdal folder tree including templates/weekly-content-brief.ski
 **On screen:**
 - You choose what Cowork does without asking.
 - Start cautious. Loosen permissions only once you trust the workflow.
-- Right panel: option 1 - ask every time (safest, recommended to start); option 2 - allow within this folder (unlocks for trusted workflows). Note: Settings > Permissions.
+- Right panel: three modes chosen from the chat box - Manual (ask before acting, start here); Auto (an automated check blocks unsafe actions); Skip (act without asking). Cowork still asks before permanently deleting files.
 
-**Notes:** Point to Settings > Permissions in the app. The default is ask every time - the safest starting point. Recommend staying cautious until they have run a skill at least three times.
+**Notes:** Point to the permission mode in the chat box. Manual asks before acting and is the safest starting point. Auto lets an automated check block unsafe actions. Skip acts without asking. Recommend staying on Manual until they have run a skill at least three times. Whatever the mode, Cowork still asks before permanently deleting files. For connectors, each tool can be set to Always allow, Needs approval, Always ask, or Blocked.
 
 ## Slide 6 - Sensitive data
 **On screen:**
@@ -67,10 +67,10 @@ Right panel: the Verdal folder tree including templates/weekly-content-brief.ski
 ## Slide 8 - Sharing with the team
 **On screen:**
 - Package your skill. A colleague installs it in one step.
-- Use the Skill Creator to package. Hand the file to a teammate. They get the same output you get, every time.
-- Right panel "Share" flow: your skill -> package via Skill Creator -> weekly-content-brief.skill -> teammate installs -> same output, same brand.
+- Zip the skill folder and hand it to a teammate, or share it inside your organization. They get the same output you get, every time.
+- Right panel "Share" flow: your skill -> zip the skill folder -> weekly-content-brief.zip -> teammate uploads it (Customize > Skills > "+" > Create skill > Upload a skill) -> same output, same brand.
 
-**Notes:** The packaged skill is a single file. A teammate installs it from the Skills panel - nothing to configure. The Skill Creator in the app handles packaging. Walk through this briefly, then show it live in the demo.
+**Notes:** A skill is a folder, and a ZIP of that folder is a single file. A teammate uploads it via Customize > Skills > "+" > Create skill > Upload a skill - nothing to configure. On Team and Enterprise plans you can share inside your organization instead: the three-dot menu next to the skill, then Share, after an owner enables sharing in Organization settings > Plugins & skills. Walk through this briefly, then show it live in the demo.
 
 ## Slide 9 - Check the output
 **On screen:**
@@ -92,7 +92,7 @@ Right panel: the Verdal folder tree including templates/weekly-content-brief.ski
 **On screen:**
 - What you can do now.
 - Six sessions. Six real capabilities.
-- Right panel "The whole course" checklist: hand Cowork a task and watch it work / set standing context and projects / build and run a skill / connect your tools / build a live artifact and schedule a job / share safely with the team.
+- Right panel "The whole course" checklist: hand Cowork a task and watch it work / set standing context and projects / build and run a skill / connect your tools / build an artifact and schedule a job / share safely with the team.
 
 **Notes:** Let this land. Run through each item out loud. Ask the room: which one changed how you work most? This is the moment to celebrate what they have built across six sessions.
 
@@ -102,9 +102,9 @@ Right panel: the Verdal folder tree including templates/weekly-content-brief.ski
 - Validate and share a Verdal skill.
 - Prompt: "Run the weekly-content-brief skill once on Verdal, show me the output, and if it looks good, package it so I can share it with the team."
 - Pill: "Test, then share"
-- Right panel "What comes back": projects/weekly-content-brief.md (test output), templates/weekly-content-brief.skill (ready to share). Caption: on-brand output confirmed.
+- Right panel "What comes back": projects/weekly-content-brief.md (test output), templates/weekly-content-brief.zip (ready to share). Caption: on-brand output confirmed.
 
-**Notes:** Switch to Cowork. Run the weekly-content-brief skill on Verdal, narrate what comes back, confirm it looks right, then use the Skill Creator to package it. Key line: one command and now a teammate can run this exact workflow without any setup.
+**Notes:** Switch to Cowork. Run the weekly-content-brief skill on Verdal, narrate what comes back, confirm it looks right, then zip the skill folder to package it. Key line: one command and now a teammate can run this exact workflow without any setup.
 
 ## Slide 13 - Your turn (lab)
 **On screen:**
@@ -120,7 +120,7 @@ Right panel: the Verdal folder tree including templates/weekly-content-brief.ski
 - Anthropic's free Cowork course covers everything in this workshop and more, with a shareable certificate when you finish.
 - Right panel: "Introduction to Claude Cowork - Anthropic's official self-paced course. Free. Certificate included." anthropic.skilljar.com
 
-**Notes:** The official Anthropic Cowork course has video lessons, exercises, and a shareable certificate. It takes about three hours and is self-paced. This is the right next step for anyone who wants to go deeper or needs the credential.
+**Notes:** The official Anthropic Cowork course has video lessons, exercises, and a shareable certificate. It takes about 2 to 3 hours and is self-paced. This is the right next step for anyone who wants to go deeper or needs the credential.
 
 ## Slide 15 - Course complete (title)
 **On screen:**

@@ -4,7 +4,7 @@ A live, hands-on workshop that shows a non-technical marketing team the full ran
 
 ## What Cowork is (the one-line frame)
 
-Claude Chat runs in the cloud and hands you text. Claude Cowork is a local desktop agent: you give it a folder, it reads your files, connects to your tools, does multi-step work, and saves finished output back into the folder. For most marketing tasks, Cowork is where the real work happens.
+Plain chat answers your question with text. Claude Cowork does multi-step work on your files and tools: you give it a folder, it reads your files, connects to your tools, and saves finished output back into the folder. Since 16-09-2026 Chat and Cowork are one Claude (https://claude.com/blog/cowork-is-now-claude): Cowork capabilities work in any conversation, and you pick Cowork or Chat in the message box. Cowork runs tasks in an isolated cloud environment; the desktop app adds local file access, browser use and computer use. Plans: Pro, Max, Ultra, Team, Enterprise. The desktop app runs on macOS, Windows and Linux (beta); Cowork also works on web and mobile, but local folders need desktop. For most marketing tasks, Cowork is where the real work happens.
 
 ## The complete capability map
 
@@ -19,15 +19,15 @@ This is the full set the team should leave knowing. Sources: Anthropic's officia
 | 5 | Standing context: global instructions | Rules that apply to every session, set once. |
 | 6 | Projects | Reusable workspaces with their own instructions, context, and memory, for work you repeat. |
 | 7 | Skills | Package a workflow so Cowork repeats it on demand with the same quality. |
-| 8 | Plugins | Bundle skills, connectors, and helpers into one package to share your team's expertise. |
+| 8 | Plugins | Bundle skills, connectors, and sub-agents into one package to share your team's expertise. Plugins also work in chat and Claude Code. |
 | 9 | Connectors (Google Workspace) | Live access to Drive, Gmail, and Calendar. |
 | 10 | Connectors (Microsoft 365) | Live access to Outlook, OneDrive, SharePoint, and Teams. |
 | 11 | Connectors (other tools) | Scraping, analytics, deck builders, and more, via the connector library. |
-| 12 | Claude in Chrome | Cowork browses real websites for you: clicking, reading, capturing. |
-| 13 | Live artifacts | Interactive dashboards and docs that refresh their data when reopened. |
-| 14 | Scheduled tasks | Recurring jobs that run on their own, for example a weekly report. |
+| 12 | Browser use | Cowork browses real websites for you: clicking, reading, capturing. On desktop Claude uses a built-in browser by default; Claude in Chrome is optional (choose it in Settings > Cowork). |
+| 13 | Artifacts | Dashboards and docs Cowork builds as standard artifacts. To update one, re-run or schedule the task that rebuilds it. |
+| 14 | Scheduled tasks | Recurring jobs that run on their own (remotely, even with the laptop asleep), for example a weekly report. |
 | 15 | Parallel and research workflows | Cowork spins helpers to work on batches or research several things at once. |
-| 16 | Safety and review | Permission modes, reviewing output before it ships, keeping sensitive work safe. |
+| 16 | Safety and review | Permission modes (Manual, Auto, Skip), per-connector tool permissions, reviewing output before it ships, keeping sensitive work safe. |
 | 17 | Sharing with the team | Validate a skill, package it, and hand it to a colleague. |
 
 ## Delivery format: a series of 2-hour sessions
@@ -68,15 +68,15 @@ Anthropic Module 2, part B. Capabilities 7-8.
 
 ### Session 4 - Connect your tools
 Anthropic Module 3, widened. Capabilities 9-12.
-- Connectors: Google Workspace, Microsoft 365, and others. Claude in Chrome.
-- **Demo:** connect Gmail or Drive, pull a real item into a Verdal deliverable, then a quick Chrome browse.
+- Connectors: Google Workspace, Microsoft 365, and others, with per-tool permission levels (Always allow, Needs approval, Always ask, Blocked). Browser use: a built-in browser by default, Claude in Chrome optional.
+- **Demo:** connect Gmail or Drive, pull a real item into a Verdal deliverable, then a quick browse.
 - **Lab:** attendees connect one tool they already use and pull one thing from it.
 
 ### Session 5 - Bigger outputs and automation
 Widened coverage. Capabilities 13-15.
-- Live artifacts, scheduled tasks, parallel and research workflows.
-- **Demo:** build a Verdal live artifact, then schedule a weekly competitor digest.
-- **Lab:** attendees pin a live artifact and set one scheduled task.
+- Artifacts, scheduled tasks, parallel and research workflows.
+- **Demo:** build a Verdal artifact dashboard, then schedule a weekly competitor digest that rebuilds it.
+- **Lab:** attendees build an artifact dashboard and set one scheduled task.
 
 ### Session 6 - Safety, sharing, and next steps
 Anthropic Modules 4 and 5. Capabilities 16-17.
@@ -104,4 +104,4 @@ The Anthropic course modules map to our sessions like this: Module 1 to Session 
 
 ## Learning outcomes
 
-By the end, each attendee can: hand Cowork a real task and steer it, set standing context and a project, build and run a Skill, connect one tool, build a live artifact, schedule a recurring job, and share a skill safely with a colleague.
+By the end, each attendee can: hand Cowork a real task and steer it, set standing context and a project, build and run a Skill, connect one tool, build an artifact, schedule a recurring job, and share a skill safely with a colleague.

@@ -36,7 +36,7 @@ Keep this section tight. Use the agenda slide to signal how far you are. Cover, 
 
 2. **Global instructions.** A short block of text you write once in Settings. Cowork reads it before every task, in every session, in every folder. It is a standing briefing, not a per-task paste. Keep it short: voice, folder conventions, output format. Under 100 words is plenty.
 
-3. **Where to set them.** Settings is the gear icon, bottom left. Settings > Cowork > Global instructions. One text field. Type it, save it, done. Show this live in the app for 30 seconds. Do not linger.
+3. **Where to set them.** Settings is the gear icon, bottom left. Settings > Cowork > Global instructions (in the new experience: Settings > Your Claude > Instructions for Claude). One text field. Type it, save it, done. Show this live in the app for 30 seconds. Do not linger.
 
 4. **Projects.** A project is a named workspace inside Cowork. It has its own folder, its own instructions, and its own memory of past work. Unlike global instructions, a project is for one repeatable workflow. The carousel project you will demo has its own brand context, design rules, and a record of every carousel it has made.
 
@@ -56,7 +56,7 @@ This is the show. Follow the demo walkthrough below exactly.
 
 **Demo walkthrough:**
 
-1. Open Settings > Cowork > Global instructions. Read the text out loud: "Always read context/ before any task. Match brand-voice.md. No em dashes, no emojis." Say: "I typed this once. Every task I run today - and every task I run next week - starts with this."
+1. Open Settings > Cowork > Global instructions (in the new experience: Settings > Your Claude > Instructions for Claude). Read the text out loud: "Always read context/ before any task. Match brand-voice.md. No em dashes, no emojis." Say: "I typed this once. Every task I run today - and every task I run next week - starts with this."
 
 2. Close Settings. Open the carousel-design-system project. Show the folder tree: context/ with the brand files, reference/ with example carousel PDFs, and an empty output/ folder.
 
@@ -78,7 +78,7 @@ Attendees work on their own laptops with their own Verdal copy. Walk the room.
 
 High level - three steps:
 
-1. Settings > Cowork > Global instructions. Paste your rules. Keep it short: voice, folder, format. Two or three lines maximum.
+1. Settings > Cowork > Global instructions (in the new experience: Settings > Your Claude > Instructions for Claude). Paste your rules. Keep it short: voice, folder, format. Two or three lines maximum.
 
 2. In Cowork, create a new project from verdal-marketing/context/ or any subfolder they have. Name it clearly - "Verdal email" or "Verdal carousel."
 
@@ -125,7 +125,7 @@ Cowork MVP: give a quick shout-out to the best output of the session, or to anyo
 ## Knowledge check (send 1-2 days after the session)
 
 - Q: What is the difference between global instructions and a project? A: Global instructions apply to every session and every folder; a project is one reusable workspace with its own instructions and memory.
-- Q: Where do you set global instructions? A: Settings > Cowork > Global instructions.
+- Q: Where do you set global instructions? A: Settings > Cowork > Global instructions (in the new experience: Settings > Your Claude > Instructions for Claude).
 - Q: What does a project remember between sessions? A: Its brand context, project instructions, reference files, and every piece of output it has produced.
 
 Send these by message or a quick form 1-2 days after the session. Retrieval a day or two later is what makes it stick.

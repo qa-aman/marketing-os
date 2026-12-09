@@ -31,7 +31,8 @@ import sys
 from datetime import datetime
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parent.parent
+# The project being onboarded is the folder you run this from (repo clone or plugin install).
+ROOT = Path.cwd()
 UPLOADS = ROOT / "uploads"
 KNOWLEDGE = ROOT / "knowledge"
 

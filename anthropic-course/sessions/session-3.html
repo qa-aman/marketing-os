@@ -277,22 +277,22 @@ projects/.</code>
   </section>
 
   <!-- 7 THE SKILLS LIBRARY -->
-  <section class="slide" data-notes="This is the UI path: Customize then Claude Skills. The skill-creator skill is the one they should add first because it helps them build all the others. Show this in the app if you can - it takes under a minute.">
+  <section class="slide" data-notes="This is the UI path: Customize then Skills. Skills are made by running a workflow and asking Claude to package it. Show this in the app if you can - it takes under a minute.">
     <div class="split">
       <div class="left">
         <div class="kicker">The skills library</div>
-        <h2>Customize &gt; Claude Skills.</h2>
-        <div class="sub">Add the skill-creator skill first. It builds skills for you - describe what you need and it writes the SKILL.md.</div>
+        <h2>Customize &gt; Skills.</h2>
+        <div class="sub">To make a skill, run the workflow first, then ask Claude to &quot;Package what we just did into a skill&quot;. It writes the SKILL.md for you.</div>
       </div>
       <div class="right">
         <div class="panel">
-          <div class="cap">Customize &gt; Claude Skills</div>
+          <div class="cap">Customize &gt; Skills</div>
           <div style="display:grid;gap:10px;margin-top:2px">
             <div style="display:flex;align-items:center;gap:12px;background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:10px 14px">
               <div style="width:8px;height:8px;border-radius:50%;background:var(--terra);flex:0 0 auto"></div>
               <div>
-                <div style="font:700 13px/1 var(--sans);color:var(--green-d)">skill-creator</div>
-                <div style="font:500 11.5px/1.4 var(--sans);color:var(--muted);margin-top:3px">Add this first - it builds skills for you</div>
+                <div style="font:700 13px/1 var(--sans);color:var(--green-d)">Package what we just did into a skill</div>
+                <div style="font:500 11.5px/1.4 var(--sans);color:var(--muted);margin-top:3px">Ask Claude after you run a workflow</div>
               </div>
             </div>
             <div style="display:flex;align-items:center;gap:12px;background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:10px 14px">
@@ -316,7 +316,7 @@ projects/.</code>
   </section>
 
   <!-- 8 PLUGINS -->
-  <section class="slide" data-notes="Plugins are the team-sharing mechanism. A plugin bundles one or more skills plus any connectors into a single installable package. Mention that plugins can be shared inside a team or published. Keep this brief - most of the room will focus on building skills first, not publishing plugins yet.">
+  <section class="slide" data-notes="Plugins are the team-sharing mechanism. A plugin bundles skills, connectors and sub-agents into a single installable package, and also works in chat and Claude Code. Mention that plugins can be shared inside a team or published. Keep this brief - most of the room will focus on building skills first, not publishing plugins yet.">
     <div class="split">
       <div class="left">
         <div class="kicker">Plugins</div>
@@ -336,8 +336,8 @@ projects/.</code>
               <div style="font:600 14px/1.45 var(--sans);color:var(--ink)">Connectors - linked tools and data sources</div>
             </div>
             <div style="display:flex;align-items:flex-start;gap:12px">
-              <div style="min-width:28px;height:28px;border-radius:7px;background:var(--muted);color:#fff;font:800 13px/28px var(--sans);text-align:center">H</div>
-              <div style="font:600 14px/1.45 var(--sans);color:var(--ink)">Helpers - shared context files and templates</div>
+              <div style="min-width:28px;height:28px;border-radius:7px;background:var(--muted);color:#fff;font:800 13px/28px var(--sans);text-align:center">A</div>
+              <div style="font:600 14px/1.45 var(--sans);color:var(--ink)">Sub-agents - specialist assistants for part of the job</div>
             </div>
             <div style="margin-top:6px;font:600 13px/1.4 var(--sans);color:var(--muted);border-top:1px solid var(--line);padding-top:10px">New teammate installs one package, gets everything.</div>
           </div>
@@ -347,7 +347,7 @@ projects/.</code>
   </section>
 
   <!-- 9 LIVE DEMO -->
-  <section class="slide" data-notes="Lead with this: run an existing skill live in one line first, so they see the payoff before you build one. Switch to Cowork. Go to Customize > Claude Skills, show skill-creator is installed. Then paste the prompt, narrate what Cowork is doing - reading context, drafting the SKILL.md, showing the Save Skill button. Open the saved skill and show the name and description. Key line: I typed this once. Next week I type one command.">
+  <section class="slide" data-notes="Lead with this: run an existing skill live in one line first, so they see the payoff before you build one. Switch to Cowork. Go to Customize > Skills. Then paste the prompt, narrate what Cowork is doing - reading context, drafting the SKILL.md, showing the Save Skill button. Open the saved skill and show the name and description. Key line: I typed this once. Next week I type one command.">
     <div class="split">
       <div class="left">
         <div class="kicker">Live demo - watch this</div>
@@ -418,10 +418,10 @@ the skill.</code>
   </section>
 
   <!-- TWO WAYS TO BUILD -->
-  <section class="slide" data-notes="Two ways that avoid a blank page. Use the skill-creator, which interviews you and formats the skill correctly. Or extend an official skill, for example take the PowerPoint skill and add your brand. Always tell it to make the skill brand-agnostic so it works for any brand later.">
+  <section class="slide" data-notes="Two ways that avoid a blank page. Run the workflow once and ask Claude to package it, which formats the skill correctly. Or extend an official skill, for example take the PowerPoint skill and add your brand. Always tell it to make the skill brand-agnostic so it works for any brand later.">
     <div class="kicker">Two ways to build a skill</div>
     <div class="cols">
-      <div class="card cw"><div class="tag">Use skill-creator</div><p>The official helper. It interviews you and writes the skill in the right format.</p><div class="eg">"Use skill-creator to turn this weekly brief into a skill"</div></div>
+      <div class="card cw"><div class="tag">Package what you ran</div><p>Run the workflow once, then ask Claude to package it. It writes the skill in the right format.</p><div class="eg">"Package what we just did into a skill"</div></div>
       <div class="card cw"><div class="tag">Extend an official one</div><p>Start from an official skill and add your brand, instead of a blank page.</p><div class="eg">"Extend the PowerPoint skill with our brand template"</div></div>
     </div>
     <div class="foot" style="margin-top:18px">Always say: make it brand-agnostic, so it works for any brand later.</div>
@@ -484,15 +484,15 @@ it works for any brand, not just Verdal.</code>
   </section>
 
   <!-- 11 LAB -->
-  <section class="slide lab" data-notes="Attendees work on their own laptops. Circulate. The two most common blockers: skill-creator not added yet (go to Customize > Claude Skills first), and writing a skill that has brand details baked in (remind them to keep it brand-agnostic and load context at runtime). The starter prompt on the right is for an Instagram-caption skill.">
+  <section class="slide lab" data-notes="Attendees work on their own laptops. Circulate. The two most common blockers: nothing to package yet because the task was never run (run it once, then ask), and writing a skill that has brand details baked in (remind them to keep it brand-agnostic and load context at runtime). The starter prompt on the right is for an Instagram-caption skill.">
     <div class="split">
       <div class="left">
         <div class="kicker">Your turn - 45 minutes</div>
         <h2>Build one simple skill.</h2>
         <ul class="big" style="margin-top:20px">
-          <li><span class="n">1</span><span>Customize &gt; Claude Skills - add skill-creator if not already there</span></li>
-          <li><span class="n">2</span><span>Pick a Verdal task you repeat - a caption, a brief, a report</span></li>
-          <li><span class="n">3</span><span>Ask Cowork to package it as a skill, then save</span></li>
+          <li><span class="n">1</span><span>Run a Verdal task you repeat once - a caption, a brief, a report</span></li>
+          <li><span class="n">2</span><span>Ask Claude to &quot;Package what we just did into a skill&quot;</span></li>
+          <li><span class="n">3</span><span>Save it, then find it under Customize &gt; Skills</span></li>
         </ul>
       </div>
       <div class="right">
@@ -534,8 +534,9 @@ Save the skill when done.</code>
           <div class="lbl">Homework - before next session</div>
           <code>Think of one workflow you repeat for
 your own brand. Open Cowork, load your
-folder, and ask skill-creator to
-package it as a skill. Save it. Next
+folder, run it once, and ask Claude
+to package what you just did into a
+skill. Save it. Next
 session, run it with one command and
 see what comes back.</code>
         </div>

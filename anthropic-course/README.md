@@ -20,7 +20,7 @@ This folder holds the plan, not the finished materials yet. Three documents:
 
 ## Why this is grounded in the official course
 
-Anthropic ships an official free course, "Introduction to Claude Cowork," on Anthropic Academy. We use its module structure as our backbone so what we teach matches Anthropic's own curriculum, then we go wider on capabilities.
+Anthropic ships an official free course, "Introduction to Claude Cowork," on Anthropic Academy. We use its module structure as our backbone so what we teach matches Anthropic's own curriculum, then we go wider on capabilities. The course takes about 2 to 3 hours. Anthropic now titles Cowork as part of Claude (Chat and Cowork merged into one Claude on 16-09-2026), so the course name may change.
 
 Official sources (validated):
 - Anthropic Academy: https://anthropic.skilljar.com/

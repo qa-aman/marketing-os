@@ -60,19 +60,19 @@ Right panel: three Verdal examples - extend official (take the "social-post" tem
 
 ## Slide 7 - The skills library
 **On screen:**
-- Customize > Claude Skills.
-- Add the skill-creator skill first. It builds skills for you - describe what you need and it writes the SKILL.md.
-- Right panel: Customize > Claude Skills UI showing skill-creator (add this first), weekly-content-brief (your Verdal skill), instagram-captions (your Verdal skill).
+- Customize > Skills.
+- To make a skill, run the workflow first, then ask Claude to "Package what we just did into a skill". It writes the SKILL.md for you.
+- Right panel: Customize > Skills UI showing weekly-content-brief (your Verdal skill) and instagram-captions (your Verdal skill).
 
-**Notes:** This is the UI path: Customize then Claude Skills. The skill-creator skill is the one they should add first because it helps them build all the others. Show this in the app if you can - it takes under a minute.
+**Notes:** This is the UI path: Customize then Skills. Skills are made by running a workflow and asking Claude to package it. Show this in the app if you can - it takes under a minute.
 
 ## Slide 8 - Plugins
 **On screen:**
 - A plugin bundles skills to share.
 - Hand your whole Verdal toolkit to a new teammate in one install. No setup, no retraining.
-- Right panel: Plugin = Skills (every workflow you have packaged) + Connectors (linked tools and data sources) + Helpers (shared context files and templates). New teammate installs one package, gets everything.
+- Right panel: Plugin = Skills (every workflow you have packaged) + Connectors (linked tools and data sources) + Sub-agents (specialist assistants that handle part of the job). New teammate installs one package, gets everything.
 
-**Notes:** Plugins are the team-sharing mechanism. A plugin bundles one or more skills plus any connectors into a single installable package. Mention that plugins can be shared inside a team or published. Keep this brief - most of the room will focus on building skills first, not publishing plugins yet.
+**Notes:** Plugins are the team-sharing mechanism. A plugin bundles one or more skills plus any connectors into a single installable package. Plugins also work in chat and Claude Code. Mention that plugins can be shared inside a team or published. Keep this brief - most of the room will focus on building skills first, not publishing plugins yet.
 
 ## Slide 9 - Live demo
 **On screen:**
@@ -81,17 +81,17 @@ Right panel: three Verdal examples - extend official (take the "social-post" tem
 - Pill: "Do it once, reuse forever"
 - Right panel: what comes back - skill card showing weekly-content-brief with name/description/steps, Save Skill button, note "Next week: type one command, same quality output."
 
-**Notes:** Switch to Cowork. Go to Customize > Claude Skills, show skill-creator is installed. Then paste the prompt, narrate what Cowork is doing - reading context, drafting the SKILL.md, showing the Save Skill button. Open the saved skill and show the name and description. Key line: "I typed this once. Next week I type one command."
+**Notes:** Switch to Cowork. Go to Customize > Skills. Then paste the prompt, narrate what Cowork is doing - reading context, drafting the SKILL.md, showing the Save Skill button. Open the saved skill and show the name and description. Key line: "I typed this once. Next week I type one command."
 
 ## Slide 10 - Your turn (lab)
 **On screen:**
 - Your turn - 45 minutes.
 - Build one simple skill.
-- Steps: 1. Customize > Claude Skills - add skill-creator if not already there. 2. Pick a Verdal task you repeat. 3. Ask Cowork to package it as a skill, then save.
+- Steps: 1. Pick a Verdal task you repeat and run it once. 2. Ask Claude to "Package what we just did into a skill", then save. 3. Find it under Customize > Skills.
 - Right: starter prompt - "Read context/ for Verdal brand rules and voice. Package the Instagram caption workflow as a skill named instagram-captions. Keep it brand-agnostic - it should load context at runtime, not bake it in. Save the skill when done."
 - Footer: on a shared login, follow along while the volunteer drives, then build at your desk as homework.
 
-**Notes:** Attendees work on their own laptops. Circulate. The two most common blockers: skill-creator not added yet (go to Customize > Claude Skills first), and writing a skill that has brand details baked in (remind them to keep it brand-agnostic and load context at runtime).
+**Notes:** Attendees work on their own laptops. Circulate. The two most common blockers: nothing to package yet because the task was never run (run it once, then ask), and writing a skill that has brand details baked in (remind them to keep it brand-agnostic and load context at runtime).
 
 ## Slide 11 - Debrief
 **On screen (3 questions):**
@@ -105,7 +105,7 @@ Right panel: three Verdal examples - extend official (take the "social-post" tem
 **On screen:**
 - Next: connect your tools. Cowork linked to your CMS, your calendar, your analytics.
 - Homework: think of one workflow you repeat for your own brand. Package it as a skill before next session.
-- Right: homework prompt - "Think of one workflow you repeat for your own brand. Open Cowork, load your folder, and ask skill-creator to package it as a skill. Save it. Next session, run it with one command and see what comes back."
+- Right: homework prompt - "Think of one workflow you repeat for your own brand. Open Cowork, load your folder, and run it once, then ask Claude to "Package what we just did into a skill". Save it. Next session, run it with one command and see what comes back."
 
 **Notes:** Send them off with momentum. Session 4 is about connectors - linking real tools so Cowork can pull live data and push finished work. The homework is one skill for their own brand, not Verdal, so they start seeing the value in their real workflow.
 

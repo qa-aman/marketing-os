@@ -171,7 +171,7 @@
   </section>
 
   <!-- 3 AGENDA -->
-  <section class="slide" data-notes="Three blocks today. Connectors first - Google and Microsoft. Then the wider library of other connectors. Then Claude in Chrome, which lets Cowork browse real websites. All set up in Customize > Connectors, no code required.">
+  <section class="slide" data-notes="Three blocks today. Connectors first - Google and Microsoft. Then the wider library of other connectors. Then browser use, which lets Cowork browse real websites. All set up in Customize > Connectors, no code required.">
     <div class="split">
       <div class="left">
         <div class="kicker">Today's agenda</div>
@@ -179,7 +179,7 @@
           <li><span class="n">1</span><span>What a connector is, and the order of trust</span></li>
           <li><span class="n">2</span><span>Google Workspace - Gmail, Drive, and Calendar</span></li>
           <li><span class="n">3</span><span>Notion - content calendar and dashboards</span></li>
-          <li><span class="n">4</span><span>Claude in Chrome - reading live websites</span></li>
+          <li><span class="n">4</span><span>Browser use - reading live websites</span></li>
           <li><span class="n">5</span><span>Apify - pulling competitor data automatically</span></li>
           <li><span class="n">6</span><span>Safety - granting the minimum access</span></li>
         </ul>
@@ -294,13 +294,13 @@
     </div>
   </section>
 
-  <!-- 8 CLAUDE IN CHROME -->
-  <section class="slide" data-notes="Claude in Chrome is different from connectors: it gives Cowork a browser. It can click, read, and capture what it finds on live websites. The main use case is research that requires actually visiting a page - checking how a brand appears in search results, reading a competitor's live site, or grabbing pricing that is not in a document.">
+  <!-- 8 BROWSER USE -->
+  <section class="slide" data-notes="Browser use is different from connectors: it gives Cowork a browser. On desktop Claude uses a built-in browser by default; Claude in Chrome is optional, chosen in Settings > Cowork. It can click, read, and capture what it finds on live websites. The main use case is research that requires actually visiting a page - checking how a brand appears in search results, reading a competitor's live site, or grabbing pricing that is not in a document.">
     <div class="split">
       <div class="left">
-        <div class="kicker">Claude in Chrome</div>
+        <div class="kicker">Browser use</div>
         <h2>Cowork can browse real websites.</h2>
-        <div class="sub">It clicks, reads, and captures what it finds. Use it for research that requires a live page, not a stored document.</div>
+        <div class="sub">It clicks, reads, and captures what it finds. Use it for research that requires a live page, not a stored document. On desktop it uses a built-in browser by default; Claude in Chrome is optional.</div>
       </div>
       <div class="right">
         <div class="code">
@@ -312,14 +312,14 @@ projects/search-audit.md</code>
         </div>
         <div class="panel" style="margin-top:16px">
           <div class="cap">What happens</div>
-          <div style="font:600 14px/1.5 var(--sans);color:var(--ink)">Cowork opens Chrome, runs the search, reads the page, and saves what it finds into your folder.</div>
+          <div style="font:600 14px/1.5 var(--sans);color:var(--ink)">Cowork opens its browser, runs the search, reads the page, and saves what it finds into your folder.</div>
         </div>
       </div>
     </div>
   </section>
 
   <!-- 9 SAFETY NOTE -->
-  <section class="slide" data-notes="Do not skip this slide. Non-technical attendees worry about over-granting access. The rule is simple: grant the minimum the tool asks for. Read-only is almost always enough for marketing work. You can revoke access at any time in Customize > Connectors. Show the dialog mock and walk through it.">
+  <section class="slide" data-notes="Do not skip this slide. Non-technical attendees worry about over-granting access. The rule is simple: grant the minimum the tool asks for. Read-only is almost always enough for marketing work. Each connector tool has a permission level: Always allow, Needs approval, Always ask, or Blocked. You can revoke access at any time in Customize > Connectors. Show the dialog mock and walk through it.">
     <div class="split">
       <div class="left">
         <div class="kicker">A note on access</div>
@@ -331,7 +331,7 @@ projects/search-audit.md</code>
           <div class="cap">When you connect Gmail</div>
           <div class="msg">Allow Claude to read your Gmail messages and threads? <b>Cowork will not send emails on your behalf.</b></div>
           <div class="btns"><button class="allow">Allow</button><button>Not now</button></div>
-          <div style="margin-top:14px;font:500 12px/1.5 var(--sans);color:var(--muted)">Choose read-only where the option appears. Sending and editing permissions are optional.</div>
+          <div style="margin-top:14px;font:500 12px/1.5 var(--sans);color:var(--muted)">Choose read-only where the option appears. Each tool has a permission level: Always allow, Needs approval, Always ask, or Blocked.</div>
         </div>
       </div>
     </div>
@@ -360,7 +360,7 @@ section to projects/verdal-newsletter.md.</code>
             <div class="in dir">&#128193; projects/</div>
             <div class="in2 f">&#128196; verdal-newsletter.md <span class="hl">updated now</span></div>
           </div>
-          <div style="margin-top:14px;font:600 13px/1.5 var(--sans);color:var(--muted)">The "this month" section is in the file, sourced from the real email thread. Cowork also did a quick Chrome browse to verify one trend claim.</div>
+          <div style="margin-top:14px;font:600 13px/1.5 var(--sans);color:var(--muted)">The "this month" section is in the file, sourced from the real email thread. Cowork also did a quick browser check to verify one trend claim.</div>
         </div>
       </div>
     </div>
@@ -465,7 +465,7 @@ strategy. Save both to projects/.</code>
     <ul class="big" style="margin-top:24px">
       <li><span class="n">A</span><span>Pull the latest Google Drive doc and summarize it</span></li>
       <li><span class="n">B</span><span>Find a Gmail thread and pull the key points into a file</span></li>
-      <li><span class="n">C</span><span>Use Claude in Chrome to check how a competitor shows up in search</span></li>
+      <li><span class="n">C</span><span>Use browser use to check how a competitor shows up in search</span></li>
     </ul>
   </section>
 
@@ -506,12 +506,12 @@ Use the brand voice in context/brand-voice.md.</code>
   </section>
 
   <!-- 13 NEXT + HOMEWORK -->
-  <section class="slide" data-notes="Preview Session 5: bigger outputs and automation - live dashboards and scheduled jobs that run without them sitting at the keyboard. The homework is small and concrete: connect one tool for their own brand and pull one real thing. This makes Session 5 land harder because they arrive with a connector already working.">
+  <section class="slide" data-notes="Preview Session 5: bigger outputs and automation - dashboards and scheduled jobs that run without them sitting at the keyboard. The homework is small and concrete: connect one tool for their own brand and pull one real thing. This makes Session 5 land harder because they arrive with a connector already working.">
     <div class="split">
       <div class="left">
         <div class="kicker">Next time and homework</div>
         <h2>Next: bigger outputs and automation.</h2>
-        <div class="sub">Live dashboards and scheduled jobs, so Cowork runs tasks without you sitting there.</div>
+        <div class="sub">Dashboards and scheduled jobs, so Cowork runs tasks without you sitting there.</div>
       </div>
       <div class="right">
         <div class="code">

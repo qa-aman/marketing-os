@@ -1,10 +1,10 @@
 # Session 3 facilitator guide - Skills and plugins
 
-**Length:** 2 hours. **Audience:** non-technical marketers. **Example:** Verdal. **You need:** the Verdal folder on the demo machine, Cowork installed and signed in, skill-creator already added under Customize > Claude Skills, this guide, and the slides.
+**Length:** 2 hours. **Audience:** non-technical marketers. **Example:** Verdal. **You need:** the Verdal folder on the demo machine, Cowork installed and signed in, Customize > Skills open on the demo machine, this guide, and the slides.
 
 Goal for the room: by the end, every attendee has built and saved at least one real skill in Cowork. They leave knowing that a skill is a saved workflow with a trigger description, not just a saved prompt.
 
-Capabilities covered: what a skill is, building a skill via Cowork UI, the skill-creator skill, plugins as a sharing mechanism.
+Capabilities covered: what a skill is, packaging a workflow into a skill via the Cowork UI, plugins as a sharing mechanism.
 
 ---
 
@@ -26,7 +26,7 @@ Capabilities covered: what a skill is, building a skill via Cowork UI, the skill
 
 Say: "In Sessions 1 and 2 you got Cowork running, built your folder, and gave it your brand context. Today we go one layer deeper. You are going to package the work you repeat into a skill - so next week you type one command instead of typing the whole workflow again."
 
-Set the one rule for today: skills are built in the Cowork UI via Customize > Claude Skills. Nobody uses the terminal.
+Set the one rule for today: skills live under Customize > Skills and are made by asking Claude to package a workflow you just ran. Nobody uses the terminal.
 
 ## 0:05 - 0:30  Teach - what a skill is, three ways to build one, plugins
 
@@ -38,9 +38,9 @@ Keep this plain and practical. Cover in order:
 
 3. **Three ways to build a skill.** Extend an official Anthropic template (fastest start), package a workflow you already do (most common), or build from scratch. For most people in the room, option 2 is the answer.
 
-4. **The skills library.** Go to Customize > Claude Skills. The first skill to add is skill-creator, because it writes skills for you - you describe what you need and it produces the SKILL.md. Show this briefly if time allows.
+4. **The skills library.** Go to Customize > Skills. To make a skill, run the workflow first, then ask Claude to "Package what we just did into a skill" and it writes the SKILL.md for you. Show this briefly if time allows.
 
-5. **Plugins.** A plugin bundles skills plus connectors plus shared helpers into one installable package. Useful for handing your whole toolkit to a new teammate. Keep this to 2 minutes - most of the room will not publish plugins yet, but they need to know the concept exists.
+5. **Plugins.** A plugin bundles skills plus connectors plus sub-agents into one installable package. Plugins also work in chat and Claude Code. Useful for handing your whole toolkit to a new teammate. Keep this to 2 minutes - most of the room will not publish plugins yet, but they need to know the concept exists.
 
 Key line: "The description is not a label. It is what Cowork reads to decide when to run the skill. Get this right and the skill fires automatically."
 
@@ -50,7 +50,7 @@ Key line: "The description is not a label. It is what Cowork reads to decide whe
 
 This is the headline moment. Follow the demo steps exactly.
 
-1. Open Cowork. Confirm skill-creator is installed under Customize > Claude Skills. Point to it.
+1. Open Cowork. Open Customize > Skills so the room sees where skills live.
 2. Load the Verdal marketing folder. Show the context/ files quickly so the room sees what brand knowledge is available.
 3. Paste the demo prompt: ask Cowork to take the weekly content brief workflow and package it as a reusable skill called weekly-content-brief, keeping it brand-agnostic.
 4. Narrate what Cowork is doing: "It is reading our context first. Now it is drafting the SKILL.md - watch the name and description fields. This is the trigger it will use next time."
@@ -68,9 +68,9 @@ If the demo is slow, narrate the skill anatomy on the slides while it runs. If i
 Attendees work on their own laptops with their own Verdal copy. Walk the room.
 
 High level steps:
-1. Go to Customize > Claude Skills and add skill-creator if not already there.
-2. Pick a Verdal task you repeat - an Instagram caption, a weekly brief, a competitor note.
-3. Ask skill-creator to package it as a skill. Use the starter prompt from the lab slide as a template.
+1. Pick a Verdal task you repeat - an Instagram caption, a weekly brief, a competitor note - and run it once.
+2. Ask Claude to "Package what we just did into a skill".
+3. Use the starter prompt from the lab slide as a template, then find the skill under Customize > Skills.
 4. Save the skill. Try running it with one command and check the output.
 
 The starter prompt on the lab slide targets an instagram-captions skill. Attendees can substitute any workflow they repeat.
@@ -83,7 +83,7 @@ Pick one workflow to package as a skill, so everyone's output is different:
 Login note: if some attendees are on a common ID, they follow along while the volunteer drives, and build their own skill at their desk as homework. Confirm this before the session.
 
 Circulate. The two most common blockers:
-- Skill-creator not added yet: direct them to Customize > Claude Skills.
+- Nothing to package yet: they have not run the task. Have them run it once, then ask Claude to package it.
 - Brand details baked into the skill: remind them the skill should load context at runtime from the context/ folder, not hardcode Verdal's voice rules inside the SKILL.md. This is the brand-agnostic principle.
 
 ## 1:45 - 1:55  Debrief and Q&A
@@ -108,7 +108,7 @@ Cowork MVP: give a quick shout-out to the best output of the session, or to anyo
 
 - Q: What are the two parts of a skill's SKILL.md? A: A name, for humans, and a description, the trigger Cowork reads to know when to run it.
 - Q: What is the difference between a skill and a saved prompt? A: A skill loads and runs automatically when its trigger description matches; a saved prompt you have to paste yourself each time.
-- Q: What does a plugin bundle together? A: Skills, connectors, and shared helpers into one installable package.
+- Q: What does a plugin bundle together? A: Skills, connectors, and sub-agents into one installable package.
 
 Send these by message or a quick form 1-2 days after the session. Retrieval a day or two later is what makes it stick.
 
@@ -118,7 +118,7 @@ Send these by message or a quick form 1-2 days after the session. Retrieval a da
 
 - [ ] Cowork installed and signed in on the demo machine
 - [ ] Verdal folder present and openable
-- [ ] skill-creator added under Customize > Claude Skills before the session starts
+- [ ] Customize > Skills opens correctly on the demo machine
 - [ ] Demo prompt tested end to end this morning
 - [ ] Slides open
 - [ ] Backup screenshot of a completed SKILL.md ready in case the live demo fails

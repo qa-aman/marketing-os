@@ -49,7 +49,7 @@ Palette: botanical green `#2F6B4F`, cream `#F7F4EC`, terracotta `#C56B47`, ink `
 ## Slide 6 - Where to set global instructions
 **On screen:**
 - Settings, then one text field.
-- Settings > Cowork > Global instructions. Type it once. It runs before every task from here on.
+- Settings > Cowork > Global instructions (in the new experience: Settings > Your Claude > Instructions for Claude). Type it once. It runs before every task from here on.
 - One or two lines is enough. Save the detail for project instructions.
 - Right panel - settings navigation tree with a text area showing example instructions.
 
@@ -91,7 +91,7 @@ Palette: botanical green `#2F6B4F`, cream `#F7F4EC`, terracotta `#C56B47`, ink `
 ## Slide 11 - Your turn
 **On screen:**
 - Set your rules, then make a project.
-- Step 1: Settings > Cowork > Global instructions - paste your rules
+- Step 1: Settings > Cowork > Global instructions (in the new experience: Settings > Your Claude > Instructions for Claude) - paste your rules
 - Step 2: Create a project from a Verdal folder
 - Step 3: Add project instructions and run your first task
 - Right panel - starter prompt for a Verdal email project.

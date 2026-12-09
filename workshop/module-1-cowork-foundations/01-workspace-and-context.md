@@ -14,7 +14,7 @@ This is the single highest-leverage thing you will do in the whole course. Once 
 
 ### 1. Load your marketing folder
 
-In Cowork, load your `verdal-marketing` folder. The first time, it will ask permission to access the folder. Grant it.
+In Cowork (pick it in the message box), load your `verdal-marketing` folder. The first time, it will ask permission to access the folder. Grant it.
 
 ### 2. Ask Cowork to interview you
 

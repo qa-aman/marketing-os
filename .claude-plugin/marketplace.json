@@ -1,0 +1,17 @@
+{
+  "name": "marketing-os",
+  "owner": {
+    "name": "Aman Parmar",
+    "url": "https://github.com/qa-aman"
+  },
+  "description": "Marketing OS: brand-aware marketing skills for Claude Code.",
+  "plugins": [
+    {
+      "name": "marketing-os",
+      "source": "./",
+      "description": "22 marketing skills that read your brand voice, ICP and positioning from knowledge/, plus an /onboard wizard that builds that knowledge from your existing docs.",
+      "version": "0.3.0",
+      "category": "productivity"
+    }
+  ]
+}

@@ -199,7 +199,7 @@
     <li><a href="#connect-a-tool">Connect a tool</a></li>
     <li><a href="#other-connectors">Other connectors</a></li>
     <li><a href="#live-data">Pull real data into a deliverable</a></li>
-    <li><a href="#chrome">Claude in Chrome</a></li>
+    <li><a href="#chrome">Browser use</a></li>
     <li><a href="#safety">Safety and access</a></li>
     <li><a href="#apify">Scrape competitors with Apify</a></li>
     <li><a href="#wrap">Recap and homework</a></li>
@@ -229,7 +229,7 @@
     <li><a href="#connect-a-tool">Connect Gmail or Drive and grant read access</a></li>
     <li><a href="#other-connectors">See what else is in the connector library</a></li>
     <li><a href="#live-data">Pull a real email into a Verdal file</a></li>
-    <li><a href="#chrome">Try Claude in Chrome on a live website</a></li>
+    <li><a href="#chrome">Try browser use on a live website</a></li>
     <li><a href="#apify">Scrape competitor posts with Apify</a></li>
     <li><a href="#safety">Set access to the minimum a task needs</a></li>
   </ol>
@@ -320,7 +320,7 @@ a teammate sent, pull the key points, and add a short
 <ul>
   <li>Pull the latest Google Drive doc and summarize it</li>
   <li>Find a Gmail thread and pull the key points into a file</li>
-  <li>Use Claude in Chrome to check how a competitor shows up in search</li>
+  <li>Use browser use to check how a competitor shows up in search</li>
 </ul>
 
 <h3>What good looks like</h3>
@@ -340,14 +340,14 @@ a teammate sent, pull the key points, and add a short
 <!-- ============================================ -->
 <div class="pattern" id="chrome">
 <span class="pattern-num">STEP 04</span>
-<h2>Claude in Chrome</h2>
+<h2>Browser use</h2>
 <p class="lead">Different from a connector: this gives Cowork an actual browser.</p>
 
-<p>Claude in Chrome lets Cowork click, read, and capture what it finds on a live website. Use it when the thing you need is not stored anywhere as a document, for example checking how a brand shows up in search results, reading a competitor's current product page, or grabbing live pricing.</p>
+<p>Browser use lets Cowork click, read, and capture what it finds on a live website. On desktop Claude uses a built-in browser by default; Claude in Chrome is optional, and you choose it in Settings &gt; Cowork. Use it when the thing you need is not stored anywhere as a document, for example checking how a brand shows up in search results, reading a competitor's current product page, or grabbing live pricing.</p>
 
 <div class="method">
 <div class="method-head"><span class="method-badge">Paste into Cowork</span></div>
-<span class="pre-label ask">a Chrome browsing task</span>
+<span class="pre-label ask">a browsing task</span>
 <pre><code>Check if Verdal shows up when people search for AI for
 plant food. Screenshot the top three results and save
 them to projects/search-audit.md.</code></pre>
@@ -367,7 +367,7 @@ them to projects/search-audit.md.</code></pre>
 <p class="lead">Sixty seconds that matter before you connect anything for your own brand.</p>
 
 <div class="callout">
-<strong>The rule.</strong> Grant the minimum access a tool asks for. Read-only is usually enough for marketing work: Cowork needs to read your Gmail or Drive, not send emails or edit documents on your behalf. You can revoke any connector at any time in Customize &gt; Connectors, and Cowork asks before doing anything outside your folder or beyond what you granted.
+<strong>The rule.</strong> Grant the minimum access a tool asks for. Read-only is usually enough for marketing work: Cowork needs to read your Gmail or Drive, not send emails or edit documents on your behalf. You can revoke any connector at any time in Customize &gt; Connectors, and Cowork asks before doing anything outside your folder or beyond what you granted. Each connector tool also has a permission level: Always allow, Needs approval, Always ask, or Blocked. Allow the read-only tools, and keep anything that writes or sends on Needs approval, Always ask, or Blocked.
 </div>
 
 <p class="muted">If a permission dialog offers a narrower option than the default, take it. You can always widen access later if a task actually needs it.</p>
@@ -409,7 +409,7 @@ our content strategy. Save both to projects/.</code></pre>
   <li>Turned on a connector in Customize &gt; Connectors and signed in <span class="tag green">connect</span></li>
   <li>Seen where the wider connector library lives <span class="tag green">library</span></li>
   <li>Pulled a real email into a Verdal file <span class="tag green">the big win</span></li>
-  <li>Tried Claude in Chrome on a live search result <span class="tag green">chrome</span></li>
+  <li>Tried browser use on a live search result <span class="tag green">chrome</span></li>
   <li>Set access to read-only, the minimum a task needs <span class="tag green">safety</span></li>
 </ul>
 
@@ -428,16 +428,20 @@ our content strategy. Save both to projects/.</code></pre>
 A: Reach into an external tool like Gmail or Drive and use what it finds there, live, without you copy-pasting.
 </div>
 <div class="callout">
-<strong>Q: What is Claude in Chrome for?</strong><br>
-A: Giving Cowork a browser so it can visit and read a live website, like a competitor's product page.
+<strong>Q: What is browser use for?</strong><br>
+A: Giving Cowork a browser so it can visit and read a live website, like a competitor's product page. On desktop it is a built-in browser by default; Claude in Chrome is optional.
 </div>
 <div class="callout">
 <strong>Q: What access should you grant a connector?</strong><br>
 A: The minimum it asks for, and read-only where that option is available.
 </div>
+<div class="callout">
+<strong>Q: What permission levels can a connector tool have?</strong><br>
+A: Always allow, Needs approval, Always ask, or Blocked.
+</div>
 
 <h3>What is next</h3>
-<p>Session 5 is <strong>Bigger outputs and automation</strong>: live dashboards and scheduled jobs, so Cowork can run tasks without you sitting at the keyboard.</p>
+<p>Session 5 is <strong>Bigger outputs and automation</strong>: dashboards and scheduled jobs, so Cowork can run tasks without you sitting at the keyboard.</p>
 
 <div class="footer">
   <p>Course: Claude Cowork for marketers. Worked brand: Verdal.<br>

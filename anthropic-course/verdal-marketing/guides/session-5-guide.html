@@ -196,7 +196,7 @@
   <div class="toc-h">Session 5</div>
   <ol>
     <li><a href="#build-things">Build things that keep working</a></li>
-    <li><a href="#live-artifacts">Live artifacts: a dashboard that refreshes</a></li>
+    <li><a href="#live-artifacts">Artifacts: a dashboard you can rebuild</a></li>
     <li><a href="#scheduled-tasks">Scheduled tasks: set a recurring job</a></li>
     <li><a href="#control-center">The control center</a></li>
     <li><a href="#parallel-research">Parallel and research workflows</a></li>
@@ -210,22 +210,22 @@
 <header>
   <div class="eyebrow">Claude Cowork for marketers - Session 5 of 6</div>
   <h1>Bigger outputs and automation</h1>
-  <p class="lead">So far you have made one thing at a time: a brief, a draft, a report. Each one was useful, then done the moment it finished. Today is different. You build outputs that stay alive: a dashboard that refreshes itself, and a job that runs every week without anyone pressing a button.</p>
+  <p class="lead">So far you have made one thing at a time: a brief, a draft, a report. Each one was useful, then done the moment it finished. Today is different. You build outputs that stay alive: a dashboard that rebuilds itself, and a job that runs every week without anyone pressing a button.</p>
   <p class="muted" style="font-size: 13px; margin-top: 12px;">Worked brand: Verdal, a plant care brand. Dataset: <code>verdal-marketing/</code>. Official course: <a href="https://anthropic.skilljar.com/introduction-to-claude-cowork">Introduction to Claude Cowork</a>.</p>
 </header>
 
 <div class="callout">
-<strong>What you need before you start.</strong> Claude Desktop installed and signed in, with Cowork in the sidebar. The <code>verdal-marketing</code> folder loaded. Artifacts and Code Execution turned on in Cowork settings (Preferences - Features). If you skip that setting, none of today's builds will work.
+<strong>What you need before you start.</strong> Claude Desktop installed and signed in (Cowork is picked in the message box). The <code>verdal-marketing</code> folder loaded.
 </div>
 
 <div class="callout">
-<strong>The one idea for the whole session.</strong> A static file is done the moment it is written. A live artifact stays alive: you pin it, you click refresh, and it pulls new data. Pair that with a scheduled task that fills the data every week, and you have a marketing control center that updates itself.
+<strong>The one idea for the whole session.</strong> A static file is done the moment it is written. An artifact is a dashboard you open and use, and you update it by re-running the task that built it. Pair that with a scheduled task that does the re-running every week, and you have a marketing control center that updates itself.
 </div>
 
 <div class="toc">
   <h3>What you will do</h3>
   <ol>
-    <li><a href="#live-artifacts">Build a live artifact and pin it</a></li>
+    <li><a href="#live-artifacts">Build an artifact dashboard</a></li>
     <li><a href="#scheduled-tasks">Create a scheduled task that runs weekly</a></li>
     <li><a href="#control-center">Connect the two into a control center</a></li>
     <li><a href="#parallel-research">Try a parallel research prompt</a></li>
@@ -240,45 +240,45 @@
 
 <h3>Two ideas that change how you use Cowork</h3>
 <table>
-<thead><tr><th></th><th>A static file</th><th>A live artifact</th></tr></thead>
+<thead><tr><th></th><th>A static file</th><th>An artifact</th></tr></thead>
 <tbody>
 <tr><td>What it is</td><td>A finished document</td><td>A small interactive dashboard</td></tr>
-<tr><td>How it updates</td><td>You re-run the prompt</td><td>You click refresh</td></tr>
-<tr><td>Where it lives</td><td><code>projects/</code></td><td>Pinned in your sidebar</td></tr>
+<tr><td>How it updates</td><td>You re-run the prompt</td><td>You re-run or schedule the task</td></tr>
+<tr><td>Interactive</td><td>No</td><td>Yes, you open it and use it</td></tr>
 </tbody>
 </table>
 
-<p>Add a scheduled task on top: a job you set up once, that Cowork runs on its own every week and saves into your folder. Put the two together and you get a control center: the scheduled task fills the data, the live artifact shows it, and you just open it on Monday morning.</p>
+<p>Add a scheduled task on top: a job you set up once, that Cowork runs on its own every week and saves into your folder. Put the two together and you get a control center: the scheduled task fills the data, the artifact shows it, and you just open it on Monday morning.</p>
 
 <hr class="divider">
 
 <!-- ============================================ -->
 <div class="pattern" id="live-artifacts">
 <span class="pattern-num">STEP 01</span>
-<h2>Live artifacts: a dashboard that refreshes</h2>
-<p class="lead">Build a Verdal dashboard that pulls fresh keyword and competitor data every time you click refresh, not just once.</p>
+<h2>Artifacts: a dashboard you can rebuild</h2>
+<p class="lead">Build a Verdal dashboard that shows fresh keyword and competitor data every time you re-run the task, not just once.</p>
 
 <h3>Do this</h3>
 <ol>
-  <li>Open Cowork settings (Preferences - Features) and turn on <strong>Artifacts</strong> and <strong>Code Execution</strong>. Both must be on.</li>
-  <li>Use the exact words <strong>"live artifact"</strong> somewhere in your prompt. This is the phrase that tells Cowork to build something interactive instead of a plain file.</li>
+  <li>Open Cowork and load the <code>verdal-marketing</code> folder.</li>
+  <li>Describe the dashboard you want and name the files it should use. Plain words are enough.</li>
   <li>Paste the prompt below into Cowork.</li>
-  <li>When it appears, <strong>pin it</strong> to your sidebar.</li>
-  <li>Click <strong>refresh</strong> and watch the "last refreshed" timestamp update.</li>
+  <li>When the artifact appears, open it and check the chart and the competitor summary.</li>
+  <li>Re-run the task and watch the "last updated" timestamp change.</li>
 </ol>
 
 <div class="method">
 <div class="method-head"><span class="method-badge">Paste into Cowork</span></div>
 <span class="pre-label ask">the Verdal dashboard</span>
-<pre><code>Load verdal-marketing/. Build a LIVE ARTIFACT showing this
+<pre><code>Load verdal-marketing/. Build an artifact dashboard showing this
 week's keyword opportunities and competitor activity for
 Verdal, using data/keyword-opportunities.csv and
-data/competitor-posts.csv. Pin it and show a "last refreshed"
+data/competitor-posts.csv. Show a "last updated"
 timestamp.</code></pre>
 </div>
 
 <div class="callout">
-<strong>Say the words, or you get a static file.</strong> If your prompt says "dashboard" without the phrase "live artifact," Cowork will write a plain markdown file that never updates. The words "live artifact" are what turn it into something you can refresh.
+<strong>An artifact updates when its task runs again.</strong> Since 19-08-2026 Cowork makes standard artifacts, not live ones. To get new data, re-run the task that built it, or schedule it in Step 02. Older live artifacts still open, but they cannot be edited in place.
 </div>
 
 <p><strong>Pick one, so everyone's output is different:</strong></p>
@@ -291,12 +291,12 @@ timestamp.</code></pre>
 <h3>What good looks like</h3>
 <ul>
   <li>A dashboard appears with a chart of keyword opportunities and a competitor activity summary, pulled from the two CSV files.</li>
-  <li>A pin option is visible, usually in the top-right corner of the artifact panel.</li>
-  <li>A "last refreshed" timestamp is shown somewhere on the dashboard.</li>
+  <li>The artifact opens as an interactive page you can use, not a plain file.</li>
+  <li>A "last updated" timestamp is shown somewhere on the dashboard.</li>
 </ul>
 
 <h3>Test it</h3>
-<p>Pin the artifact, then click refresh. If the timestamp changes but nothing else happens, that is fine, it means it is reading the same data again. If refresh does nothing at all, check that Artifacts and Code Execution are both switched on in settings, then try again.</p>
+<p>Re-run the task, then check the timestamp. If the timestamp changes but nothing else happens, that is fine, it means it is reading the same data again. If nothing changes at all, check that the task finished, then try again.</p>
 </div>
 
 <!-- ============================================ -->
@@ -307,12 +307,12 @@ timestamp.</code></pre>
 
 <h3>Do this</h3>
 <ol>
-  <li>Open the scheduled tasks panel in Cowork.</li>
+  <li>Open the <strong>Scheduled</strong> page in the Cowork sidebar and choose <strong>New task</strong>, then <strong>Create with Claude</strong> or <strong>Set up manually</strong>. You can also type <code>/schedule</code>.</li>
   <li>Give it a <strong>name</strong>: Verdal weekly competitor digest.</li>
   <li>Paste the prompt below as the task.</li>
-  <li>Set the <strong>folder</strong> to <code>verdal-marketing/projects/</code>.</li>
+  <li>Optionally set the <strong>folder</strong> to <code>verdal-marketing/projects/</code>.</li>
   <li>Set the <strong>frequency</strong> to every Sunday at 9am.</li>
-  <li>Confirm the <strong>status</strong> shows Active.</li>
+  <li>Choose the <strong>approval mode</strong>.</li>
 </ol>
 
 <div class="method">
@@ -325,32 +325,32 @@ projects/weekly-digest.md.</code></pre>
 
 <h3>What good looks like</h3>
 <ul>
-  <li>The task appears in the scheduled tasks panel with the right name, folder, frequency, and status Active.</li>
+  <li>The task appears on the Scheduled page with the right name, prompt, approval mode, frequency, and folder.</li>
   <li>Recurring, predictable, data-driven work is what belongs here: a weekly content brief, a weekly competitor digest, a monthly performance report. Save creative strategy and one-off work for prompted sessions.</li>
 </ul>
 
 <h3>Test it</h3>
-<p>If the task does not show up in the panel after saving, close and reopen the project in Cowork. That refresh usually surfaces it.</p>
+<p>If the task does not show up on the Scheduled page after saving, close and reopen the project in Cowork. That refresh usually surfaces it. Tasks run remotely, even with your laptop asleep, unless you select a local folder with <strong>Require this computer</strong>. Then they run only while your computer is awake and Claude Desktop is open. Tasks are paused or resumed, so there is no status to set.</p>
 </div>
 
 <!-- ============================================ -->
 <div class="pattern" id="control-center">
 <span class="pattern-num">STEP 03</span>
 <h2>The control center</h2>
-<p class="lead">A live artifact on its own is useful. A scheduled task on its own is useful. Together, they run themselves.</p>
+<p class="lead">An artifact on its own is useful. A scheduled task on its own is useful. Together, they run themselves.</p>
 
 <p>Here is how the two connect:</p>
 <span class="pre-label">how it connects</span>
 <pre><code>Sunday 9am: scheduled task runs
-  -> writes fresh data to projects/weekly-digest.md
-Monday morning: you open the pinned dashboard
-  -> live artifact reads the new file
-  -> you click refresh and see this week's numbers</code></pre>
+  -> writes fresh data to projects/weekly-digest.md and rebuilds the dashboard
+Monday morning: you open the dashboard
+  -> it was rebuilt from the new file
+  -> you see this week's numbers</code></pre>
 
-<p>You set this up once. From then on, you just open it. That is the marketing control center: the scheduled task fills the data, the live artifact surfaces it, and nobody has to re-prompt anything.</p>
+<p>You set this up once. From then on, you just open it. That is the marketing control center: the scheduled task fills the data, the artifact surfaces it, and nobody has to re-prompt anything.</p>
 
 <div class="callout">
-<strong>Try it end to end.</strong> Point your live artifact from Step 01 at <code>projects/weekly-digest.md</code>, the file your scheduled task from Step 02 writes to. Next Sunday, the file updates on its own. Next time you open the dashboard, refresh pulls it in.
+<strong>Try it end to end.</strong> Point your artifact from Step 01 at <code>projects/weekly-digest.md</code>, the file your scheduled task from Step 02 writes to, and ask the task to rebuild the dashboard too. Next Sunday, the file and the dashboard update on their own.
 </div>
 </div>
 
@@ -406,7 +406,7 @@ Use our brand colours.</code></pre>
   <li>You can restyle the layout and colours in one click.</li>
 </ul>
 <div class="callout"><strong>Fallback.</strong> If Gamma is not connected or errors, show the deck Cowork makes natively instead. Do not troubleshoot the connector live.</div>
-<div class="callout"><strong>Make live artifacts actually work.</strong> Three things people miss: turn on Artifacts, AI-powered artifacts, and Code Execution in Settings, Capabilities; use the literal words "live artifact" in your prompt; pin it to the sidebar and hit refresh to update without rerunning the chat.</div>
+<div class="callout"><strong>Make artifacts actually work.</strong> Three things people miss: describe what the dashboard should show and where its data comes from; re-run or schedule the task that builds it when you want new data; and remember that older live artifacts still open but cannot be edited in place.</div>
 <h3>Research with Perplexity, build with Claude</h3>
 <p>For research-heavy work, pair the two: let Perplexity gather current sources from the web, then bring the findings into Claude and have it build the deliverable, a report, dashboard, or persona guide. Two browser tools, no code.</p>
 <p class="muted">Official Gamma help: help.gamma.app.</p>
@@ -420,10 +420,10 @@ Use our brand colours.</code></pre>
 
 <p>If you followed along, you have:</p>
 <ul class="checkbox-list">
-  <li>Built a live artifact and pinned it to your sidebar <span class="tag green">live artifacts</span></li>
-  <li>Clicked refresh and watched the data update <span class="tag green">refresh</span></li>
+  <li>Built an artifact dashboard <span class="tag green">artifacts</span></li>
+  <li>Re-ran the task and watched the data update <span class="tag green">update</span></li>
   <li>Created a scheduled task that runs every Sunday at 9am <span class="tag green">scheduled tasks</span></li>
-  <li>Connected a scheduled task to a live artifact into a control center <span class="tag green">control center</span></li>
+  <li>Connected a scheduled task to an artifact into a control center <span class="tag green">control center</span></li>
   <li>Tried a parallel research prompt across several competitors <span class="tag green">parallel research</span></li>
 </ul>
 
@@ -438,12 +438,12 @@ Use our brand colours.</code></pre>
 <h2 id="check">Check yourself</h2>
 <p class="lead">Try these a day or two after the session, answers below.</p>
 <div class="callout">
-<strong>Q: What phrase must be in your prompt to get a live artifact instead of a static file?</strong><br>
-A: "Live artifact," said explicitly.
+<strong>Q: How do you get new data into an artifact dashboard?</strong><br>
+A: Re-run the task that built it, or schedule that task so it rebuilds on its own.
 </div>
 <div class="callout">
-<strong>Q: What four fields define a scheduled task?</strong><br>
-A: Name, folder, frequency, and status.
+<strong>Q: What defines a scheduled task?</strong><br>
+A: A task name, a prompt, an approval mode and a frequency (hourly, daily, weekly, weekdays or manual), plus an optional model and an optional folder. There is no status field: tasks are paused or resumed.
 </div>
 <div class="callout">
 <strong>Q: What does asking Cowork to "research in parallel" do?</strong><br>

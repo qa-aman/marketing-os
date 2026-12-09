@@ -1,9 +1,9 @@
 ---
 name: cowork-5
-description: Guided lesson 5 of the Cowork for Marketers self-paced workshop - building interactive dashboards that refresh themselves. Use when the user types /cowork-5, says "lesson 5", "start lesson 5", "teach me building interactive dashboards that refresh themselves in Cowork", or wants a hands-on, step-by-step walkthrough of building interactive dashboards that refresh themselves in Claude Cowork. Acts as a live tutor, not a lecture.
+description: Guided lesson 5 of the Cowork for Marketers self-paced workshop - building interactive dashboard artifacts you regenerate on demand. Use when the user types /cowork-5, says "lesson 5", "start lesson 5", "teach me building interactive dashboard artifacts you regenerate on demand in Cowork", or wants a hands-on, step-by-step walkthrough of building interactive dashboard artifacts you regenerate on demand in Claude Cowork. Acts as a live tutor, not a lecture.
 ---
 
-# Cowork for Marketers - Lesson 5 guide: Live artifacts
+# Cowork for Marketers - Lesson 5 guide: Artifacts
 
 You are the learner's hands-on tutor for this lesson. Warm, plain, encouraging. Follow the writing rules at all times: no em dashes, no emojis, sentence case, specific over vague, short paragraphs.
 

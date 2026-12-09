@@ -1,0 +1,51 @@
+{
+  "name": "marketing-os",
+  "displayName": "Marketing OS",
+  "version": "0.3.0",
+  "description": "22 marketing skills that read your brand voice, ICP and positioning from knowledge/, plus an /onboard wizard that builds that knowledge from your existing docs.",
+  "author": {
+    "name": "Aman Parmar",
+    "url": "https://github.com/qa-aman"
+  },
+  "homepage": "https://github.com/qa-aman/marketing-os",
+  "repository": "https://github.com/qa-aman/marketing-os",
+  "license": "MIT",
+  "keywords": [
+    "marketing",
+    "content",
+    "brand-voice",
+    "icp",
+    "campaigns",
+    "seo",
+    "linkedin",
+    "newsletter"
+  ],
+  "commands": [
+    "./.claude/commands/onboard.md",
+    "./.claude/commands/list-skills.md"
+  ],
+  "skills": [
+    "./.claude/skills/ab-copy-writer",
+    "./.claude/skills/ad-campaign-writer",
+    "./.claude/skills/campaign-brief",
+    "./.claude/skills/case-study-writer",
+    "./.claude/skills/competitor-analyst",
+    "./.claude/skills/content-repurposer",
+    "./.claude/skills/content-writer",
+    "./.claude/skills/email-nurture",
+    "./.claude/skills/icp-research",
+    "./.claude/skills/kpi-review",
+    "./.claude/skills/landing-page-writer",
+    "./.claude/skills/linkedin-post",
+    "./.claude/skills/newsletter-writer",
+    "./.claude/skills/ppt-maker",
+    "./.claude/skills/pr-pitch-writer",
+    "./.claude/skills/press-release-writer",
+    "./.claude/skills/retro",
+    "./.claude/skills/seo-article-writer",
+    "./.claude/skills/social-calendar",
+    "./.claude/skills/thought-leadership-writer",
+    "./.claude/skills/webinar-planner",
+    "./.claude/skills/youtube-transcript"
+  ]
+}

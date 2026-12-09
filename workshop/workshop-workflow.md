@@ -35,7 +35,7 @@ Goal: set up a real marketing workspace and learn the 8 core Cowork use cases.
 | `/cowork-2` | Templates | Build a 12-slide strategy deck from a template and brand photos |
 | `/cowork-3` | Projects | Turn a repeatable workflow into a saved project with memory - you build a Carousel Design System that generates on-brand 7-slide carousels from any content |
 | `/cowork-4` | Connectors | Pull live data from outside tools (scraping, Gmail, decks) |
-| `/cowork-5` | Live artifacts | Build an interactive dashboard that refreshes itself |
+| `/cowork-5` | Artifacts | Build an interactive dashboard you can rebuild on a schedule |
 | `/cowork-6` | Skills and plugins | Package a workflow into a one-click reusable skill |
 | `/cowork-7` | Browser use | Let Cowork browse the web and track AI search visibility |
 | `/cowork-8` | Scheduled tasks | Automate workflows into a self-updating control center |

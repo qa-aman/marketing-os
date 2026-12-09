@@ -1,6 +1,6 @@
 # Session 6 facilitator guide - Safety, sharing, and next steps
 
-**Length:** 2 hours. **Audience:** non-technical marketers. **Example:** Verdal. **You need:** the Verdal folder on the demo machine, Cowork installed and signed in, a packaged weekly-content-brief.skill ready for demo, the quiz questions, and this guide.
+**Length:** 2 hours. **Audience:** non-technical marketers. **Example:** Verdal. **You need:** the Verdal folder on the demo machine, Cowork installed and signed in, the weekly-content-brief skill folder (templates/weekly-content-brief) and a ZIP of it ready for demo, the quiz questions, and this guide.
 
 Goal for the room: by the end, every attendee has completed the knowledge check, written a Cowork prompt for a real task they own, and knows exactly where to go to get the official certificate.
 
@@ -44,17 +44,17 @@ Cover three ideas in order:
 
 1. **The review habit.** Cowork takes action - it reads files, writes files, and can trigger connectors. That power means review before anything ships. The habit is three steps: read what Cowork changed, open the output file and check it, then approve or redirect. Nothing leaves the folder until you say so. Use slide 4.
 
-2. **Permission modes.** Cowork has two relevant modes: ask every time (the default, safest) and allow within this folder (for trusted workflows). Show where to find this in Settings > Permissions. Recommend starting on ask every time and only moving to allow within this folder once a skill has been run and verified at least three times. Use slide 5.
+2. **Permission modes.** Cowork has three modes, chosen from the chat box: Manual (asks before acting), Auto (an automated check blocks unsafe actions), and Skip (acts without asking). Cowork still asks before permanently deleting files in every mode. Recommend starting on Manual and only moving to Auto once a skill has been run and verified at least three times. For connectors, each tool can be set to Always allow, Needs approval, Always ask, or Blocked. Use slide 5.
 
 3. **Sensitive data.** The rule is simple: the folder you open is the folder it sees. Cowork will read every file in that folder when it is relevant. Do not open a folder containing customer PII, financial data, passwords, or API keys. Grant only the minimum access a connector asks for - if it asks for a whole Google Drive and only needs one folder, say not now and point it at the specific subfolder. Use slide 6.
 
-Reassurance to give: "Cowork is not connected to the internet by default and does not send your files anywhere unless you use a connector that does. The folder you grant is the boundary."
+Reassurance to give: "Cowork can search and fetch the web and use a browser (admins can turn web search and Chrome off). Work runs on Anthropic's servers in an isolated environment, and sessions and files are saved to your Claude account. So only open folders you are comfortable sharing. The folder you grant is the boundary for your local files."
 
 ## 0:28 - 0:40  Teach - validate and share a skill
 
 1. **Validate before you share.** A skill that works on your machine may still produce off-brand output on someone else's if the context files are different. The check is four steps: run it once on Verdal, confirm the output is on brand, confirm it saved to the right location, then package. If anything looks wrong, fix the skill before you hand it over. Use slide 7.
 
-2. **Packaging and sharing.** Use the Skill Creator panel in the app to package a skill into a single distributable file (.skill). Hand that file to a teammate by any means - Slack, email, shared drive. They drag it into their Skills panel and it installs in one step. No configuration needed on their end as long as their folder has the same context structure as yours. Use slide 8.
+2. **Packaging and sharing.** A skill is a folder. Zip that folder into a single ZIP file and hand it to a teammate by any means - Slack, email, shared drive. They go to Customize > Skills > "+" > Create skill > Upload a skill and pick the ZIP. On Team and Enterprise plans you can share inside your organization instead: the three-dot menu next to the skill, then Share, after an owner enables sharing in Organization settings > Plugins & skills. No configuration needed on their end as long as their folder has the same context structure as yours. Use slide 8.
 
 Quick tip for the room: if the context folder structure differs between machines, the skill will still run but may not find the brand files. Solve this by agreeing on a standard folder layout before you share - the Verdal layout (context/, templates/, projects/) is a good default.
 
@@ -80,10 +80,10 @@ Say: "Every one of these is something you did on Verdal in this workshop. Now yo
 
 This is the last live demo of the course. Follow these steps:
 
-1. Open Cowork. Load the Verdal marketing folder. Confirm the weekly-content-brief.skill is in templates/.
+1. Open Cowork. Load the Verdal marketing folder. Confirm the weekly-content-brief skill folder is in templates/ and a ZIP of it is ready.
 2. Paste the demo prompt from slide 12: ask Cowork to run the skill once, show the output, and if it looks good, package it.
 3. Narrate out loud: "It is reading the skill definition, pulling the brand context, running the brief, saving to projects/. Now I can see the output - it looks on brand, saved in the right place."
-4. Open the packaged .skill file in the folder. Show the room it is a single file. Say: "I drag this into a teammate's Skills panel and they are running the same workflow in under a minute."
+4. Show the ZIP of the skill folder. Show the room it is a single file. Say: "A teammate uploads this under Customize > Skills and they are running the same workflow in under a minute."
 
 Say while it runs: "This is the last thing you need to know to hand Cowork to someone else on your team. One file, one install."
 
@@ -97,7 +97,7 @@ Two parts:
 
 **Part 1 - Knowledge check (15 minutes).** Run 3-5 questions as a group. Suggested questions:
 
-- What is the difference between ask every time and allow within this folder?
+- What are the three permission modes, and which one do you start on?
 - Name one type of data you should keep out of the Cowork workspace.
 - What are the four steps to validate a skill before sharing it?
 - Where does output land when Cowork finishes a task?
@@ -126,7 +126,7 @@ Showcase and vote (about 2 minutes): ask 2 or 3 volunteers to share their screen
 
 Slide 14. Point to the official Anthropic Cowork course at anthropic.skilljar.com. Say:
 
-"This workshop covered the core. The official course goes deeper, has exercises, and gives you a shareable certificate you can put on your profile. It is free and self-paced - about three hours. If you want the credential or want to go further, that is the next step."
+"This workshop covered the core. The official course goes deeper, has exercises, and gives you a shareable certificate you can put on your profile. It is free and self-paced - about 2 to 3 hours. If you want the credential or want to go further, that is the next step."
 
 Invite any final questions on the whole course, not just this session.
 
@@ -144,7 +144,7 @@ Cowork MVP: give a quick shout-out to the best output of the session, or to anyo
 
 ## Knowledge check (send 1-2 days after the session)
 
-- Q: What are the two permission modes in Cowork? A: Ask every time, the default and safest, and allow within this folder, for trusted workflows.
+- Q: What are the three permission modes in Cowork? A: Manual, which asks before acting (start here); Auto, where an automated check blocks unsafe actions; and Skip, which acts without asking. Cowork still asks before permanently deleting files in every mode.
 - Q: What is the rule about sensitive data and Cowork? A: The folder you open is the folder it sees, so keep PII, financial data, passwords, and API keys out of it.
 - Q: What are the four steps to validate a skill before sharing it? A: Run it once, confirm the output is on brand, confirm it saved to the right place, then package it.
 - Q: How do you check a fact or stat before you publish it? A: Ask Cowork which file it came from. If it cannot point to a file, it made it up.
@@ -157,7 +157,7 @@ Send these by message or a quick form 1-2 days after the session. Retrieval a da
 ## Facilitator prep checklist
 
 - [ ] Cowork installed and signed in on the demo machine
-- [ ] Verdal folder present and openable, with weekly-content-brief.skill in templates/
+- [ ] Verdal folder present and openable, with the weekly-content-brief skill folder in templates/ and a ZIP of it ready
 - [ ] Demo prompt tested end to end this morning (run the skill, package it, confirm the output)
 - [ ] Quiz questions prepared and ready to display (slide or separate doc)
 - [ ] Slides open

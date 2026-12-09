@@ -14,14 +14,14 @@ The workflows you repeat most often are exactly the ones worth packaging. Every 
 
 Before you start, add two things from Customize:
 
-- The **skill-creator skill** (Customize > Claude Skills), which you need to build your own skill
-- The **official marketing plugin** (Connectors panel > Browse Plugins), for the pre-built skills near the end of this lesson
+- The **skill-creator skill** (Customize > Skills, then "+", then "Browse skills"), which you need to build your own skill
+- A **marketing plugin from the directory** (Customize > Plugins, Discover tab, Add), for the pre-built skills near the end of this lesson
 
 Steps and tips are in [connectors-setup.md](../connectors-setup.md#module-1-tools). Add them, then continue.
 
 ## Step by step
 
-1. **Add the skill-creator skill first.** In Claude Cowork, open Customize > Claude Skills. Browse the skills library and install "Skill Creator." This is the tool Claude uses to build new skills - you need it before you can package anything.
+1. **Add the skill-creator skill first.** In Claude Cowork, open Customize > Skills, click "+", then "Browse skills", and install "Skill Creator." This is the tool Claude uses to build new skills - you need it before you can package anything.
 
 2. **Set up your research folder.** Inside your `verdal-marketing/` working folder, create a subfolder called `research/`. Drop in your source materials: competitive comparisons, customer FAQs, survey data, best-practice docs, anything relevant to the lead magnet topic.
 
@@ -37,9 +37,9 @@ Steps and tips are in [connectors-setup.md](../connectors-setup.md#module-1-tool
 
 8. **Save the skill.** Claude will build the skill file and present a one-click Save Skill option. Click it. The skill is now installed in your library. Next campaign, drop in new materials, run the skill, done.
 
-9. **Install the official marketing plugin.** Open the Connectors panel in Cowork, browse plugins, and search for "marketing." Install the official marketing plugin. It ships several pre-built skills - brand review, campaign plan, competitive brief - available as slash commands.
+9. **Install a marketing plugin.** Open Customize > Plugins, go to the Discover tab, search for "marketing," and click Add on a marketing plugin from the directory. Plugins bundle pre-built skills that you run as slash commands.
 
-10. **Use a plugin skill via slash command.** Type `/` in the chat to see your installed skills. Select a plugin skill, fill in the interactive input panel it presents, and run it. No prompt writing needed.
+10. **Use a plugin skill via slash command.** Type `/` in the chat, or use the "+" button, to see your installed skills. Select a plugin skill and run it. `/plugin-name:command` also works in Cowork.
 
 This workshop repository ships its own marketing skills library in `.claude/skills/`. Skills like `campaign-brief`, `case-study-writer`, `linkedin-post`, and `content-writer` are already installed and run the same way - type `/campaign-brief` and Cowork picks them up. They are universal and brand-agnostic, so they work for Verdal or any other brand you bring in.
 
@@ -79,13 +79,13 @@ Use the skill-creator skill to build it. Show me the skill file when done so I c
 - A scorecard readers can fill in, a self-assessment section, and a concrete action plan at the end
 - An outline approval step that happened before any full draft was written
 - A new "Lead Magnet PDF Builder" skill installed in your library, ready to rerun for any brand
-- Official marketing plugin installed, with brand review, campaign plan, and competitive brief available as slash commands
+- A marketing plugin installed, with its skills available as slash commands
 
 ## Your turn
 
 1. Follow the steps above using Verdal's materials. Build the lead magnet, get outline approval, then package the skill.
 2. Think of one workflow you run repeatedly for your own brand or clients. Write down the steps. Then ask Claude to package that workflow as its own skill, following the same packaging prompt above.
-3. Browse the plugins panel and install one official skill or plugin you would actually use in your next campaign.
+3. Browse Customize > Plugins and install one skill or plugin from the directory that you would actually use in your next campaign.
 
 ## Common mistakes
 

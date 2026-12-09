@@ -57,7 +57,7 @@ New here? Run `/cowork-start`, or open [Module 1 Lesson 0](module-1-cowork-found
 | 2 | [Templates](module-1-cowork-foundations/02-templates-strategy-deck.md) |
 | 3 | [Projects](module-1-cowork-foundations/03-projects-reusable-workflows.md) |
 | 4 | [Connectors](module-1-cowork-foundations/04-connectors-live-data.md) |
-| 5 | [Live artifacts](module-1-cowork-foundations/05-live-artifacts.md) |
+| 5 | [Artifacts](module-1-cowork-foundations/05-live-artifacts.md) |
 | 6 | [Skills and plugins](module-1-cowork-foundations/06-skills-and-plugins.md) |
 | 7 | [Browser use](module-1-cowork-foundations/07-browser-use.md) |
 | 8 | [Scheduled tasks](module-1-cowork-foundations/08-scheduled-tasks.md) |

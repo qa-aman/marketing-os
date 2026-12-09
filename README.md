@@ -10,18 +10,18 @@ A cloneable Marketing OS for Claude Code. One repo, one brand. Clone it, run `/o
 
 ## What you get
 
-**18 marketing skills**, each tuned for a specific job:
+**22 marketing skills**, each tuned for a specific job:
 
 | Category | Skills |
 |---|---|
-| Short-form content | `content-writer`, `linkedin-post` |
+| Short-form content | `content-writer`, `linkedin-post`, `ab-copy-writer` |
 | Long-form content | `thought-leadership-writer`, `seo-article-writer`, `newsletter-writer` |
 | Sales & customer assets | `case-study-writer`, `landing-page-writer`, `ppt-maker` |
 | Paid & outreach | `ad-campaign-writer`, `email-nurture` |
 | PR & comms | `press-release-writer`, `pr-pitch-writer` |
-| Strategy & planning | `campaign-brief`, `webinar-planner` |
+| Strategy & planning | `campaign-brief`, `webinar-planner`, `social-calendar` |
 | Analysis & feedback | `kpi-review`, `retro` |
-| Research | `icp-research`, `competitor-analyst` |
+| Research | `icp-research`, `competitor-analyst`, `youtube-transcript` |
 | Orchestration | `content-repurposer` (one source -> 9 derivative assets) |
 
 Plus:
@@ -56,6 +56,25 @@ Once done, run any skill:
 ```
 
 Want to see what good looks like before you start? Open `knowledge.example/saas/` for a complete fictional B2B SaaS reference pack.
+
+## Install as a plugin (no clone)
+
+Prefer to keep your own project and just add the skills? Install Marketing OS as a Claude Code plugin:
+
+```
+/plugin marketplace add qa-aman/marketing-os
+/plugin install marketing-os@marketing-os
+```
+
+Then, inside the project you want to market from, run:
+
+```
+/marketing-os:onboard
+```
+
+The skills read `knowledge/` and write to `output/` relative to the folder Claude Code is open in, so onboarding creates those folders in your project. Plugin skills are namespaced, so call them as `/marketing-os:content-writer`, `/marketing-os:campaign-brief` and so on. Pull updates with `/plugin marketplace update marketing-os`.
+
+The plugin ships the 22 marketing skills and the `/onboard` and `/list-skills` commands. The Cowork training course and workshop stay in this repo; clone it if you want those.
 
 ## Why this works for any company
 

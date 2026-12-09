@@ -213,12 +213,12 @@
 <header>
   <div class="eyebrow">Claude Cowork for marketers - Session 6 of 6</div>
   <h1>Safety, sharing, and next steps</h1>
-  <p class="lead">This is the final session. You have built real things across five sessions: skills, connected tools, a live artifact, a scheduled job. Today you make sure it is all safe to run, package one skill so a teammate can use it in one step, and leave with a plan for the first real task you will run on your own brand this week.</p>
+  <p class="lead">This is the final session. You have built real things across five sessions: skills, connected tools, an artifact, a scheduled job. Today you make sure it is all safe to run, package one skill so a teammate can use it in one step, and leave with a plan for the first real task you will run on your own brand this week.</p>
   <p class="muted" style="font-size: 13px; margin-top: 12px;">Worked brand: Verdal, a plant care brand. Dataset: <code>verdal-marketing/</code>. Official course: <a href="https://anthropic.skilljar.com/introduction-to-claude-cowork">Introduction to Claude Cowork</a>.</p>
 </header>
 
 <div class="callout">
-<strong>What you need before you start.</strong> Claude Desktop with Cowork, the <code>verdal-marketing</code> folder, and a packaged <code>weekly-content-brief.skill</code> already sitting in <code>templates/</code> from an earlier session. If you do not have that skill yet, ask your facilitator for a copy before you start this lab.
+<strong>What you need before you start.</strong> Claude Desktop with Cowork, the <code>verdal-marketing</code> folder, and the <code>weekly-content-brief</code> skill folder already sitting in <code>templates/</code> from an earlier session. If you do not have that skill yet, ask your facilitator for a copy before you start this lab.
 </div>
 
 <div class="callout">
@@ -259,7 +259,7 @@
 <p class="lead">Cowork only ever sees the folder you point it at. Inside that boundary, three habits keep you in control: the right permission mode, a review before anything ships, and keeping sensitive data out in the first place.</p>
 
 <div class="callout">
-<strong>You are always in control.</strong> Cowork does not send your files anywhere unless you use a connector that does, and it asks permission before it touches a new folder. The folder you grant is the boundary. Nothing leaves it until you approve.
+<strong>You are always in control.</strong> Cowork can search and fetch the web and use a browser (admins can turn web search and Chrome off). Work runs on Anthropic's servers in an isolated environment, and sessions and files are saved to your Claude account, so only open folders you are comfortable sharing. It asks permission before it touches a new folder, and nothing ships until you approve.
 </div>
 
 <h3>Before anything ships, do this</h3>
@@ -270,12 +270,12 @@
 </ul>
 
 <h3>Permission modes</h3>
-<p>In <strong>Settings &gt; Permissions</strong> you choose how much Cowork can do without asking:</p>
+<p>From the <strong>chat box</strong> you choose how much Cowork can do without asking. There is also a third mode, Skip, which acts without asking and is not for learning:</p>
 <table>
 <thead><tr><th>Mode</th><th>What it does</th><th>When to use it</th></tr></thead>
 <tbody>
-<tr><td>Ask every time</td><td>Cowork checks in before it touches a file</td><td>Default. Start here, always.</td></tr>
-<tr><td>Allow within this folder</td><td>Cowork works without asking, inside one folder only</td><td>Only after a workflow has run correctly at least three times</td></tr>
+<tr><td>Manual</td><td>Cowork asks before acting</td><td>Start here, always.</td></tr>
+<tr><td>Auto</td><td>An automated check blocks unsafe actions</td><td>Only after a workflow has run correctly at least three times</td></tr>
 </tbody>
 </table>
 
@@ -334,13 +334,13 @@ share it with the team.</code></pre>
 <p class="lead">Once a skill is validated, package it into one file. A colleague installs it in one step and gets the exact same output you get, every time.</p>
 
 <h3>How it works</h3>
-<p>Use the Skill Creator panel in the app to package your skill into a single distributable file, for example <code>weekly-content-brief.skill</code>. Hand that file to a teammate any way you like: Slack, email, a shared drive. They drag it into their own Skills panel and it installs, no configuration needed.</p>
+<p>A skill is a folder. Zip that folder into a single file, for example <code>weekly-content-brief.zip</code>, and hand it to a teammate any way you like: Slack, email, a shared drive. They go to <strong>Customize &gt; Skills &gt; &quot;+&quot; &gt; Create skill &gt; Upload a skill</strong> and pick the ZIP, no configuration needed. On Team and Enterprise plans you can share inside your organization instead: the three-dot menu next to the skill, then Share, after an owner enables sharing in Organization settings &gt; Plugins &amp; skills.</p>
 
 <span class="pre-label file">share flow</span>
 <pre class="file"><code>your skill
-  -> package via Skill Creator
-  -> weekly-content-brief.skill (one file)
-  -> teammate drags it into their Skills panel
+  -> zip the skill folder
+  -> weekly-content-brief.zip (one file)
+  -> teammate uploads it under Customize > Skills
   -> same output, same brand, no setup</code></pre>
 
 <div class="callout">
@@ -348,7 +348,7 @@ share it with the team.</code></pre>
 </div>
 
 <h3>Test it</h3>
-<p>Ask a teammate to install the packaged skill and run it once on their own copy of the folder. If the output matches what you got, the share worked cleanly.</p>
+<p>Ask a teammate to upload the ZIP and run the skill once on their own copy of the folder. If the output matches what you got, the share worked cleanly.</p>
 </div>
 
 <!-- ============================================ -->
@@ -442,7 +442,7 @@ ideal-customer-profile.md in context/.</code></pre>
   <li>Set standing context and projects, so Cowork remembers your brand <span class="tag green">session 2</span></li>
   <li>Build and run a skill <span class="tag green">session 3</span></li>
   <li>Connect your tools <span class="tag green">session 4</span></li>
-  <li>Build a live artifact and schedule a job <span class="tag green">session 5</span></li>
+  <li>Build an artifact and schedule a job <span class="tag green">session 5</span></li>
   <li>Share safely with the team <span class="tag green">session 6</span></li>
 </ul>
 
@@ -457,7 +457,7 @@ ideal-customer-profile.md in context/.</code></pre>
 <h2>Where next</h2>
 <p class="lead">This workshop covered the core. If you want to go deeper or need the credential, there is a free next step.</p>
 
-<p><strong>Introduction to Claude Cowork</strong> is Anthropic's own free, self-paced course. It covers everything in this workshop and more, with video lessons, exercises, and a shareable certificate you can put on your profile when you finish. It takes about three hours.</p>
+<p><strong>Introduction to Claude Cowork</strong> is Anthropic's own free, self-paced course. It covers everything in this workshop and more, with video lessons, exercises, and a shareable certificate you can put on your profile when you finish. It takes about 2 to 3 hours.</p>
 
 <div class="callout">
 <strong>Enroll here.</strong> <a href="https://anthropic.skilljar.com/introduction-to-claude-cowork">anthropic.skilljar.com/introduction-to-claude-cowork</a>
@@ -487,8 +487,8 @@ land].</code></pre>
 <h2 id="check">Check yourself</h2>
 <p class="lead">Try these a day or two after the session, answers below.</p>
 <div class="callout">
-<strong>Q: What are the two permission modes in Cowork?</strong><br>
-A: Ask every time, the default and safest, and allow within this folder, for trusted workflows.
+<strong>Q: What are the three permission modes in Cowork?</strong><br>
+A: Manual, which asks before acting (start here); Auto, where an automated check blocks unsafe actions; and Skip, which acts without asking. Cowork still asks before permanently deleting files.
 </div>
 <div class="callout">
 <strong>Q: What is the rule about sensitive data and Cowork?</strong><br>

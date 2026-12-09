@@ -139,15 +139,15 @@
 <div class="deck" id="deck">
 
   <!-- 1 TITLE -->
-  <section class="slide title" data-notes="Welcome them back. Session 5 of 6. Today they stop making one-off things and start building outputs that keep working - dashboards that refresh themselves and jobs that run without anyone pressing a button.">
+  <section class="slide title" data-notes="Welcome them back. Session 5 of 6. Today they stop making one-off things and start building outputs that keep working - dashboards that rebuild themselves and jobs that run without anyone pressing a button.">
     <div class="brandbar"></div>
     <div class="kicker">Cowork for the team - Session 5 of 6</div>
     <h1>Bigger outputs and automation</h1>
-    <div class="sub">Build things that keep working: dashboards that refresh, jobs that run themselves.</div>
+    <div class="sub">Build things that keep working: dashboards that rebuild, jobs that run themselves.</div>
   </section>
 
   <!-- 2 RECAP + PROMISE -->
-  <section class="slide" data-notes="Anchor them in where they have come from. Sessions 1 through 4 covered single tasks: one brief, one draft, one report. Today the output stays alive. The promise: by the end they will have a pinned dashboard and a scheduled job running for Verdal.">
+  <section class="slide" data-notes="Anchor them in where they have come from. Sessions 1 through 4 covered single tasks: one brief, one draft, one report. Today the output stays alive. The promise: by the end they will have a dashboard and a scheduled job running for Verdal.">
     <div class="split">
       <div class="left">
         <div class="kicker">So far and today's promise</div>
@@ -158,7 +158,7 @@
         <div class="panel">
           <div class="cap">Build once, keeps working</div>
           <div class="todo">
-            <div class="done"><span class="box">&#128200;</span> Verdal AI-search dashboard - pinned, refreshes on open</div>
+            <div class="done"><span class="box">&#128200;</span> Verdal AI-search dashboard - rebuilt by a scheduled task</div>
             <div style="margin-top:12px" class="done"><span class="box">&#128197;</span> Weekly competitor digest - runs every Sunday, saves to projects/</div>
           </div>
         </div>
@@ -172,7 +172,7 @@
       <div class="left">
         <div class="kicker">Today's agenda</div>
         <ul class="big">
-          <li><span class="n">1</span><span>Live artifacts - dashboards that refresh their data</span></li>
+          <li><span class="n">1</span><span>Artifacts - dashboards Cowork builds and rebuilds</span></li>
           <li><span class="n">2</span><span>Scheduled tasks - jobs that run on their own</span></li>
           <li><span class="n">3</span><span>Parallel agents for big batch jobs</span></li>
           <li><span class="n">4</span><span>Gamma - polished, editable decks</span></li>
@@ -183,7 +183,7 @@
         <div class="panel">
           <div class="cap">What we build today</div>
           <div class="todo">
-            <div class="done"><span class="box">1</span> A live Verdal keyword dashboard - pin it, refresh it</div>
+            <div class="done"><span class="box">1</span> A Verdal keyword dashboard - build it, re-run it</div>
             <div class="done" style="margin-top:10px"><span class="box">2</span> A scheduled weekly competitor digest - set it, forget it</div>
             <div class="done" style="margin-top:10px"><span class="box">3</span> A parallel research run across three competitors</div>
           </div>
@@ -192,13 +192,13 @@
     </div>
   </section>
 
-  <!-- 4 LIVE ARTIFACTS -->
-  <section class="slide" data-notes="Live artifacts are the biggest shift in how they think about Cowork output. A static file is done when it is written. A live artifact is a small app: you pin it, you click refresh, and it fetches fresh data. Walk them through the Verdal example on the right - keyword opportunities and competitor activity, updated whenever you open it.">
+  <!-- 4 ARTIFACTS -->
+  <section class="slide" data-notes="Artifacts are the biggest shift in how they think about Cowork output. A static file is done when it is written. Since 19-08-2026 Cowork makes standard artifacts: an interactive page you open and use. An artifact is not a live feed. To get new data, re-run the task that built it, or schedule that task so it rebuilds on its own. Older live artifacts still open but cannot be edited in place. Walk them through the Verdal example on the right - keyword opportunities and competitor activity, updated whenever you open it.">
     <div class="split">
       <div class="left">
-        <div class="kicker">Live artifacts</div>
-        <h2>A live artifact is a dashboard that refreshes.</h2>
-        <div class="sub">Build it once. Pin it. Click refresh for new data - no re-prompting needed.</div>
+        <div class="kicker">Artifacts</div>
+        <h2>An artifact is a dashboard Cowork builds for you.</h2>
+        <div class="sub">Build it once. For new data, re-run the task that built it, or schedule that task so it rebuilds itself.</div>
       </div>
       <div class="right">
         <div class="panel">
@@ -222,41 +222,41 @@
                 <div style="font:700 12px/1 var(--sans);color:var(--terra)">54</div>
               </div>
             </div>
-            <div style="margin-top:14px;font:600 12px/1 var(--sans);color:var(--muted)">Last refreshed: today at 9:02am</div>
+            <div style="margin-top:14px;font:600 12px/1 var(--sans);color:var(--muted)">Last updated: today at 9:02am</div>
           </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- 5 HOW TO BUILD A LIVE ARTIFACT -->
-  <section class="slide" data-notes="Three steps. Stress step 2: the words live artifact matter. If they do not say it, Cowork will write a static markdown file and they will wonder why nothing refreshes. The tip panel on the right is the one thing to remember.">
+  <!-- 5 HOW TO BUILD AN ARTIFACT -->
+  <section class="slide" data-notes="Three steps. Stress step 3: an artifact is only as current as the last time its task ran. If they want new data, they re-run the task or schedule it. The tip panel on the right is the one thing to remember.">
     <div class="split">
       <div class="left">
         <div class="kicker">How to build one</div>
         <ul class="big">
-          <li><span class="n">1</span><span>Turn on Artifacts and Code Execution in Cowork settings</span></li>
-          <li><span class="n">2</span><span>Use the words "live artifact" in your prompt</span></li>
-          <li><span class="n">3</span><span>Pin it to your sidebar - click refresh anytime for new data</span></li>
+          <li><span class="n">1</span><span>Describe the dashboard you want and what it should show</span></li>
+          <li><span class="n">2</span><span>Point it at the files or connectors that hold the data</span></li>
+          <li><span class="n">3</span><span>To update it, re-run the task, or schedule the task so it rebuilds itself</span></li>
         </ul>
       </div>
       <div class="right">
         <div class="panel">
-          <div class="cap">Tip - the words that matter</div>
-          <div style="font-size:15px;line-height:1.6;color:var(--ink)">Say <strong>"live artifact"</strong> in the prompt or Cowork will produce a static file instead.</div>
+          <div class="cap">Tip - how it stays current</div>
+          <div style="font-size:15px;line-height:1.6;color:var(--ink)">To update an artifact, <strong>re-run the task</strong> that built it, or schedule it to rebuild.</div>
           <div style="margin-top:14px;font-family:var(--mono);font-size:13px;color:var(--muted);background:var(--paper);border:1px dashed var(--line);border-radius:8px;padding:10px 12px">
-            "Build a <strong style="color:var(--green-d)">live artifact</strong> for Verdal showing..."<br>
-            vs.<br>
-            "Build a dashboard for Verdal..." &larr; static
+            "Build a <strong style="color:var(--green-d)">dashboard</strong> for Verdal showing..."<br>
+            then<br>
+            "Schedule it to rebuild every Sunday" &larr; fresh data
           </div>
-          <div style="margin-top:14px;font:600 13px/1.4 var(--sans);color:var(--muted)">Settings path: Cowork preferences &rarr; Features &rarr; Artifacts + Code Execution &rarr; On</div>
+          <div style="margin-top:14px;font:600 13px/1.4 var(--sans);color:var(--muted)">Older live artifacts still open, but cannot be edited in place.</div>
         </div>
       </div>
     </div>
   </section>
 
   <!-- 6 SCHEDULED TASKS -->
-  <section class="slide" data-notes="Some work should just happen. A weekly competitor digest, a monthly content brief - these are repeatable and predictable. Set the task once, Cowork runs it on the schedule you pick. Show the mock form on the right and talk through each field.">
+  <section class="slide" data-notes="Some work should just happen. A weekly competitor digest, a monthly content brief - these are repeatable and predictable. Set the task once, Cowork runs it on the schedule you pick. Show the mock form on the right and talk through each field: task name, prompt, approval mode, frequency (hourly, daily, weekly, weekdays or manual), an optional model, and an optional folder. To create one, open the Scheduled page in the sidebar, choose New task, then Create with Claude or Set up manually. You can also type /schedule. Tasks are paused or resumed; there is no status field. Tasks run remotely even with the laptop asleep, unless a local folder is selected with Require this computer. Then they run only while the computer is awake and Claude Desktop is open.">
     <div class="split">
       <div class="left">
         <div class="kicker">Scheduled tasks</div>
@@ -287,8 +287,8 @@ projects/weekly-digest.md</code>
               <span style="font-weight:700;color:var(--green)">Every Sunday at 9am</span>
             </div>
             <div style="display:flex;justify-content:space-between">
-              <span style="color:var(--muted);font-weight:600">Status</span>
-              <span style="font-weight:700;color:var(--green)">Active</span>
+              <span style="color:var(--muted);font-weight:600">Approval mode</span>
+              <span style="font-weight:700;color:var(--green)">Manual</span>
             </div>
           </div>
         </div>
@@ -350,11 +350,11 @@ one digest saved to projects/.</code>
   </section>
 
   <!-- 9 THE CONTROL CENTER -->
-  <section class="slide" data-notes="This is the payoff idea for the session. Scheduled tasks fill the data. Live artifacts surface it. You pin the dashboard once and it is always current - you just open it on Monday morning. Let this land before moving to the demo.">
+  <section class="slide" data-notes="This is the payoff idea for the session. The scheduled task fills the data and rebuilds the dashboard. You just open it on Monday morning. Let this land before moving to the demo.">
     <div class="split">
       <div class="left">
         <div class="kicker">The control center</div>
-        <h2>Scheduled tasks plus live artifacts equals a marketing control center that updates itself.</h2>
+        <h2>Scheduled tasks plus artifacts equals a marketing control center that updates itself.</h2>
         <div class="sub">You set it up once. From then on, you just open it.</div>
       </div>
       <div class="right">
@@ -364,9 +364,9 @@ one digest saved to projects/.</code>
             <div class="now"><span class="box">&#128197;</span> Sunday 9am - scheduled task runs</div>
             <div style="margin-left:20px;color:var(--muted);font-size:14px;line-height:1.5">Fetches competitor data, keyword trends, content gaps</div>
             <div class="now" style="margin-top:10px"><span class="box">&#128200;</span> Data written to projects/weekly-digest.md</div>
-            <div style="margin-left:20px;color:var(--muted);font-size:14px;line-height:1.5">File updated automatically each Sunday</div>
-            <div class="now" style="margin-top:10px"><span class="box">&#128065;</span> You open the pinned dashboard Monday morning</div>
-            <div style="margin-left:20px;color:var(--muted);font-size:14px;line-height:1.5">Live artifact reads the new file and shows fresh data</div>
+            <div style="margin-left:20px;color:var(--muted);font-size:14px;line-height:1.5">File and dashboard updated automatically each Sunday</div>
+            <div class="now" style="margin-top:10px"><span class="box">&#128065;</span> You open the dashboard Monday morning</div>
+            <div style="margin-left:20px;color:var(--muted);font-size:14px;line-height:1.5">The rebuilt dashboard shows fresh data</div>
           </div>
         </div>
       </div>
@@ -374,31 +374,32 @@ one digest saved to projects/.</code>
   </section>
 
   <!-- 10 LIVE DEMO -->
-  <section class="slide" data-notes="Lead with this: the live dashboard that refreshes is the build once, it stays moment. Switch to Cowork. Paste the prompt, narrate what Cowork does: it builds the live artifact first, shows you the pinned dashboard, then sets up the scheduled task. Open the dashboard and click refresh to show it is live. Key line: one prompt, and Cowork runs this every week from here on.">
+  <section class="slide" data-notes="Lead with this: the dashboard that rebuilds itself is the build once, it stays moment. Switch to Cowork. Paste the prompt, narrate what Cowork does: it builds the artifact first, shows you the dashboard, then sets up the scheduled task. Re-run the task to show the dashboard update. Key line: one prompt, and Cowork runs this every week from here on.">
     <div class="split">
       <div class="left">
         <div class="kicker">Live demo - watch this</div>
         <h2>Build a Verdal dashboard, then schedule a weekly digest.</h2>
         <div class="code" style="margin-top:18px">
           <div class="lbl">The prompt</div>
-          <code>Load verdal-marketing/. Build a LIVE ARTIFACT
+          <code>Load verdal-marketing/. Build an artifact dashboard
 showing this week's keyword opportunities and
 competitor activity for Verdal. Then schedule
 a weekly competitor digest every Sunday at
-9am, saved to projects/weekly-digest.md.</code>
+9am, saved to projects/weekly-digest.md,
+that rebuilds the dashboard.</code>
         </div>
-        <span class="pill">It refreshes itself</span>
+        <span class="pill">It rebuilds itself</span>
       </div>
       <div class="right">
         <div class="panel">
           <div class="cap">What comes back</div>
           <div class="todo">
-            <div class="done"><span class="box">&#10003;</span> Live artifact created and pinned to sidebar</div>
+            <div class="done"><span class="box">&#10003;</span> Artifact dashboard created</div>
             <div class="done" style="margin-top:8px"><span class="box">&#10003;</span> Dashboard shows keyword bars and competitor summary</div>
             <div class="done" style="margin-top:8px"><span class="box">&#10003;</span> Scheduled task set: every Sunday 9am</div>
             <div class="done" style="margin-top:8px"><span class="box">&#10003;</span> projects/weekly-digest.md will appear each week</div>
           </div>
-          <div style="margin-top:16px;font:600 12px/1.4 var(--sans);color:var(--muted)">Click the refresh button on the artifact - new data, same dashboard.</div>
+          <div style="margin-top:16px;font:600 12px/1.4 var(--sans);color:var(--muted)">Re-run the task to rebuild the dashboard - new data, same layout.</div>
         </div>
       </div>
     </div>
@@ -472,18 +473,18 @@ professional theme. Use our brand colours.</code>
     </div>
   </section>
 
-  <!-- LIVE ARTIFACT GOTCHAS -->
-  <section class="slide" data-notes="Three things that make live artifacts work, and trip people up when missed. One: turn on Artifacts, AI-powered artifacts, and Code Execution in Settings, Capabilities. Two: use the actual words live artifact in your prompt, or Claude may build a static one. Three: pin it to the sidebar and hit refresh to update, no need to rerun the chat. Facilitator fallback: if a live data refresh fails during the demo, show a pre-built artifact saved in the kit instead of debugging live.">
+  <!-- ARTIFACT GOTCHAS -->
+  <section class="slide" data-notes="Three things that make artifacts work, and trip people up when missed. One: describe what the dashboard should show and where its data comes from. Two: to get new data, re-run the task that built it or schedule it. Three: older live artifacts still open but cannot be edited in place. Facilitator fallback: if the dashboard fails to build during the demo, show a pre-built artifact saved in the kit instead of debugging live.">
     <div class="split">
       <div class="left">
-        <div class="kicker">Make live artifacts work</div>
+        <div class="kicker">Make artifacts work</div>
         <h2>Three things people miss.</h2>
       </div>
       <div class="right">
         <ul class="big" style="gap:14px">
-          <li><span class="n">1</span><span>Turn on Artifacts, AI-powered artifacts, and Code Execution in Settings</span></li>
-          <li><span class="n">2</span><span>Say the words "live artifact" in your prompt</span></li>
-          <li><span class="n">3</span><span>Pin it, then hit refresh to update, no rerun</span></li>
+          <li><span class="n">1</span><span>Describe what it should show and where the data comes from</span></li>
+          <li><span class="n">2</span><span>Re-run or schedule the task to get new data</span></li>
+          <li><span class="n">3</span><span>Older live artifacts open but cannot be edited in place</span></li>
         </ul>
       </div>
     </div>
@@ -518,25 +519,25 @@ professional theme. Use our brand colours.</code>
   </section>
 
   <!-- 12 LAB -->
-  <section class="slide lab" data-notes="Attendees work for 45 minutes. Circulate. Two blockers to watch: Artifacts and Code Execution not turned on in settings, and using the word dashboard instead of live artifact. The starter prompt on the right is simple on purpose - they can extend it once the basics work.">
+  <section class="slide lab" data-notes="Attendees work for 45 minutes. Circulate. Two blockers to watch: expecting the artifact to update on its own instead of re-running or scheduling the task, and not finding the Scheduled page in the sidebar. The starter prompt on the right is simple on purpose - they can extend it once the basics work.">
     <div class="split">
       <div class="left">
         <div class="kicker">Your turn - 45 minutes</div>
-        <h2>Pin an artifact, set a schedule.</h2>
+        <h2>Build an artifact, set a schedule.</h2>
         <ul class="big" style="margin-top:20px">
-          <li><span class="n">1</span><span>Build a simple Verdal live artifact - keyword tracker or content calendar</span></li>
-          <li><span class="n">2</span><span>Pin it and click refresh to see it update</span></li>
+          <li><span class="n">1</span><span>Build a simple Verdal artifact - keyword tracker or content calendar</span></li>
+          <li><span class="n">2</span><span>Re-run the task to see it update</span></li>
           <li><span class="n">3</span><span>Create one scheduled task that runs weekly</span></li>
         </ul>
       </div>
       <div class="right">
         <div class="code">
           <div class="lbl">Copy this into Cowork</div>
-          <code>Load verdal-marketing/context/. Build a
-LIVE ARTIFACT that tracks Verdal's top 5
+          <code>Load verdal-marketing/context/. Build an
+artifact that tracks Verdal's top 5
 keyword opportunities this week and flags
 any new content from The Sill or Bloomscape.
-Pin it. Then schedule this same research
+Then schedule this same research
 task to run every Monday at 8am, saving
 a summary to projects/weekly-brief.md.</code>
         </div>
@@ -546,12 +547,12 @@ a summary to projects/weekly-brief.md.</code>
   </section>
 
   <!-- 13 DEBRIEF -->
-  <section class="slide" data-notes="Let a few people answer each question. The goal is to surface what clicked and what did not. The refresh question often leads to the best discussion: people realize they have been re-running prompts manually every week for things Cowork could own. Showcase and vote: ask 2 or 3 volunteers to share their screen, put their output up, and let the room vote for a favorite.">
+  <section class="slide" data-notes="Let a few people answer each question. The goal is to surface what clicked and what did not. The update question often leads to the best discussion: people realize they have been re-running prompts manually every week for things Cowork could own. Showcase and vote: ask 2 or 3 volunteers to share their screen, put their output up, and let the room vote for a favorite.">
     <div class="kicker">Debrief</div>
     <ul class="q">
-      <li>What will you put on a live dashboard for your own brand?</li>
+      <li>What will you put on a dashboard for your own brand?</li>
       <li>What weekly job would save you the most time if it ran itself?</li>
-      <li>What surprised you about the refresh?</li>
+      <li>What surprised you when the dashboard updated?</li>
     </ul>
   </section>
 

@@ -216,7 +216,7 @@
 </header>
 
 <div class="callout">
-<strong>What you need before you start.</strong> Cowork installed and signed in, with your <code>verdal-marketing</code> folder (or your own brand folder) loaded. Everything today happens in the Cowork UI, under <strong>Customize &gt; Claude Skills</strong>. Nobody touches a terminal.
+<strong>What you need before you start.</strong> Cowork installed and signed in, with your <code>verdal-marketing</code> folder (or your own brand folder) loaded. Everything today happens in the Cowork UI, under <strong>Customize &gt; Skills</strong>. Nobody touches a terminal.
 </div>
 
 <div class="callout">
@@ -289,7 +289,7 @@ Workflow:
 </ol>
 
 <h3>Do this first</h3>
-<p>Open Cowork and go to <strong>Customize &gt; Claude Skills</strong>. Add the <strong>skill-creator</strong> skill if it is not already there. This is the one skill you need before you can build any others: describe what you want packaged, and it writes the <code>SKILL.md</code> for you.</p>
+<p>Open Cowork and go to <strong>Customize &gt; Skills</strong>. To make a skill, run the workflow once, then ask Claude to <strong>&quot;Package what we just did into a skill&quot;</strong>. It writes the <code>SKILL.md</code> for you.</p>
 
 <div class="callout">
 <strong>Most people in the room will use option 2.</strong> You already have a workflow you repeat. Today you just package it.
@@ -350,7 +350,7 @@ Workflow:
 <h2>Plugins</h2>
 <p class="lead">A plugin bundles skills, so you can share your whole toolkit in one install.</p>
 
-<p>A plugin is Skills (every workflow you have packaged) plus Connectors (linked tools and data sources) plus Helpers (shared context files and templates). A new teammate installs one package and gets everything, no setup, no retraining.</p>
+<p>A plugin is Skills (every workflow you have packaged) plus Connectors (linked tools and data sources) plus Sub-agents (specialist assistants that take on part of the job). Plugins also work in chat and Claude Code. A new teammate installs one package and gets everything, no setup, no retraining.</p>
 
 <div class="callout">
 <strong>Why this matters.</strong> Skills are for you. Plugins are for the team. Once you have packaged a few skills you use often, bundling them into a plugin is how you hand your whole Verdal toolkit to someone new in one step.
@@ -381,7 +381,7 @@ projects/competitive-brief.md.</code></pre>
   <li>The plugin appears in your list with several skills: brand review, campaign plan, competitive brief.</li>
   <li>The slash command runs the skill and saves a finished file to <code>projects/</code>.</li>
 </ul>
-<div class="callout"><strong>Should you build your own instead?</strong> Build a skill only when a task repeats three or more times, you would train a new hire on it, and the quality has to be consistent. Two yes-es and it is worth it. When you do build one, use skill-creator or extend an official skill, and tell Cowork to make it brand-agnostic.</div>
+<div class="callout"><strong>Should you build your own instead?</strong> Build a skill only when a task repeats three or more times, you would train a new hire on it, and the quality has to be consistent. Two yes-es and it is worth it. When you do build one, run the workflow once and ask Claude to package it, or extend an official skill, and tell Cowork to make it brand-agnostic.</div>
 <p class="muted">Official plugin: github.com/anthropics/knowledge-work-plugins/tree/main/marketing. Install steps: code.claude.com/docs/en/discover-plugins.</p>
 </div>
 
@@ -416,7 +416,7 @@ brand-agnostic so it works for any brand, not just Verdal.</code></pre>
 <p>If you followed along, you have:</p>
 <ul class="checkbox-list">
   <li>Learned what a skill is: a name plus a trigger description <span class="tag green">skill anatomy</span></li>
-  <li>Added the skill-creator skill under Customize &gt; Claude Skills <span class="tag green">setup</span></li>
+  <li>Found where skills live under Customize &gt; Skills <span class="tag green">setup</span></li>
   <li>Packaged a real workflow into a saved skill <span class="tag green">the big win</span></li>
   <li>Kept the skill brand-agnostic, loading context at runtime <span class="tag green">brand-agnostic</span></li>
   <li>Learned what a plugin is and why it matters for a team <span class="tag green">plugins</span></li>
@@ -427,7 +427,7 @@ brand-agnostic so it works for any brand, not just Verdal.</code></pre>
 </div>
 
 <div class="callout">
-<strong>Homework before Session 4.</strong> Think of one workflow you repeat for your own brand, not Verdal. Open Cowork, load your folder, and ask skill-creator to package it as a skill. Save it. Next session, run it with one command and see what comes back.
+<strong>Homework before Session 4.</strong> Think of one workflow you repeat for your own brand, not Verdal. Open Cowork, load your folder, run it once, and ask Claude to package what you just did into a skill. Save it. Next session, run it with one command and see what comes back.
 </div>
 
 <h3>What is next</h3>
@@ -446,7 +446,7 @@ brand-agnostic so it works for any brand, not just Verdal.</code></pre>
 </div>
 
 <div class="callout">
-<strong>Q: What does a plugin bundle together?</strong><br>A: Skills, connectors, and shared helpers into one installable package.
+<strong>Q: What does a plugin bundle together?</strong><br>A: Skills, connectors, and sub-agents into one installable package.
 </div>
 
 <div class="footer">

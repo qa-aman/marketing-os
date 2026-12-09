@@ -4,7 +4,7 @@
 
 Goal for the room: by the end, every attendee has connected at least one external tool (Gmail or Drive) and watched Cowork pull live data into a Verdal file. They leave believing connectors change what is possible with a prompt.
 
-Capabilities covered: Connectors (Google Workspace, Microsoft 365, connector library), Claude in Chrome.
+Capabilities covered: Connectors (Google Workspace, Microsoft 365, connector library), per-tool permission levels, browser use (built-in browser, Claude in Chrome optional).
 
 ---
 
@@ -14,7 +14,7 @@ Capabilities covered: Connectors (Google Workspace, Microsoft 365, connector lib
 |---|---|---|
 | Recap and promise | 0:00 - 0:05 | 1-2 |
 | Teach: what connectors do, Google and Microsoft | 0:05 - 0:30 | 3-6 |
-| Teach: other connectors and Claude in Chrome | 0:30 - 0:40 | 7-9 |
+| Teach: other connectors and browser use | 0:30 - 0:40 | 7-9 |
 | Demo: pull a live email into a Verdal deliverable | 0:40 - 0:55 | 10 |
 | Break | 0:55 - 1:00 | - |
 | Lab: connect one tool and pull one thing | 1:00 - 1:45 | 11 |
@@ -39,11 +39,11 @@ Keep this plain and short. Cover, in order:
 
 Verdal example to anchor point 2: "Imagine you get a monthly competitor newsletter on Gmail. You could ask Cowork to find that thread, pull the key product launches, and add a competitor update section to your Verdal content plan - without you opening the inbox yourself."
 
-## 0:30 - 0:40  Teach - other connectors and Claude in Chrome
+## 0:30 - 0:40  Teach - other connectors and browser use
 
 4. **Connector library.** Beyond Google and Microsoft there is a library of additional connectors in Customize > Connectors. Categories include web scraping (pull competitor posts and pricing pages), analytics (pull live traffic and campaign numbers), and deck builders (push finished slides directly into a presentation tool). The library grows, so show attendees where to browse it.
-5. **Claude in Chrome.** Different from connectors: this gives Cowork a browser. It can click, read, and capture what it finds on a live website. Use it for research that requires visiting a real page - checking how a brand appears in search results, reading a competitor's live product page, or grabbing current pricing that is not stored anywhere as a document.
-6. **Safety note.** Spend 60 seconds on this. The rule: grant the minimum access a tool asks for, and choose read-only where the option appears. Cowork asks before it does anything outside your folder. You can revoke any connector at any time in Customize > Connectors. For marketing work, read-only access to Gmail and Drive is almost always enough.
+5. **Browser use.** Different from connectors: this gives Cowork a browser. On desktop Claude uses a built-in browser by default; Claude in Chrome is optional, and you choose it in Settings > Cowork. It can click, read, and capture what it finds on a live website. Use it for research that requires visiting a real page - checking how a brand appears in search results, reading a competitor's live product page, or grabbing current pricing that is not stored anywhere as a document.
+6. **Safety note.** Spend 60 seconds on this. The rule: grant the minimum access a tool asks for, and choose read-only where the option appears. Cowork asks before it does anything outside your folder. You can revoke any connector at any time in Customize > Connectors. For marketing work, read-only access to Gmail and Drive is almost always enough. Each connector tool also has a permission level: Always allow, Needs approval, Always ask, or Blocked. Allow the read-only tools, and keep anything that writes or sends on Needs approval, Always ask, or Blocked.
 
 ## 0:40 - 0:55  Demo - pull a live email into a Verdal deliverable
 
@@ -74,19 +74,19 @@ The lab steps:
 1. Go to Customize > Connectors. Connect Gmail or Drive (whichever they prefer). Grant read access.
 2. Paste the starter prompt from slide 11: ask Cowork to find the most recent Verdal document in Drive, pull the main points, and save a one-page summary to projects/verdal-drive-summary.md using the brand voice in context/.
 3. Watch the task loop. Open the file in projects/ when it is done.
-4. Stretch task for fast finishers: repeat with the other connector (Gmail if they did Drive first, or vice versa), or try Claude in Chrome to search for a competitor.
+4. Stretch task for fast finishers: repeat with the other connector (Gmail if they did Drive first, or vice versa), or try browser use to search for a competitor.
 
 Pick one, so everyone's output is different:
 (a) pull the latest doc from Google Drive and summarize it
 (b) find a thread in Gmail and pull the key points into a file
-(c) use Claude in Chrome to check how a competitor shows up in search
+(c) use browser use to check how a competitor shows up in search
 
 Login note: if some attendees are on a common ID, they watch the volunteer drive and do the real task as homework. Confirm this before the session.
 
 Circulate. Common blockers:
 - The connector sign-in flow gets interrupted by a browser popup. Fix: walk them through the OAuth flow until it completes.
 - They look for results in the chat panel instead of in projects/. Fix: show them the file tree in the left sidebar.
-- Drive or Gmail returns nothing because the demo account has no matching documents. Fix: they can pivot to connecting OneDrive or Outlook if they have a Microsoft account, or use Claude in Chrome to browse a public site instead.
+- Drive or Gmail returns nothing because the demo account has no matching documents. Fix: they can pivot to connecting OneDrive or Outlook if they have a Microsoft account, or use browser use to browse a public site instead.
 
 Allow extra time for the connector sign-in step. The first OAuth flow takes 2-3 minutes and can stall if the browser blocks popups.
 
@@ -98,7 +98,7 @@ Ask three questions: Which tool did you connect? What did Cowork pull in? What w
 
 ## 1:55 - 2:00  Preview and homework
 
-Preview Session 5: "Next time we go bigger - live dashboards and scheduled jobs. Cowork runs tasks without you sitting at the keyboard."
+Preview Session 5: "Next time we go bigger - dashboards and scheduled jobs. Cowork runs tasks without you sitting at the keyboard." Note for you: scheduled tasks run remotely, even with the laptop asleep, unless a local folder is selected with "Require this computer". Then they run only while the computer is awake and Claude Desktop is open.
 
 Homework (5 minutes): connect one tool for their own brand and ask Cowork to pull one real piece of content into their projects folder using their own brand voice rules. They should arrive at Session 5 with at least one connector already working.
 
@@ -109,8 +109,9 @@ Cowork MVP: give a quick shout-out to the best output of the session, or to anyo
 ## Knowledge check (send 1-2 days after the session)
 
 - Q: What does a connector let Cowork do? A: Reach into an external tool like Gmail or Drive and use what it finds there, live, without you copy-pasting.
-- Q: What is Claude in Chrome for? A: Giving Cowork a browser so it can visit and read a live website, like a competitor's product page.
+- Q: What is browser use for? A: Giving Cowork a browser so it can visit and read a live website, like a competitor's product page. On desktop it is a built-in browser by default; Claude in Chrome is optional.
 - Q: What access should you grant a connector? A: The minimum it asks for, and read-only where that option is available.
+- Q: What permission levels can a connector tool have? A: Always allow, Needs approval, Always ask, or Blocked.
 
 Send these by message or a quick form 1-2 days after the session. Retrieval a day or two later is what makes it stick.
 

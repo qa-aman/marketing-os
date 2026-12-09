@@ -32,7 +32,7 @@ Set the one rule: watch the demo first, then you do it. Nobody types until the l
 
 Keep this plain and short. Cover, in order:
 
-1. **Chat vs Cowork.** Chat runs in the cloud and hands you text you copy out. Cowork is a local desktop agent: you give it a folder, it reads your files, does multi-step work, and saves finished output back into the folder. For most marketing work, Cowork is where the real work happens.
+1. **Chat vs Cowork.** Plain chat answers with text you copy out. Cowork does multi-step work on your files and tools: you give it a folder, it reads your files, does the work, and saves finished output back into the folder. Since 16-09-2026 Chat and Cowork are one Claude: Cowork capabilities work in any conversation, and you pick Cowork or Chat in the message box. Cowork runs tasks in an isolated cloud environment; the desktop app adds local file access, browser use and computer use. It is available on Pro, Max, Ultra, Team and Enterprise plans, on the desktop app (macOS, Windows, Linux beta), and also on web and mobile, but local folders need desktop. For most marketing work, Cowork is where the real work happens.
 2. **The task loop.** When you give Cowork a task, it makes a plan, works through it step by step, and shows a to-do list as it goes. You can watch and steer. It is not one big black box.
 3. **Setup and permissions.** Cowork only touches the folder you point it at, and asks permission the first time. You are always in control of what it can see.
 4. **Files are the point.** Cowork reads and writes real files: docs, decks, sheets, images. The output lands in your folder, not in a chat window.
@@ -95,7 +95,7 @@ Cowork MVP: give a quick shout-out to the best output of the session, or to anyo
 
 ## Knowledge check (send 1-2 days after the session)
 
-- Q: What does Cowork do differently from Chat? A: It works locally on your files in a folder and saves finished output there, not just text in a chat window.
+- Q: What does Cowork do differently from Chat? A: It does multi-step work on your files in a folder and saves finished output there, not just text in a chat window.
 - Q: Where does Cowork save the files it makes? A: In the folder you loaded, under projects/.
 - Q: What does the task loop show you while Cowork works? A: A step by step to-do list you can watch and steer, not one big black box.
 

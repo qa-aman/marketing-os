@@ -39,10 +39,10 @@ Palette: botanical green `#2F6B4F`, cream `#F7F4EC`, terracotta `#C56B47`, ink `
 
 ## Slide 5 - Chat vs Cowork
 **On screen (two columns):**
-- Claude Chat: runs in the cloud, hands you text, you copy, paste, and save it yourself.
-- Claude Cowork: a local desktop agent, reads your folder, does the work, saves the finished file back.
+- Plain chat: answers with text, and you copy, paste, and save it yourself.
+- Claude Cowork: does multi-step work on your files and tools, and saves the finished file back to your folder.
 
-**Notes:** The key difference: Chat gives you words, Cowork gives you finished files in your own folder. For most marketing work, Cowork is where the work actually happens.
+**Notes:** The key difference: plain chat gives you words, Cowork does multi-step work on your files and tools and gives you finished files in your own folder. Since 16-09-2026 Chat and Cowork are one Claude: you pick Cowork or Chat in the message box. For most marketing work, Cowork is where the work actually happens.
 
 ## Slide 6 - The one-line idea
 **On screen (big quote):**

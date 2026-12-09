@@ -12,15 +12,16 @@ Cowork is only as good as the folder you give it. Five minutes of structure now 
 
 ## What you need
 
-- A Claude account with Cowork (the desktop app, not just the browser)
-- A laptop (Mac or Windows)
+- A paid Claude plan (Pro, Max, Ultra, Team or Enterprise), since Cowork needs one
+- The Claude desktop app on Mac, Windows, or Linux (beta). Cowork also runs on web and mobile, but local folders, browser use and computer use need the desktop app
+- A laptop
 - 15 minutes
 
 ## Step by step
 
 ### 1. Install Claude Desktop with Cowork
 
-Download Claude Desktop from your account, sign in, and confirm Cowork is available in the left sidebar. Cowork is the mode that works with local folders, as opposed to Chat, which lives in the cloud.
+Download Claude Desktop from your account and sign in. Chat and Cowork are now one Claude experience (announced 16-09-2026), so you pick Cowork or Chat in the one message box. Cowork is the mode that works with local folders, as opposed to Chat, which lives in the cloud.
 
 ### 2. Create your marketing folder
 
@@ -39,7 +40,7 @@ You can add more later. This is enough to start.
 
 ### 3. Set your global instructions
 
-In Claude Desktop, go to **Settings > Cowork > Global Instructions**. These rules apply to every Cowork session. Keep them short. Too much detail here just boxes Claude in.
+In Claude Desktop, go to **Settings > Cowork** and click **Edit** next to Global instructions (in the new experience it also shows under **Settings > Your Claude**). These rules apply to every Cowork session. Keep them short. Too much detail here just boxes Claude in.
 
 Paste this:
 
@@ -52,7 +53,7 @@ One or two lines is plenty.
 
 ## What good looks like
 
-- Cowork appears in your sidebar and you can open it
+- You can pick Cowork in the message box and start a task
 - Your `verdal-marketing` folder has `context/`, `templates/`, and `projects/` inside
 - Global instructions are saved and one or two lines long
 
@@ -64,7 +65,7 @@ Create the same three-folder structure for your own brand, in addition to the Ve
 
 - **Writing a novel in global instructions.** Long rules make Claude rigid. Keep it to a couple of lines.
 - **One giant folder with no subfolders.** The `context / templates / projects` split is what makes everything later work.
-- **Using Chat instead of Cowork.** Chat cannot read or save to your folders. Make sure you are in Cowork.
+- **Using Chat instead of Cowork.** Chat cannot read or save to your folders. Make sure Cowork is picked in the message box.
 
 ## What you just learned
 

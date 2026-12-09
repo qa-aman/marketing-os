@@ -190,7 +190,7 @@
             <div class="in2 f">brand-context.md</div>
             <div class="in2 f">brand-voice.md</div>
             <div class="in dir">&#128193; templates/</div>
-            <div class="in2 f">weekly-content-brief.skill</div>
+            <div class="in2 f">weekly-content-brief/</div>
             <div class="in dir">&#128193; projects/ <span style="color:var(--muted)">&larr; output lands here</span></div>
           </div>
         </div>
@@ -221,7 +221,7 @@
   </section>
 
   <!-- 5 PERMISSION MODES -->
-  <section class="slide" data-notes="Point to Settings > Permissions in the app. The default is ask every time - the safest starting point. You can loosen it once you trust a workflow. Recommend staying cautious until they have run a skill at least three times on Verdal.">
+  <section class="slide" data-notes="Point to the permission mode in the chat box. Manual asks before acting and is the safest starting point. Auto lets an automated check block unsafe actions. Skip acts without asking. Recommend staying on Manual until they have run a skill at least three times on Verdal. Whatever the mode, Cowork still asks before permanently deleting files.">
     <div class="split">
       <div class="left">
         <div class="kicker">Permission modes</div>
@@ -232,10 +232,10 @@
         <div class="panel">
           <div class="cap">Permission options</div>
           <ul class="big" style="gap:12px">
-            <li><span class="n" style="background:var(--terra)">1</span><span>Ask every time - safest, recommended to start</span></li>
-            <li><span class="n">2</span><span>Allow within this folder - unlocks for trusted workflows</span></li>
+            <li><span class="n" style="background:var(--terra)">1</span><span>Manual - asks before acting, recommended to start</span></li>
+            <li><span class="n">2</span><span>Auto - an automated check blocks unsafe actions. Skip acts without asking</span></li>
           </ul>
-          <div style="margin-top:18px;font:600 13px/1.4 var(--sans);color:var(--muted)">Settings &rsaquo; Permissions. Start on option 1 and move to 2 only when you are confident in the skill.</div>
+          <div style="margin-top:18px;font:600 13px/1.4 var(--sans);color:var(--muted)">Chosen from the chat box. Start on Manual and move to Auto only when you are confident in the skill. Cowork still asks before permanently deleting files.</div>
         </div>
       </div>
     </div>
@@ -282,21 +282,21 @@
   </section>
 
   <!-- 8 SHARING WITH THE TEAM -->
-  <section class="slide" data-notes="The packaged skill is a single file. A teammate installs it in one step from the Skills panel - nothing to configure, nothing to paste. The Skill Creator in the app handles packaging. Walk through this briefly, then show it live in the demo.">
+  <section class="slide" data-notes="A skill is a folder, and a ZIP of that folder is a single file. A teammate uploads it via Customize > Skills > "+" > Create skill > Upload a skill - nothing to configure, nothing to paste. On Team and Enterprise plans you can share inside your organization instead: the three-dot menu next to the skill, then Share, after an owner enables sharing in Organization settings > Plugins & skills. Walk through this briefly, then show it live in the demo.">
     <div class="split">
       <div class="left">
         <div class="kicker">Sharing with the team</div>
         <h2>Package your skill. A colleague installs it in one step.</h2>
-        <div class="sub">Use the Skill Creator to package. Hand the file to a teammate. They get the same output you get, every time.</div>
+        <div class="sub">Zip the skill folder and hand it to a teammate, or share it inside your organization. They get the same output you get, every time.</div>
       </div>
       <div class="right">
         <div class="panel">
           <div class="cap">Share</div>
           <div class="tree" style="font-size:14px;line-height:2.2">
             <div class="dir">Your skill</div>
-            <div style="color:var(--terra);padding-left:4px">&#8595; package via Skill Creator</div>
-            <div class="f">&#128196; weekly-content-brief.skill</div>
-            <div style="color:var(--terra);padding-left:4px">&#8595; teammate installs</div>
+            <div style="color:var(--terra);padding-left:4px">&#8595; zip the skill folder</div>
+            <div class="f">&#128196; weekly-content-brief.zip</div>
+            <div style="color:var(--terra);padding-left:4px">&#8595; teammate uploads it</div>
             <div class="hl" style="display:inline-block">Same output, same brand</div>
           </div>
         </div>
@@ -365,7 +365,7 @@ file in context/ it came from.</code>
             <div class="done"><span class="box">&#10003;</span> Set standing context and projects</div>
             <div class="done"><span class="box">&#10003;</span> Build and run a skill</div>
             <div class="done"><span class="box">&#10003;</span> Connect your tools</div>
-            <div class="done"><span class="box">&#10003;</span> Build a live artifact and schedule a job</div>
+            <div class="done"><span class="box">&#10003;</span> Build an artifact and schedule a job</div>
             <div class="done"><span class="box">&#10003;</span> Share safely with the team</div>
           </div>
         </div>
@@ -374,7 +374,7 @@ file in context/ it came from.</code>
   </section>
 
   <!-- 12 LIVE DEMO -->
-  <section class="slide" data-notes="Lead with this: the catch the made-up stat demo, ask Cowork to cite its source and watch it flag a claim. Switch to Cowork. Run the weekly-content-brief skill on Verdal, narrate what comes back, confirm it looks right, then use the Skill Creator to package it. Key line: one command and now a teammate can run this exact workflow without any setup.">
+  <section class="slide" data-notes="Lead with this: the catch the made-up stat demo, ask Cowork to cite its source and watch it flag a claim. Switch to Cowork. Run the weekly-content-brief skill on Verdal, narrate what comes back, confirm it looks right, then zip the skill folder to package it. Key line: one command and now a teammate can run this exact workflow without any setup.">
     <div class="split">
       <div class="left">
         <div class="kicker">Live demo - watch this</div>
@@ -395,7 +395,7 @@ with the team.</code>
             <div class="dir">&#128193; projects/</div>
             <div class="in f">&#128196; weekly-content-brief.md <span class="hl">test output</span></div>
             <div class="dir" style="margin-top:10px">&#128193; templates/</div>
-            <div class="in f">&#128196; weekly-content-brief.skill <span class="hl">ready to share</span></div>
+            <div class="in f">&#128196; weekly-content-brief.zip <span class="hl">ready to share</span></div>
           </div>
           <div style="margin-top:14px;font:600 13px/1.4 var(--sans);color:var(--muted)">On-brand output confirmed. Packaged skill ready to hand to the team.</div>
         </div>
@@ -456,7 +456,7 @@ with the team.</code>
             <div>Cowork on your folders</div>
             <div>Skills and the official plugin</div>
             <div>Connectors: Drive, Notion, Apify, Gamma</div>
-            <div>Live artifacts and scheduled tasks</div>
+            <div>Artifacts and scheduled tasks</div>
           </div>
         </div>
       </div>
@@ -518,7 +518,7 @@ Save the result to projects/[filename].</code>
   </section>
 
   <!-- 15 WHERE NEXT -->
-  <section class="slide" data-notes="The official Anthropic Cowork course has video lessons, exercises, and a shareable certificate. It takes about three hours and is self-paced. This is the right next step for anyone who wants to go deeper or needs the credential. Before you close: name your internal support out loud, a chat channel and a weekly office-hours slot, so people have somewhere to turn when their real-brand setup breaks in week two.">
+  <section class="slide" data-notes="The official Anthropic Cowork course has video lessons, exercises, and a shareable certificate. It takes about 2 to 3 hours and is self-paced. This is the right next step for anyone who wants to go deeper or needs the credential. Before you close: name your internal support out loud, a chat channel and a weekly office-hours slot, so people have somewhere to turn when their real-brand setup breaks in week two.">
     <div class="split">
       <div class="left">
         <div class="kicker">Where next</div>

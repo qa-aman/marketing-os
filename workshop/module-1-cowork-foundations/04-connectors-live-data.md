@@ -24,7 +24,7 @@ Step-by-step connection instructions and tips are in [connectors-setup.md](../co
 
 1. **Open the connector settings.** In Claude Cowork, go to Customize > Connectors. You will see a list of built-in connectors, including Google Drive, Gmail, Google Calendar, and a few others depending on your plan.
 
-2. **Connect a built-in tool.** Click the connector you want, for example Gmail, and follow the authentication prompt. You will sign in with your Google account and grant the access it asks for. Read the permissions carefully: only grant what the connector actually needs.
+2. **Connect a built-in tool.** Click the connector you want, for example Gmail, and follow the authentication prompt. You will sign in with your Google account and grant the access it asks for. Read the permissions carefully: only grant what the connector actually needs. Per-tool permissions live in each connector's Permissions tab, where every tool can be set to Always allow, Needs approval, Always ask, or Blocked.
 
 3. **Install a third-party connector.** For tools not on the built-in list, such as a web-scraping service (for example, Apify), scroll to the bottom of the Connectors panel and look for an option to add a custom connector. You will need an API token from the third-party service. Paste it in and save. Claude will confirm the connection is live.
 
@@ -106,4 +106,4 @@ Tell me which email you used (subject line, sender, date) so I can confirm it is
 
 Connectors let Claude reach beyond your local files and pull live data from the tools you already use, so analysis that used to take hours of manual work becomes a single prompt.
 
-Next: [Lesson 5 - Live artifacts](05-live-artifacts.md), where that live data becomes an interactive dashboard that refreshes itself.
+Next: [Lesson 5 - Artifacts](05-live-artifacts.md), where that live data becomes an interactive dashboard you can regenerate on demand.
