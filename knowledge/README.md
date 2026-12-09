@@ -30,7 +30,7 @@ knowledge/
 
 ## How skills use this
 
-Each skill declares its `reads:` in frontmatter. Example: `content-writer` reads `brand/voice.md`, `icp/personas.md`, `markets/positioning.md`, and `content-library/`. If any required file is missing, the skill stops and points you to `/onboard --<section>`.
+Each skill declares its `metadata.reads` in frontmatter. Example: `content-writer` reads `brand/voice.md`, `icp/personas.md`, `markets/positioning.md`, and `content-library/`. If any required file is missing, the skill stops and points you to `/onboard --<section>`.
 
 ## When to update
 

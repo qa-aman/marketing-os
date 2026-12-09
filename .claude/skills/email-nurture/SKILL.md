@@ -1,13 +1,14 @@
 ---
 name: email-nurture
 description: Write multi-email nurture sequences for lead-gen, onboarding, re-engagement, sales, and lifecycle marketing using the Hook Model (Nir Eyal) to architect the sequence arc and PAS (Problem-Agitate-Solution) to structure each email body. Use when the user asks for an email sequence, drip campaign, nurture flow, onboarding emails, re-engagement campaign, "write 5 emails for X", welcome series, or any multi-step email program. Reads brand voice and ICP from knowledge/.
-reads:
-  - knowledge/brand/voice.md
-  - knowledge/icp/personas.md
-  - knowledge/services/
-  - knowledge/markets/positioning.md
-writes:
-  - output/email-nurture/
+metadata:
+  reads:
+    - knowledge/brand/voice.md
+    - knowledge/icp/personas.md
+    - knowledge/services/
+    - knowledge/markets/positioning.md
+  writes:
+    - output/email-nurture/
 ---
 
 # email-nurture

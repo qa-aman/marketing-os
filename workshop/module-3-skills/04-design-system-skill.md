@@ -104,8 +104,9 @@ Open `verdal-marketing/skills/design-system/SKILL.md` and add a version field ne
 ```
 ---
 name: design-system
-version: 1.0.0
-last-updated: 30-06-2026
+metadata:
+  version: 1.0.0
+  last-updated: 30-06-2026
 ---
 ```
 
@@ -141,7 +142,7 @@ Add a frontmatter block to the skill with: name, version 1.0.0, last-updated 30-
 After running the prompt you should have:
 
 - `verdal-marketing/skills/carousel/SKILL.md` created and readable
-- The frontmatter `reads:` field listing both design-system files
+- The frontmatter `metadata.reads` field listing both design-system files
 - A clear rule inside the skill body that loads design-system context before generating any output
 - A note about the image generation connector with a conditional fallback (color block) if no tool is connected
 
@@ -175,7 +176,7 @@ If Claude Design exports tokens with names you find confusing (e.g., `color-prim
 
 **Embedding color hex codes directly in the carousel skill.** This defeats the purpose. The carousel skill should only reference token names from `design-tokens.json`. If you ever update the green, you update it in one place and every skill inherits the change.
 
-**Forgetting the `reads:` frontmatter field.** Other skills and the campaign manager agent use that field to know which files to pre-load. Without it, the skill runs blind and may skip loading the design context.
+**Forgetting the `metadata.reads` frontmatter field.** Other skills and the campaign manager agent use that field to know which files to pre-load. Without it, the skill runs blind and may skip loading the design context.
 
 **Treating the image generation step as required.** The cover image from a connected tool is an enhancement. The carousel skill must still work without it. Always write a fallback so the skill produces usable output even when no image connector is active.
 

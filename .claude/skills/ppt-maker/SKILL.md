@@ -1,14 +1,15 @@
 ---
 name: ppt-maker
 description: Build branded PowerPoint decks (.pptx) for pitches, internal updates, sales decks, customer QBRs, board updates, conference talks using the Pyramid Principle and SCQA framework (Barbara Minto, The Minto Pyramid Principle). Every deck starts with the answer - conclusion on slide 2, evidence after. Slide titles are conclusions, not topics. Use when the user asks for a deck, presentation, slides, pitch deck, sales deck, board deck, QBR, "make slides for X", or "build a presentation". Uses templates/ for brand assets. Generates structured slide content with speaker notes.
-reads:
-  - knowledge/brand/voice.md
-  - knowledge/brand/visual.md
-  - knowledge/markets/positioning.md
-  - knowledge/services/
-  - templates/
-writes:
-  - output/ppt/
+metadata:
+  reads:
+    - knowledge/brand/voice.md
+    - knowledge/brand/visual.md
+    - knowledge/markets/positioning.md
+    - knowledge/services/
+    - templates/
+  writes:
+    - output/ppt/
 ---
 
 # ppt-maker

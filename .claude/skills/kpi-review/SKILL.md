@@ -1,13 +1,14 @@
 ---
 name: kpi-review
 description: Review marketing KPIs and produce an executive summary with insights, anomalies, and recommended actions using the Storytelling with Data framework (Cole Nussbaumer Knaflic). Every review starts with a Big Idea - one sentence capturing the insight, its implication, and why it matters. Use when the user asks for a KPI review, monthly metrics review, marketing dashboard review, "review last month's numbers", quarterly review, performance review, or wants to analyze marketing data. Reads kpis.md and any uploaded data files.
-reads:
-  - knowledge/kpis.md
-  - knowledge/learnings.md
-  - knowledge/icp/personas.md
-writes:
-  - output/kpi-review/
-  - knowledge/kpis.md (appends snapshot)
+metadata:
+  reads:
+    - knowledge/kpis.md
+    - knowledge/learnings.md
+    - knowledge/icp/personas.md
+  writes:
+    - output/kpi-review/
+    - knowledge/kpis.md (appends snapshot)
 ---
 
 # kpi-review

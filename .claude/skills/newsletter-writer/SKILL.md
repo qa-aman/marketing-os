@@ -1,14 +1,15 @@
 ---
 name: newsletter-writer
 description: Write recurring newsletter issues with a consistent format and POV using the Curiosity Gap (George Loewenstein) and David Perell's Online Writing framework. Different from one-off emails (use /content-writer or /email-nurture). Use when the user asks for a newsletter, weekly/monthly newsletter, "write this week's issue", recurring email, Substack issue, internal newsletter, or any periodic publication with subscribers. Reads brand voice and content library from knowledge/.
-reads:
-  - knowledge/brand/voice.md
-  - knowledge/icp/personas.md
-  - knowledge/markets/positioning.md
-  - knowledge/content-library/
-  - knowledge/learnings.md
-writes:
-  - output/newsletter/
+metadata:
+  reads:
+    - knowledge/brand/voice.md
+    - knowledge/icp/personas.md
+    - knowledge/markets/positioning.md
+    - knowledge/content-library/
+    - knowledge/learnings.md
+  writes:
+    - output/newsletter/
 ---
 
 # newsletter-writer

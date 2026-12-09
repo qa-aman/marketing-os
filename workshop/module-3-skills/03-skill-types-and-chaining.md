@@ -122,9 +122,10 @@ Inside `verdal-marketing/skills/verdal-brand-voice/`, create `SKILL.md`:
 ```
 ---
 name: verdal-brand-voice
-version: 1.0
-type: brand
-reads: context/brand.md
+metadata:
+  version: 1.0
+  type: brand
+  reads: context/brand.md
 ---
 
 # Verdal brand voice skill
@@ -152,10 +153,11 @@ Inside `verdal-marketing/skills/campaign-planner/`, create `SKILL.md`:
 ```
 ---
 name: campaign-planner
-version: 1.0
-type: function
-reads: context/brand.md, context/icp.md, context/strategy.md
-calls: verdal-brand-voice
+metadata:
+  version: 1.0
+  type: function
+  reads: context/brand.md, context/icp.md, context/strategy.md
+  calls: verdal-brand-voice
 ---
 
 # Campaign planner skill
@@ -220,7 +222,7 @@ The output file in `projects/` has:
 - Dates in DD-MM-YYYY format
 - A clear filename like `spring-repotting-brief-30-06-2026.md`
 
-If Claude wrote generic plant brand copy, it did not call the brand voice skill. Check that `CLAUDE.md` has the routing instruction and the skill file has the `calls:` line in frontmatter.
+If Claude wrote generic plant brand copy, it did not call the brand voice skill. Check that `CLAUDE.md` has the routing instruction and the skill file has `calls:` under `metadata` in its frontmatter.
 
 ---
 
@@ -235,11 +237,11 @@ If Claude wrote generic plant brand copy, it did not call the brand voice skill.
 
 ## Common mistakes
 
-**Skills with no `reads:` frontmatter.** The skill runs but invents context. Every skill that touches brand or audience must read from `context/`.
+**Skills with no `metadata.reads` frontmatter.** The skill runs but invents context. Every skill that touches brand or audience must read from `context/`.
 
 **CLAUDE.md that is too long.** If `CLAUDE.md` runs past a single screen, Claude starts treating it as low-priority background text. Keep it under 30 lines. Details belong in individual skill files.
 
-**Forgetting the `calls:` instruction inside the function skill.** Adding `calls: verdal-brand-voice` in the frontmatter is helpful documentation, but the actual trigger is the plain English instruction in the skill body: "Call the verdal-brand-voice skill." Both matter.
+**Forgetting the `calls:` instruction inside the function skill.** Adding `calls: verdal-brand-voice` under `metadata` in the frontmatter is helpful documentation, but the actual trigger is the plain English instruction in the skill body: "Call the verdal-brand-voice skill." Both matter.
 
 **Updating the brand voice but not testing downstream skills.** When you change `verdal-brand-voice`, run the campaign planner once to confirm the new rules carry through. A five-minute test catches drift before it gets into live copy.
 

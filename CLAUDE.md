@@ -25,7 +25,7 @@ When a skill runs, load only what it needs:
 
 ## Adding a new skill
 
-Copy `.claude/skills/_template/` to `.claude/skills/<skill-name>/`. Edit `SKILL.md`. Declare which `knowledge/` files it reads in the frontmatter `reads:` field. Never embed brand context in the skill body.
+Copy `.claude/skills/_template/` to `.claude/skills/<skill-name>/`. Edit `SKILL.md`. Declare which `knowledge/` files it reads in the frontmatter under `metadata.reads`. Never embed brand context in the skill body.
 
 ## Output naming
 

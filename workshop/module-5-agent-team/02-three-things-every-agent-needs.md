@@ -57,7 +57,7 @@ Knowledge to load: verdal-marketing/context/brand.md, verdal-marketing/context/i
 
 Voice: warm, expert, plain. No jargon, no hype.
 
-Model: claude-sonnet-4-5
+Model: sonnet
 ```
 
 When prompted for skills, attach the `content-writer` skill from this project's `.claude/skills/` library. This gives the agent the right brief format and output structure.
@@ -83,7 +83,7 @@ Does not do keyword research or write long-form copy. Focuses on short-form soci
 
 Knowledge to load: verdal-marketing/context/brand.md, verdal-marketing/context/icp.md, verdal-marketing/templates/social-post.md
 
-Model: claude-haiku-4-5
+Model: haiku
 ```
 
 When prompted for skills, attach `linkedin-post` and `social-calendar` from `.claude/skills/`.

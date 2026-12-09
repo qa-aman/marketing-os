@@ -1,13 +1,14 @@
 ---
 name: content-writer
 description: Write marketing content in the user's brand voice using PAS (Problem-Agitate-Solution) and AIDA (Attention-Interest-Desire-Action) copywriting frameworks. Use when the user asks to write a LinkedIn post, blog article, email, ad copy, landing page section, social post, newsletter, or any short-to-medium form marketing content. Reads brand voice and ICP from knowledge/ so the output sounds like the company, not like generic AI.
-reads:
-  - knowledge/brand/voice.md
-  - knowledge/icp/personas.md
-  - knowledge/markets/positioning.md
-  - knowledge/content-library/
-writes:
-  - output/content-writer/
+metadata:
+  reads:
+    - knowledge/brand/voice.md
+    - knowledge/icp/personas.md
+    - knowledge/markets/positioning.md
+    - knowledge/content-library/
+  writes:
+    - output/content-writer/
 ---
 
 # content-writer

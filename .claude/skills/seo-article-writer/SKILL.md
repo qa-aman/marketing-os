@@ -1,14 +1,15 @@
 ---
 name: seo-article-writer
 description: Write SEO-optimized long-form articles targeting specific keywords using the They Ask You Answer Big 5 framework (Marcus Sheridan). Articles are categorized by Big 5 type (Cost, Problems, Versus, Best/Reviews, How-To) and structured accordingly. The "answer first" rule applies to every article. Use when the user asks for an SEO article, blog post for ranking, "rank for keyword X", organic content, search-optimized post, pillar page, or content for organic traffic. Includes keyword targeting, search intent matching, internal linking suggestions, and meta tags.
-reads:
-  - knowledge/brand/voice.md
-  - knowledge/icp/personas.md
-  - knowledge/services/
-  - knowledge/markets/positioning.md
-  - knowledge/content-library/
-writes:
-  - output/seo-article/
+metadata:
+  reads:
+    - knowledge/brand/voice.md
+    - knowledge/icp/personas.md
+    - knowledge/services/
+    - knowledge/markets/positioning.md
+    - knowledge/content-library/
+  writes:
+    - output/seo-article/
 ---
 
 # seo-article-writer

@@ -56,7 +56,7 @@ Name the skill: monthly-newsletter
 
 Claude will read both source files, extract the structural logic from the SOP, and infer tone patterns from the example. It writes the skill file to `.claude/skills/monthly-newsletter/SKILL.md` and any reference files it needs alongside it.
 
-After it finishes, open the skill file and read through the `reads:` frontmatter. Confirm it lists `brand-voice.md` and both source files. If something is missing, tell Claude to add it.
+After it finishes, open the skill file and read through the `metadata.reads` frontmatter. Confirm it lists `brand-voice.md` and both source files. If something is missing, tell Claude to add it.
 
 ### 4. Test the skill in isolation
 

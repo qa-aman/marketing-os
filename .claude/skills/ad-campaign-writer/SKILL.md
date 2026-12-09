@@ -1,13 +1,14 @@
 ---
 name: ad-campaign-writer
 description: Write paid ad copy for LinkedIn, Google, Meta, and YouTube. Produces multiple variants per platform, each targeting a different Eugene Schwartz awareness level and Cialdini persuasion principle. Use when the user asks for ad copy, ad variants, "write LinkedIn ads", Google ads, Meta ads, paid social copy, ad headlines, or wants creative for a paid campaign. Reads brand voice, ICP, and positioning from knowledge/.
-reads:
-  - knowledge/brand/voice.md
-  - knowledge/icp/personas.md
-  - knowledge/markets/positioning.md
-  - knowledge/services/
-writes:
-  - output/ad-campaign/
+metadata:
+  reads:
+    - knowledge/brand/voice.md
+    - knowledge/icp/personas.md
+    - knowledge/markets/positioning.md
+    - knowledge/services/
+  writes:
+    - output/ad-campaign/
 ---
 
 # ad-campaign-writer

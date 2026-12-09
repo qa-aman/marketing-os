@@ -1,14 +1,15 @@
 ---
 name: thought-leadership-writer
 description: Write long-form thought leadership articles, opinion pieces, industry POV essays, and CEO/founder bylines using the Made to Stick SUCCESs framework (Chip and Dan Heath). Use when the user asks for a long-form article, executive byline, opinion piece, industry POV, manifesto, "explain our point of view on X", or wants to publish an authority-building piece (1200-2500 words). Reads brand voice and positioning from knowledge/.
-reads:
-  - knowledge/brand/voice.md
-  - knowledge/markets/positioning.md
-  - knowledge/markets/competitors.md
-  - knowledge/icp/personas.md
-  - knowledge/content-library/
-writes:
-  - output/thought-leadership/
+metadata:
+  reads:
+    - knowledge/brand/voice.md
+    - knowledge/markets/positioning.md
+    - knowledge/markets/competitors.md
+    - knowledge/icp/personas.md
+    - knowledge/content-library/
+  writes:
+    - output/thought-leadership/
 ---
 
 # thought-leadership-writer

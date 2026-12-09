@@ -1,14 +1,15 @@
 ---
 name: competitor-analyst
 description: Analyze competitors using Blue Ocean Strategy's ERRC Grid and Strategy Canvas (W. Chan Kim and Renee Mauborgne) to identify uncontested market space, not just who is better on the same axes. Produces an ERRC Grid, Strategy Canvas, positioning matrix, messaging comparison, and differentiation map. Use when the user asks for competitive analysis, competitor research, "how do we compare to X", positioning vs competitors, market landscape, "analyze our competition", "where is the blue ocean", or wants to update competitor docs. Writes to knowledge/markets/competitors.md.
-reads:
-  - knowledge/markets/competitors.md
-  - knowledge/markets/positioning.md
-  - knowledge/services/
-  - knowledge/icp/personas.md
-writes:
-  - knowledge/markets/competitors.md
-  - output/competitor-analysis/
+metadata:
+  reads:
+    - knowledge/markets/competitors.md
+    - knowledge/markets/positioning.md
+    - knowledge/services/
+    - knowledge/icp/personas.md
+  writes:
+    - knowledge/markets/competitors.md
+    - output/competitor-analysis/
 ---
 
 # competitor-analyst

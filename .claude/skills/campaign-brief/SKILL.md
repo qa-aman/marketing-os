@@ -1,15 +1,16 @@
 ---
 name: campaign-brief
 description: Plan a marketing campaign end-to-end using Allan Dib's Before/During/After framework (The 1-Page Marketing Plan). Produces a phase-specific campaign brief with goal, audience, message, channels, assets, timeline, budget, and success metrics. Use when the user asks to plan a campaign, brief a campaign, "we need a campaign for X", launch plan, GTM plan, marketing plan for <product>, demand gen plan, or any multi-channel marketing initiative. Reads ICP, services, and KPIs from knowledge/.
-reads:
-  - knowledge/icp/personas.md
-  - knowledge/services/
-  - knowledge/markets/positioning.md
-  - knowledge/markets/competitors.md
-  - knowledge/kpis.md
-  - knowledge/learnings.md
-writes:
-  - output/campaign-brief/
+metadata:
+  reads:
+    - knowledge/icp/personas.md
+    - knowledge/services/
+    - knowledge/markets/positioning.md
+    - knowledge/markets/competitors.md
+    - knowledge/kpis.md
+    - knowledge/learnings.md
+  writes:
+    - output/campaign-brief/
 ---
 
 # campaign-brief
@@ -63,7 +64,7 @@ Walk the user through these one at a time. Do not skip.
 
 ## Process
 
-1. **Load context.** Read all `reads:` files. If `knowledge/icp/personas.md` is missing, stop and run `/onboard --icp`.
+1. **Load context.** Read all `metadata.reads` files. If `knowledge/icp/personas.md` is missing, stop and run `/onboard --icp`.
 
 2. **Identify the phase.** Before generating any brief content, confirm the Before/During/After phase with the user. State it explicitly: "This is a BEFORE campaign. The goal is to generate hand-raisers from people who don't yet know us."
 

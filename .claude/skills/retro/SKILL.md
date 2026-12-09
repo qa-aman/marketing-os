@@ -1,13 +1,14 @@
 ---
 name: retro
 description: Capture learnings from a campaign, launch, sprint, or initiative using Five Whys (Taiichi Ohno, Toyota Production System) for root cause analysis and Start-Stop-Continue for action planning. Append reusable insights to knowledge/learnings.md so future runs of the OS get smarter. Use when the user asks for a retro, retrospective, post-mortem, "what did we learn", "campaign wrap-up", "lessons learned", or after a campaign or launch ends. Critical feedback loop that makes the OS compound over time.
-reads:
-  - knowledge/kpis.md
-  - knowledge/learnings.md
-  - output/campaign-brief/
-writes:
-  - knowledge/learnings.md (appends)
-  - output/retro/
+metadata:
+  reads:
+    - knowledge/kpis.md
+    - knowledge/learnings.md
+    - output/campaign-brief/
+  writes:
+    - knowledge/learnings.md (appends)
+    - output/retro/
 ---
 
 # retro

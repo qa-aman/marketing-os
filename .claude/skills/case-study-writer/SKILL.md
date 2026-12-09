@@ -1,13 +1,14 @@
 ---
 name: case-study-writer
 description: Write customer case studies and success stories using the Situation-Complication-Resolution (SCR) narrative framework and Barbara Minto's Pyramid Principle (conclusion first). Produces case studies where the headline states the result, the complication makes readers recognize their own situation, and every paragraph advances the story. Use when the user asks for a case study, customer story, customer success story, win story, reference write-up, or "turn this customer into a case study". Reads brand voice and service catalog from knowledge/.
-reads:
-  - knowledge/brand/voice.md
-  - knowledge/services/
-  - knowledge/icp/personas.md
-  - knowledge/content-library/case-studies/
-writes:
-  - output/case-study/
+metadata:
+  reads:
+    - knowledge/brand/voice.md
+    - knowledge/services/
+    - knowledge/icp/personas.md
+    - knowledge/content-library/case-studies/
+  writes:
+    - output/case-study/
 ---
 
 # case-study-writer

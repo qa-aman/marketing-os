@@ -54,7 +54,7 @@ Open a GitHub issue if:
 
 Every skill in this repo follows the same contract. Keep it.
 
-1. **Read context, then act.** Every skill loads `knowledge/` files declared in its frontmatter `reads:` list. If required files are missing, the skill stops and tells the user to run `/onboard`.
+1. **Read context, then act.** Every skill loads `knowledge/` files declared in its frontmatter under `metadata.reads`. If required files are missing, the skill stops and tells the user to run `/onboard`.
 
 2. **Never hardcode brand context.** No company names, voice rules, or persona details in skill files. They are loaded at runtime.
 
@@ -81,7 +81,7 @@ Every skill in this repo follows the same contract. Keep it.
 - [ ] Frontmatter has `name`, `description`, `reads`, `writes`
 - [ ] Description has trigger phrases for auto-activation
 - [ ] No brand-specific content (voice, ICP, services) hardcoded
-- [ ] `reads:` lists every `knowledge/` file the skill needs
+- [ ] `metadata.reads` lists every `knowledge/` file the skill needs
 - [ ] Self-check criteria included
 - [ ] Tested against `knowledge.example/saas/` and produces sensible output
 - [ ] No mention of specific people, companies, or branded methodologies in skill text

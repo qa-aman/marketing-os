@@ -1,15 +1,16 @@
 ---
 name: icp-research
 description: Build or refine the Ideal Customer Profile (ICP) and personas using the Jobs-to-be-Done framework (Clayton Christensen / Bob Moesta). Use when the user asks for ICP research, persona development, "who are our customers", buyer personas, audience research, "build our ICP", target customer definition, or wants to update persona docs. JTBD interview questions, three job dimensions (functional/emotional/social), and the Four Forces of Progress are wired into every persona. Writes to knowledge/icp/personas.md so all other skills get smarter.
-reads:
-  - knowledge/icp/personas.md
-  - knowledge/services/
-  - knowledge/markets/positioning.md
-  - knowledge/content-library/case-studies/
-  - knowledge/learnings.md
-writes:
-  - knowledge/icp/personas.md
-  - output/icp-research/
+metadata:
+  reads:
+    - knowledge/icp/personas.md
+    - knowledge/services/
+    - knowledge/markets/positioning.md
+    - knowledge/content-library/case-studies/
+    - knowledge/learnings.md
+  writes:
+    - knowledge/icp/personas.md
+    - output/icp-research/
 ---
 
 # icp-research

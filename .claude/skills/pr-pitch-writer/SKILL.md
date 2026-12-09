@@ -1,13 +1,14 @@
 ---
 name: pr-pitch-writer
 description: Write personalized pitch emails to journalists, podcasters, newsletter writers, and analysts using AIDA adapted for media pitching and Ryan Holiday's journalist psychology from "Trust Me I'm Lying." Different from press releases (use /press-release-writer for those). Use when the user asks to pitch a journalist, pitch a reporter, "get coverage in X", media outreach, podcast pitch, analyst briefing request, or wants to land a story. Reads brand voice and positioning from knowledge/.
-reads:
-  - knowledge/brand/voice.md
-  - knowledge/markets/positioning.md
-  - knowledge/services/
-  - knowledge/content-library/case-studies/
-writes:
-  - output/pr-pitch/
+metadata:
+  reads:
+    - knowledge/brand/voice.md
+    - knowledge/markets/positioning.md
+    - knowledge/services/
+    - knowledge/content-library/case-studies/
+  writes:
+    - output/pr-pitch/
 ---
 
 # pr-pitch-writer

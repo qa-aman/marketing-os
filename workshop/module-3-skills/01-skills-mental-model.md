@@ -44,7 +44,7 @@ A skill is a file, specifically a `SKILL.md` file, with two parts:
 
 - `name:` - the short identifier, e.g. `verdal-care-guide`
 - `description:` - the trigger. This is the most important field. Claude reads descriptions to decide whether to activate a skill for a given task. Write a sharp, task-specific description and Claude will find the right skill. Write a vague one and it will not.
-- `reads:` - which knowledge files to load at runtime (optional but useful for a Marketing OS setup)
+- `metadata.reads` - which knowledge files to load at runtime (optional but useful for a Marketing OS setup)
 
 **Body.** The actual workflow instructions: what Claude should do step by step, what the output format looks like, what voice rules to follow, and which tools to call if any.
 

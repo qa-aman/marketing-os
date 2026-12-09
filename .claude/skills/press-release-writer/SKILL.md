@@ -1,13 +1,14 @@
 ---
 name: press-release-writer
 description: Write press releases for product launches, funding announcements, partnerships, executive hires, and milestones using the Inverted Pyramid (AP journalism) and Ogilvy on Headlines (David Ogilvy, Ogilvy on Advertising). The lede answers Who/What/When/Where/Why in 40 words or fewer. The headline selects the right audience and promises a specific benefit. Use when the user asks for a press release, media release, news announcement, PR for X, launch announcement, funding announcement, or "write a press release". Reads brand voice and positioning from knowledge/.
-reads:
-  - knowledge/company.md
-  - knowledge/brand/voice.md
-  - knowledge/markets/positioning.md
-  - knowledge/services/
-writes:
-  - output/press-release/
+metadata:
+  reads:
+    - knowledge/company.md
+    - knowledge/brand/voice.md
+    - knowledge/markets/positioning.md
+    - knowledge/services/
+  writes:
+    - output/press-release/
 ---
 
 # press-release-writer

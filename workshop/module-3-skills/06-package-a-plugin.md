@@ -96,7 +96,7 @@ Save it. The `name` field becomes the namespace prefix for all skills and comman
 
 Copy each skill folder from `verdal-marketing/skills/` into `verdal-plugin/skills/`. Include all reference files (JSON tokens, component rules, examples) alongside each `SKILL.md`. Do not just copy the `SKILL.md` files alone, or skills that depend on companion files will break.
 
-After copying, spot-check one skill. Open `verdal-plugin/skills/carousel/SKILL.md` and confirm the `reads:` frontmatter paths are still correct relative to their location inside the plugin. If the carousel skill reads `skills/design-system/design-tokens.json`, that path should still resolve correctly from inside `verdal-plugin/`. Adjust any paths that break.
+After copying, spot-check one skill. Open `verdal-plugin/skills/carousel/SKILL.md` and confirm the `metadata.reads` frontmatter paths are still correct relative to their location inside the plugin. If the carousel skill reads `skills/design-system/design-tokens.json`, that path should still resolve correctly from inside `verdal-plugin/`. Adjust any paths that break.
 
 ### 5. Create a custom plugin-level command
 

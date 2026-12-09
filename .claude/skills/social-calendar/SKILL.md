@@ -1,16 +1,17 @@
 ---
 name: social-calendar
 description: Plan a monthly content calendar across channels using the Content Marketing Matrix (Dave Chaffey, Smart Insights) - Entertain/Inspire/Educate/Convince. Every post gets a quadrant label. The monthly calendar must hit 40% Educate, 40% Inspire+Convince, 20% Entertain. Produces a week-by-week posting schedule with topics, formats, channels, and asset links. Use when the user says "content calendar", "social calendar", "plan next month's content", "what should we post", "content plan", "editorial calendar", "schedule posts for the month", or wants a structured posting plan for LinkedIn, Twitter, email, or blog. Reads brand voice, ICP, and past learnings from knowledge/.
-reads:
-  - knowledge/brand/voice.md
-  - knowledge/icp/personas.md
-  - knowledge/markets/positioning.md
-  - knowledge/services/
-  - knowledge/content-library/
-  - knowledge/learnings.md
-  - knowledge/kpis.md
-writes:
-  - output/social-calendar/
+metadata:
+  reads:
+    - knowledge/brand/voice.md
+    - knowledge/icp/personas.md
+    - knowledge/markets/positioning.md
+    - knowledge/services/
+    - knowledge/content-library/
+    - knowledge/learnings.md
+    - knowledge/kpis.md
+  writes:
+    - output/social-calendar/
 ---
 
 # social-calendar
