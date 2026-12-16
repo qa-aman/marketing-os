@@ -33,7 +33,7 @@ Plus:
 ## Quickstart (15 minutes)
 
 ```bash
-git clone https://github.com/<you>/marketing-os.git my-company-marketing-os
+git clone https://github.com/qa-aman/marketing-os.git my-company-marketing-os
 cd my-company-marketing-os
 pip install pypdf python-docx python-pptx
 ```

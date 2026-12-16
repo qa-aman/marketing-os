@@ -5,7 +5,7 @@ Get marketing-os working for your company in 15 minutes.
 ## 1. Clone and rename
 
 ```bash
-git clone https://github.com/<you>/marketing-os.git my-company-marketing-os
+git clone https://github.com/qa-aman/marketing-os.git my-company-marketing-os
 cd my-company-marketing-os
 ```
 
