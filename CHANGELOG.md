@@ -1,5 +1,14 @@
 # Changelog
 
+## v0.3.0 (16-12-2026)
+
+### Skills - merged the claude-skills marketing library (22 -> 42 marketing skills)
+
+- Replaced 21 existing skills with the newer versions from qa-aman/claude-skills: each now refuses to invent numbers, quotes, prices or benchmarks and marks gaps as `[NEEDS INPUT]`.
+- Added 21 new skills: activation-flow, ai-search-visibility, battlecard, brand-namer, community-marketing, content-strategy, copy-review, customer-persona, customer-research, growth-experiment, launch-plan, lead-magnet, messaging-framework, page-cro, partner-marketing, positioning-doc, pricing-strategy, referral-program, seo-audit, tracking-plan, video-script.
+- Left out the library's brand-context skill: `/onboard` stays the single starting point, and every skill now points to it.
+- README skills table, plugin descriptions and architecture count updated.
+
 ## v0.2.1 (09-12-2026)
 
 ### Workshop module 1 - Cowork facts corrected to match current Claude docs

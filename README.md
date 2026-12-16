@@ -10,19 +10,24 @@ A cloneable Marketing OS for Claude Code. One repo, one brand. Clone it, run `/o
 
 ## What you get
 
-**22 marketing skills**, each tuned for a specific job:
+**42 marketing skills**, each tuned for a specific job, plus `youtube-transcript` for research:
 
 | Category | Skills |
 |---|---|
+| Research | `customer-research`, `customer-persona`, `icp-research`, `competitor-analyst`, `youtube-transcript` |
+| Positioning & message | `positioning-doc`, `messaging-framework`, `pricing-strategy`, `brand-namer` |
+| Strategy & planning | `campaign-brief`, `content-strategy`, `launch-plan`, `social-calendar`, `webinar-planner`, `growth-experiment`, `tracking-plan` |
+| Growth programs | `referral-program`, `partner-marketing`, `community-marketing`, `activation-flow`, `lead-magnet` |
 | Short-form content | `content-writer`, `linkedin-post`, `ab-copy-writer` |
-| Long-form content | `thought-leadership-writer`, `seo-article-writer`, `newsletter-writer` |
-| Sales & customer assets | `case-study-writer`, `landing-page-writer`, `ppt-maker` |
+| Long-form content | `thought-leadership-writer`, `seo-article-writer`, `newsletter-writer`, `video-script` |
+| Sales & customer assets | `case-study-writer`, `landing-page-writer`, `ppt-maker`, `battlecard` |
 | Paid & outreach | `ad-campaign-writer`, `email-nurture` |
 | PR & comms | `press-release-writer`, `pr-pitch-writer` |
-| Strategy & planning | `campaign-brief`, `webinar-planner`, `social-calendar` |
+| Review & optimization | `copy-review`, `page-cro`, `seo-audit`, `ai-search-visibility` |
 | Analysis & feedback | `kpi-review`, `retro` |
-| Research | `icp-research`, `competitor-analyst`, `youtube-transcript` |
 | Orchestration | `content-repurposer` (one source -> 9 derivative assets) |
+
+None of these skills will invent a statistic, quote, price or benchmark. Where a fact is missing, the draft marks it `[NEEDS INPUT]` for you to fill.
 
 Plus:
 - An onboarding wizard (`/onboard`) that extracts context from your existing docs first (PDF, Word, PPT, CSV, zip, markdown, URLs), fills gaps with targeted questions, and scores completeness against a 100-point rubric before handing off
@@ -74,7 +79,7 @@ Then, inside the project you want to market from, run:
 
 The skills read `knowledge/` and write to `output/` relative to the folder Claude Code is open in, so onboarding creates those folders in your project. Plugin skills are namespaced, so call them as `/marketing-os:content-writer`, `/marketing-os:campaign-brief` and so on. Pull updates with `/plugin marketplace update marketing-os`.
 
-The plugin ships the 22 marketing skills and the `/onboard` and `/list-skills` commands. The Cowork training course and workshop stay in this repo; clone it if you want those.
+The plugin ships the 42 marketing skills and the `/onboard` and `/list-skills` commands. The Cowork training course and workshop stay in this repo; clone it if you want those.
 
 ## Why this works for any company
 
@@ -100,7 +105,7 @@ marketing-os/
 │   ├── commands/
 │   │   ├── onboard.md              # interview + ingest wizard
 │   │   └── list-skills.md          # see what's available
-│   ├── skills/                     # 18 universal skills
+│   ├── skills/                     # 43 universal skills
 │   │   ├── content-writer/
 │   │   ├── linkedin-post/
 │   │   ├── ...
