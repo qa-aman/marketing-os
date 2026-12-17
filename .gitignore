@@ -45,12 +45,3 @@ Thumbs.db
 !.claude/settings.json
 !.claude/claude-sessions-registry.md
 .claude/skills/*/evals/
-# Packaged play kit (regenerate from the folder with: zip -r verdal-marketing.zip verdal-marketing)
-anthropic-course/*.zip
-
-# local-only: contains Google Form edit/responses links
-anthropic-course/pulse-form-links.md
-
-# local test outputs generated while rehearsing the demos - not part of the shipped kit
-anthropic-course/verdal-marketing/projects/*.pptx
-anthropic-course/verdal-marketing/projects/repotting-captions.md
