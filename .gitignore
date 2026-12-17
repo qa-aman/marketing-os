@@ -38,7 +38,13 @@ Thumbs.db
 
 # Playwright MCP temp output
 .playwright-mcp/
-.claude/
+# .claude/ is local except the shipped skills, commands and settings
+.claude/*
+!.claude/skills/
+!.claude/commands/
+!.claude/settings.json
+!.claude/claude-sessions-registry.md
+.claude/skills/*/evals/
 # Packaged play kit (regenerate from the folder with: zip -r verdal-marketing.zip verdal-marketing)
 anthropic-course/*.zip
 
